@@ -1,0 +1,14 @@
+{
+  "recorded": "2026-12-20",
+  "source": "Telegram message 195525922, relayed by main",
+  "note": "Courses finished before the path started. Recorded as credit against the DataCamp line of the blocks they cover; the blocks themselves stay open, because the reading and the code in each one are still the work.",
+  "courses": [
+    "Introduction to Python",
+    "Intermediate Python",
+    "Data Manipulation with Pandas",
+    "Joining Data with Pandas",
+    "Introduction to Statistics in Python",
+    "Data Visualization with Seaborn",
+    "Exploratory Data Analysis in Python"
+  ]
+}
