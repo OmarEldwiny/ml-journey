@@ -13,6 +13,7 @@ import sys
 
 import common
 
+EDIT_URL = "https://github.com/OmarEldwiny/ml-journey/edit/main/daily"
 
 STOPWORDS = {"a", "an", "and", "the", "of", "with", "to", "in", "for", "on", "your", "that", "it", "is"}
 
@@ -90,6 +91,8 @@ def render_block(st, day):
     lines.append("")
     lines.append(f"- [ ] I finished block {block['id']}")
     lines.append("")
+    lines.append(f"*To tick it: [edit this file]({EDIT_URL}/{day.isoformat()}.md), change `[ ]` to `[x]`, commit.*")
+    lines.append("")
     if day_of_block > 1:
         lines.append(
             f"*Day {day_of_block} on this block: if the reading is long, split it and keep the code task the same until it runs. "
@@ -145,6 +148,8 @@ def render_checkpoint(st, day):
     lines.append("## Did you do it?")
     lines.append("")
     lines.append(f"- [ ] I finished the stage {stage['num']} checkpoint")
+    lines.append("")
+    lines.append(f"*To tick it: [edit this file]({EDIT_URL}/{day.isoformat()}.md), change `[ ]` to `[x]`, commit.*")
     lines.append("")
     return lines
 
