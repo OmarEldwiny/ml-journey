@@ -13,6 +13,14 @@ on:
         description: Rewrite today's entry if it already exists
         type: boolean
         default: false
+      blocks:
+        description: How many blocks today (blank = the pace in data/pace.json)
+        type: string
+        default: ""
+      hours:
+        description: How many hours of work today (blank = the pace in data/pace.json)
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -35,11 +43,11 @@ jobs:
 
       - name: Write today's entry
         run: |
-          if [ "${{ inputs.force }}" = "true" ]; then
-            python3 scripts/daily.py --force
-          else
-            python3 scripts/daily.py
-          fi
+          args=""
+          if [ "${{ inputs.force }}" = "true" ]; then args="$args --force"; fi
+          if [ -n "${{ inputs.blocks }}" ]; then args="$args --blocks ${{ inputs.blocks }}"; fi
+          if [ -n "${{ inputs.hours }}" ]; then args="$args --hours ${{ inputs.hours }}"; fi
+          python3 scripts/daily.py $args
 
       - name: Make sure every block has its project brief
         run: python3 scripts/projects.py
