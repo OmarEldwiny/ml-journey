@@ -15,6 +15,7 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 | | |
 |---|---|
 | **Blocks** | 0 of 63 ticked |
+| **Today** | 0 of 3 blocks ticked · 0.1, 0.2, 0.3 · [the entry](daily/2026-12-20.md) |
 | **Stages** | 0 of 11 finished |
 | **Projects** | 0 of 63 built · 11 stage pieces · [all of them](projects/) |
 | **Prior credit** | 18.5 h of DataCamp already done — 7 courses, the DataCamp line of 13 blocks |
@@ -45,19 +46,19 @@ Last seven days: Dec 14 – · Dec 15 – · Dec 16 – · Dec 17 – · Dec 18 
 
 One file per day in [`daily/`](daily/), written by a workflow at 05:17 Cairo time before I wake up. Each one is a day's work, not a status update:
 
-- **the block I'm on** — stage, block number, how many hours it is, and how many days I have spent on it;
+- **the blocks the day carries** — usually two or three while the pace is high, each with its stage, its hours and how many days I have spent on it;
 - **what to read or watch** — the exact chapter, lecture or week, not "read some linear algebra";
 - **the DataCamp chapter** that covers the same ground, for the days I only have a browser;
 - **the thing to code** — one task, specific enough to start without deciding anything;
 - **"you got it when"** — the test that ends the block: a number that matches, a run that does not crash, someone else who can follow it;
 - **what to add to the repo** — the folder, the files, and the commit message to copy;
-- **a tick box** at the bottom.
+- **one tick box per block** at the bottom, so a night that clears three blocks has three boxes to tick.
 
-Ticking the box is the only input to the dashboard above. The next entry then moves to the next block. Nothing else needs editing, and nothing is marked done on my behalf.
+Ticking a box is the only input to the dashboard above. The next entry hands out whatever is still unticked, and a block I have already ticked is never handed out again. Nothing else needs editing, and nothing is marked done on my behalf.
 
 ## How the green squares work
 
-The workflow commits the day's entry under my name, so the graph gets a square whether or not I opened the laptop. A square means the day was scheduled. The tick at the bottom of the entry means I did the work, and the numbers above count ticks, not squares.
+The workflow commits the day's entry under my name, so the graph gets a square whether or not I opened the laptop. A square means the day was scheduled. The ticks at the bottom of the entry mean I did the work, and the numbers above count ticks, not squares.
 
 ## What this is for
 
