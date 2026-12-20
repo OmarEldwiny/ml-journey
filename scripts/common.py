@@ -185,6 +185,30 @@ def state(cur=None, entries=None):
     }
 
 
+STOPWORDS = {"a", "an", "and", "the", "of", "with", "to", "in", "for", "on", "your", "that", "it", "is"}
+
+
+def short_slug(title, words=3):
+    parts = [p for p in slug(title).split("-") if p and p not in STOPWORDS]
+    return "-".join(parts[:words])
+
+
+def project_dir(stage, block=None):
+    """Where a block's project, or a stage checkpoint's, lives."""
+    base = os.path.join("projects", stage["folder"])
+    if block is None:
+        return os.path.join(base, "checkpoint")
+    return os.path.join(base, f"{block['id']}-{short_slug(block['title'])}")
+
+
+def code_extension(stage):
+    return ".py" if stage["num"] <= 2 else ".ipynb"
+
+
+def code_file(stage, block):
+    return f"{block['id']}-{short_slug(block['title'])}{code_extension(stage)}"
+
+
 def slug(title):
     text = title.lower()
     text = re.sub(r"[^a-z0-9]+", "-", text)
