@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURRICULUM = os.path.join(ROOT, "data", "curriculum.json")
+PRIOR = os.path.join(ROOT, "data", "prior-credit.json")
 DAILY = os.path.join(ROOT, "daily")
 TZ = ZoneInfo("Africa/Cairo")
 
@@ -23,6 +24,25 @@ CK_RE = re.compile(r"^- \[([ xX])\] I finished the stage (\d+) checkpoint\s*$", 
 def load_curriculum(path=CURRICULUM):
     with open(path, encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def load_prior(path=PRIOR):
+    """Courses finished before the path started, as recorded in data/prior-credit.json."""
+    if not os.path.exists(path):
+        return {"courses": [], "recorded": None, "source": None}
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def credit_map(cur, prior):
+    """block id -> the finished courses whose material that block's DataCamp line covers."""
+    out = {}
+    courses = [c.strip() for c in prior.get("courses", []) if c and c.strip()]
+    for _, block in blocks(cur):
+        hit = [c for c in courses if c.lower() in (block.get("datacamp") or "").lower()]
+        if hit:
+            out[block["id"]] = hit
+    return out
 
 
 def today():
@@ -114,6 +134,14 @@ def state(cur=None, entries=None):
     hours_done = sum(row["hours_done"] for row in stage_rows)
     total = total_hours(cur)
 
+    prior = load_prior()
+    credit = credit_map(cur, prior)
+    hours_credited = sum(
+        block["hours"] * (stage["split"]["datacamp"] / stage["hours"])
+        for stage, block in blocks(cur)
+        if block["id"] in credit and stage["hours"]
+    )
+
     current = None
     for row in stage_rows:
         stage = row["stage"]
@@ -139,6 +167,10 @@ def state(cur=None, entries=None):
         "done_checkpoints": done_checkpoints,
         "stages": stage_rows,
         "hours_done": hours_done,
+        "prior": prior,
+        "credit": credit,
+        "hours_credited": hours_credited,
+        "percent_credited": ((hours_done + hours_credited) / total * 100.0) if total else 0.0,
         "hours_total": total,
         "hours_left": max(total - hours_done, 0.0),
         "percent": (hours_done / total * 100.0) if total else 0.0,
