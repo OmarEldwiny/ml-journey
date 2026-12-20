@@ -1,0 +1,55 @@
+name: daily entry
+
+# One entry a day, committed under my name. The square on the graph is the
+# workflow's; the tick inside the entry is mine, and the dashboard counts ticks.
+on:
+  schedule:
+    - cron: "17 3 * * *" # 03:17 UTC = 05:17 in Cairo
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rewrite today's entry if it already exists
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-entry
+  cancel-in-progress: false
+
+jobs:
+  entry:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Africa/Cairo
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Write today's entry
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python3 scripts/daily.py --force
+          else
+            python3 scripts/daily.py
+          fi
+
+      - name: Rebuild the dashboard
+        run: python3 scripts/dashboard.py
+
+      - name: Commit and push as me
+        run: |
+          git config user.name "OmarEldwiny"
+          git config user.email "199091604+OmarEldwiny@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "daily: $(date +%Y-%m-%d)"
+          git push
