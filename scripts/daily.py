@@ -15,16 +15,8 @@ import common
 
 EDIT_URL = "https://github.com/OmarEldwiny/ml-journey/edit/main/daily"
 
-STOPWORDS = {"a", "an", "and", "the", "of", "with", "to", "in", "for", "on", "your", "that", "it", "is"}
-
-
-def short_slug(title, words=3):
-    parts = [p for p in common.slug(title).split("-") if p and p not in STOPWORDS]
-    return "-".join(parts[:words])
-
-
-def code_extension(stage):
-    return ".py" if stage["num"] <= 2 else ".ipynb"
+short_slug = common.short_slug
+code_extension = common.code_extension
 
 
 def block_split(stage, block):
@@ -43,8 +35,8 @@ def render_block(st, day):
     credit_note = " already done" if block["id"] in st["credit"] else ""
     prior_days = [d for d in st["days_by_block"].get(block["id"], []) if d != day]
     day_of_block = len(prior_days) + 1
-    folder = f"{stage['folder']}/{block['id']}-{short_slug(block['title'])}"
-    code_file = f"{block['id']}-{short_slug(block['title'])}" + code_extension(stage)
+    folder = common.project_dir(stage, block)
+    code_file = common.code_file(stage, block)
     start = datetime.date.fromisoformat(st["curriculum"].get("start_date", "2026-12-20"))
 
     lines = []
@@ -83,7 +75,7 @@ def render_block(st, day):
     lines.append("")
     lines.append("## Add to the repo today")
     lines.append("")
-    lines.append(f"- `{folder}/` — the folder for this block, if it isn't there yet.")
+    lines.append(f"- `{folder}/` — the project folder. Its `README.md` is the brief: what to build and how it is judged.")
     lines.append("- `notes.md` in it: three lines. What the chapter assumed you already knew, what broke, what you'd tell yourself tomorrow.")
     lines.append(f"- `{code_file}` — the code above, run once on a real file. Paste the output under `## Output` in the notes.")
     lines.append("- commit message to copy:")
@@ -111,7 +103,7 @@ def render_checkpoint(st, day):
     stage = st["current"]["stage"]
     checkpoint = stage["checkpoint"]
     start = datetime.date.fromisoformat(st["curriculum"].get("start_date", "2026-12-20"))
-    project = common.slug(checkpoint["title"])
+    project = common.project_dir(stage, None)
 
     lines = []
     lines.append(f"<!-- entry: checkpoint {stage['num']} -->")
@@ -142,7 +134,7 @@ def render_checkpoint(st, day):
     lines.append("")
     lines.append("## Add to the repo today")
     lines.append("")
-    lines.append(f"- `projects/{project}/` — the project gets its own folder and its own README: the question, the data, what you did, what it got wrong, how to run it.")
+    lines.append(f"- `{project}/` — the stage piece. Its `README.md` already lists what has to exist, the self-check and the block projects it gathers; the write-up goes at the top.")
     lines.append("- move the working notebook out of the stage folder and into it, cleaned up enough that it runs top to bottom.")
     lines.append("- commit message to copy:")
     lines.append("")
