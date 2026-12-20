@@ -40,6 +40,7 @@ def render_block(st, day):
     stage = st["current"]["stage"]
     block = st["current"]["block"]
     split = block_split(stage, block)
+    credit_note = " already done" if block["id"] in st["credit"] else ""
     prior_days = [d for d in st["days_by_block"].get(block["id"], []) if d != day]
     day_of_block = len(prior_days) + 1
     folder = f"{stage['folder']}/{block['id']}-{short_slug(block['title'])}"
@@ -56,7 +57,7 @@ def render_block(st, day):
         f"`{common.bar(st['percent'] / 100)}` **{st['percent']:.1f}%** · "
         f"{common.hours(st['hours_done'])} of {common.hours(st['hours_total'])} hours · "
         f"this block is {common.hours(block['hours'])} h (read {common.hours(split['read'])} h · "
-        f"DataCamp {common.hours(split['datacamp'])} h · code {common.hours(split['code'])} h) · "
+        f"DataCamp {common.hours(split['datacamp'])} h{credit_note} · code {common.hours(split['code'])} h) · "
         f"day {day_of_block} on this block"
     )
     lines.append("")
@@ -67,6 +68,10 @@ def render_block(st, day):
     lines.append("## DataCamp")
     lines.append("")
     lines.append(block["datacamp"])
+    if block["id"] in st["credit"]:
+        lines.append("")
+        lines.append(f"**Already done before day 1** — you finished {', '.join(st['credit'][block['id']])}. "
+                     "Skim it if you want the refresher; the code below is the part that counts.")
     lines.append("")
     lines.append("## Code — this is the part that counts")
     lines.append("")
