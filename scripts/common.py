@@ -14,9 +14,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURRICULUM = os.path.join(ROOT, "data", "curriculum.json")
 PRIOR = os.path.join(ROOT, "data", "prior-credit.json")
 DAILY = os.path.join(ROOT, "daily")
+PACE = os.path.join(ROOT, "data", "pace.json")
 TZ = ZoneInfo("Africa/Cairo")
 
-ENTRY_RE = re.compile(r"^<!-- entry: (block \d+\.\d+|checkpoint \d+|complete) -->$", re.M)
+ENTRY_RE = re.compile(r"^<!-- entry: (block \d+\.\d+|blocks [\d. ]+|checkpoint \d+|complete) -->$", re.M)
 TICK_RE = re.compile(r"^- \[([ xX])\] I finished block (\d+\.\d+)\s*$", re.M)
 CK_RE = re.compile(r"^- \[([ xX])\] I finished the stage (\d+) checkpoint\s*$", re.M)
 
@@ -30,6 +31,14 @@ def load_prior(path=PRIOR):
     """Courses finished before the path started, as recorded in data/prior-credit.json."""
     if not os.path.exists(path):
         return {"courses": [], "recorded": None, "source": None}
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def load_pace(path=PACE):
+    """How much work a day carries, in data/pace.json. No file means one block a day."""
+    if not os.path.exists(path):
+        return {"hours_per_day": None}
     with open(path, encoding="utf-8") as handle:
         return json.load(handle)
 
@@ -73,12 +82,15 @@ def read_entries():
         with open(os.path.join(DAILY, name), encoding="utf-8") as handle:
             text = handle.read()
         kind = ENTRY_RE.search(text)
+        boxes = TICK_RE.findall(text)
         out.append(
             {
                 "date": day,
                 "path": os.path.join(DAILY, name),
                 "kind": kind.group(1) if kind else "",
-                "blocks": [b for box, b in TICK_RE.findall(text) if box.lower() == "x"],
+                # every block the day handed out, ticked or not
+                "assigned": [b for _, b in boxes],
+                "blocks": [b for box, b in boxes if box.lower() == "x"],
                 "checkpoints": [int(n) for box, n in CK_RE.findall(text) if box.lower() == "x"],
                 "text": text,
             }
@@ -157,8 +169,8 @@ def state(cur=None, entries=None):
     # does not count itself as a day spent on the block
     days_by_block = {}
     for entry in entries:
-        if entry["kind"].startswith("block "):
-            days_by_block.setdefault(entry["kind"].split(" ", 1)[1], []).append(entry["date"])
+        for block_id in entry.get("assigned", []):
+            days_by_block.setdefault(block_id, []).append(entry["date"])
 
     return {
         "curriculum": cur,
@@ -179,6 +191,7 @@ def state(cur=None, entries=None):
         "stages_done": sum(1 for r in stage_rows if r["complete"]),
         "current": current,
         "days_by_block": days_by_block,
+        "pace": load_pace(),
         "days_written": len(entries),
         "days_ticked": len(ticked_days),
         "streak": streak(ticked_days),

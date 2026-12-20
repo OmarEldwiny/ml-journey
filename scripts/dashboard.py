@@ -45,6 +45,12 @@ def dashboard(st):
     out.append("| | |")
     out.append("|---|---|")
     out.append(f"| **Blocks** | {st['blocks_done']} of {st['blocks_total']} ticked |")
+    today_entry = next((e for e in st["entries"] if e["date"] == common.today()), None)
+    if today_entry and today_entry.get("assigned"):
+        handed = today_entry["assigned"]
+        ticked = today_entry["blocks"]
+        out.append(f"| **Today** | {len(ticked)} of {len(handed)} blocks ticked · "
+                   f"{', '.join(handed)} · [the entry](daily/{common.today().isoformat()}.md) |")
     out.append(f"| **Stages** | {st['stages_done']} of 11 finished |")
     out.append(f"| **Projects** | {st['blocks_done']} of {st['blocks_total']} built · 11 stage pieces · [all of them](projects/) |")
     if st["hours_credited"]:
@@ -198,21 +204,29 @@ def write_index(st):
     out = []
     out.append("# Daily entries")
     out.append("")
-    out.append("One file per day. The box at the bottom of each entry is the only input to every number in the README.")
+    out.append("One file per day. The boxes at the bottom of each entry are the only input to every number in the README.")
     out.append("")
-    out.append("| Date | Block | Done |")
+    out.append("| Date | Blocks | Done |")
     out.append("|---|---|---|")
     for entry in reversed(st["entries"]):
         kind = entry["kind"]
-        if kind.startswith("block "):
-            block_id = kind.split(" ", 1)[1]
-            block = next((b for _, b in common.blocks(st["curriculum"]) if b["id"] == block_id), None)
-            label = f"{block_id} {block['title']}" if block else block_id
+        assigned = entry.get("assigned", [])
+        if assigned:
+            titles = []
+            for block_id in assigned:
+                block = next((b for _, b in common.blocks(st["curriculum"]) if b["id"] == block_id), None)
+                titles.append(f"{block_id} {block['title']}" if block else block_id)
+            label = " · ".join(titles)
         elif kind.startswith("checkpoint "):
             label = f"checkpoint, stage {kind.split(' ', 1)[1]}"
         else:
             label = kind or "entry"
-        done = "✅" if (entry["blocks"] or entry["checkpoints"]) else ""
+        if entry["checkpoints"]:
+            done = "✅"
+        elif assigned:
+            done = f"{len(entry['blocks'])} of {len(assigned)}" + (" ✅" if len(entry["blocks"]) == len(assigned) else "")
+        else:
+            done = ""
         out.append(f"| [{entry['date'].isoformat()}]({entry['date'].isoformat()}.md) | {label} | {done} |")
     out.append("")
     with open(INDEX, "w", encoding="utf-8") as handle:
