@@ -10,10 +10,14 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 
 `░░░░░░░░░░░░░░░░░░░░░░░░` **0.0%** — 0 of 675 hours
 
+`▓░░░░░░░░░░░░░░░░░░░░░░░` **2.7%** — 18.5 of 675 hours counting the 7 DataCamp courses finished before day 1
+
 | | |
 |---|---|
 | **Blocks** | 0 of 63 ticked |
 | **Stages** | 0 of 11 finished |
+| **Projects** | 0 of 63 built · 11 stage pieces · [all of them](projects/) |
+| **Prior credit** | 18.5 h of DataCamp already done — 7 courses, the DataCamp line of 13 blocks |
 | **Hours left** | 675 — about 675 days at an hour a day |
 | **Now** | **0. Setup and tools** — 0 of 3 blocks |
 | **Next** | **0.1 Python and an editor that runs your file** — 2.8 h |
