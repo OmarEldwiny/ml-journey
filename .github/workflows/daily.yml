@@ -41,6 +41,9 @@ jobs:
             python3 scripts/daily.py
           fi
 
+      - name: Make sure every block has its project brief
+        run: python3 scripts/projects.py
+
       - name: Rebuild the dashboard
         run: python3 scripts/dashboard.py
 
