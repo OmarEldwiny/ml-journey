@@ -108,7 +108,7 @@ def plan(cur, prior):
             f"read {h(split['read'])} h · DataCamp {h(split['datacamp'])} h · code {h(split['code'])} h · "
             f"checkpoint {h(stage['checkpoint_hours'])} h · {len(stage['blocks'])} blocks",
             "",
-            "| Block | | Hours | What you build |",
+            "| Block | Title | Hours | What you build |",
             "|---|---|---|---|",
         ]
         for block in stage["blocks"]:
