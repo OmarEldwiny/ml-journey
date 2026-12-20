@@ -4,55 +4,93 @@ I'm Omar. I finished a production engineering degree at Ain Shams University in 
 
 It's a working repo, not a tutorial. Nothing here is polished before it lands.
 
+## Where I am
+
+<!-- dashboard:start -->
+
+`░░░░░░░░░░░░░░░░░░░░░░░░` **0.0%** — 0 of 675 hours
+
+| | |
+|---|---|
+| **Blocks** | 0 of 63 ticked |
+| **Stages** | 0 of 11 finished |
+| **Hours left** | 675 — about 675 days at an hour a day |
+| **Now** | **0. Setup and tools** — 0 of 3 blocks |
+| **Next** | **0.1 Python and an editor that runs your file** — 2.8 h |
+| **Days** | 1 entry written · 0 with a tick · streak 0 |
+
+| # | Stage | Blocks | Hours | Progress |
+|---|---|---|---|---|
+| 0 | [Setup and tools](01-setup-and-tools) | 0 of 3 | 0 of 10 | `░░░░░░░░░░` 0% |
+| 1 | [Python](02-python) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
+| 2 | [SQL](03-sql) | 0 of 6 | 0 of 45 | `░░░░░░░░░░` 0% |
+| 3 | [Maths and statistics](04-maths-and-statistics) | 0 of 7 | 0 of 80 | `░░░░░░░░░░` 0% |
+| 4 | [Cleaning and exploring data](05-cleaning-and-exploring-data) | 0 of 6 | 0 of 45 | `░░░░░░░░░░` 0% |
+| 5 | [Classical machine learning](06-classical-machine-learning) | 0 of 8 | 0 of 120 | `░░░░░░░░░░` 0% |
+| 6 | [Evaluation and experiments](07-evaluation-and-experiments) | 0 of 5 | 0 of 35 | `░░░░░░░░░░` 0% |
+| 7 | [Deep learning](08-deep-learning) | 0 of 6 | 0 of 110 | `░░░░░░░░░░` 0% |
+| 8 | [Shipping and engineering](09-shipping-and-engineering) | 0 of 5 | 0 of 50 | `░░░░░░░░░░` 0% |
+| 9 | [LLMs and applications](10-llms-and-applications) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
+| 10 | [Portfolio and the job](11-portfolio-and-the-job) | 0 of 5 | 0 of 40 | `░░░░░░░░░░` 0% |
+
+Last seven days: Dec 14 – · Dec 15 – · Dec 16 – · Dec 17 – · Dec 18 – · Dec 19 – · Dec 20 ·
+
+<!-- dashboard:end -->
+
+## The daily entry
+
+One file per day in [`daily/`](daily/), written by a workflow at 05:17 Cairo time before I wake up. Each one is a day's work, not a status update:
+
+- **the block I'm on** — stage, block number, how many hours it is, and how many days I have spent on it;
+- **what to read or watch** — the exact chapter, lecture or week, not "read some linear algebra";
+- **the DataCamp chapter** that covers the same ground, for the days I only have a browser;
+- **the thing to code** — one task, specific enough to start without deciding anything;
+- **"you got it when"** — the test that ends the block: a number that matches, a run that does not crash, someone else who can follow it;
+- **what to add to the repo** — the folder, the files, and the commit message to copy;
+- **a tick box** at the bottom.
+
+Ticking the box is the only input to the dashboard above. The next entry then moves to the next block. Nothing else needs editing, and nothing is marked done on my behalf.
+
+## How the green squares work
+
+The workflow commits the day's entry under my name, so the graph gets a square whether or not I opened the laptop. A square means the day was scheduled. The tick at the bottom of the entry means I did the work, and the numbers above count ticks, not squares.
+
 ## What this is for
 
-- Working through a structured self-study path, one stage at a time.
+- Working through a structured self-study path, one stage at a time: [`ROADMAP.md`](ROADMAP.md) has all 63 blocks.
 - Keeping notes and code in the same place, so a notebook still makes sense to me three months later.
 - Building up a few projects that are worth showing to someone else.
 
 ## How it's organised
 
-One folder per stage, numbered in the order I'm working through them. Inside a stage, one notebook or script per topic, named for the topic rather than numbered. Notes live next to the code they belong to, in the same folder, usually as a short markdown file or as cells at the top of the notebook.
+One folder per stage, numbered in the order I'm working through them. Inside a stage, one folder per block, named for the block, holding the code and the notes that go with it.
 
-`projects/` is separate. That's where work worth showing ends up, either cleaned up out of a stage folder or started fresh.
+`projects/` is separate. That's where work worth showing ends up, one folder per project with its own README: the question, the data, what I did, what it got wrong, how to run it.
+
+`daily/` is the day-by-day record. `data/curriculum.json` is the path itself, 63 blocks and their hours. `scripts/` regenerates the dashboard and writes the daily entry; the workflow in `.github/workflows/daily.yml` runs it every morning.
 
 ## The path
 
-1. **Setup and tools** (`01-setup-and-tools`) - Python environment, git, a working editor, and enough command line to not fight the machine.
-2. **Python** (`02-python`) - the language itself: data types, control flow, functions, modules, files, and the standard library.
-3. **SQL** (`03-sql`) - selecting, joining, grouping, and window functions against a real database.
-4. **Maths and statistics** (`04-maths-and-statistics`) - linear algebra, calculus, probability, and the statistics I actually use.
-5. **Cleaning and exploring data** (`05-cleaning-and-exploring-data`) - pandas, missing data, types, and the first honest look at a dataset.
-6. **Classical machine learning** (`06-classical-machine-learning`) - regression, trees, and the scikit-learn workflow.
-7. **Evaluation and experiments** (`07-evaluation-and-experiments`) - splitting data honestly, picking a metric, cross-validation, and keeping track of what I tried.
-8. **Deep learning** (`08-deep-learning`) - tensors, gradients, and a training loop written by hand before leaning on a framework.
-9. **Shipping and engineering** (`09-shipping-and-engineering`) - turning a notebook into a script, a service, and something that still runs next week.
-10. **LLMs and applications** (`10-llms-and-applications`) - prompting, retrieval, tool use, and evaluating the output instead of trusting it.
-11. **Portfolio and the job** (`11-portfolio-and-the-job`) - writing the projects up, the CV, and the interviews.
+Eleven stages, 63 blocks, 675 hours. At an hour a day that is about 22 months; at two hours a day, about 11. The full breakdown is in [`ROADMAP.md`](ROADMAP.md).
 
-## Progress
-
-Tick a stage by changing `[ ]` to `[x]`.
-
-| # | Stage | Folder | Done |
-|---|-------|--------|------|
-| 1 | Setup and tools | `01-setup-and-tools` | [ ] |
-| 2 | Python | `02-python` | [ ] |
-| 3 | SQL | `03-sql` | [ ] |
-| 4 | Maths and statistics | `04-maths-and-statistics` | [ ] |
-| 5 | Cleaning and exploring data | `05-cleaning-and-exploring-data` | [ ] |
-| 6 | Classical machine learning | `06-classical-machine-learning` | [ ] |
-| 7 | Evaluation and experiments | `07-evaluation-and-experiments` | [ ] |
-| 8 | Deep learning | `08-deep-learning` | [ ] |
-| 9 | Shipping and engineering | `09-shipping-and-engineering` | [ ] |
-| 10 | LLMs and applications | `10-llms-and-applications` | [ ] |
-| 11 | Portfolio and the job | `11-portfolio-and-the-job` | [ ] |
+1. **Setup and tools** ([`01-setup-and-tools`](01-setup-and-tools)) — Python, an editor, git, and enough command line to not fight the machine.
+2. **Python** ([`02-python`](02-python)) — the language itself, up to a 200-line script with tests.
+3. **SQL** ([`03-sql`](03-sql)) — selecting, joining, grouping, windows, CTEs.
+4. **Maths and statistics** ([`04-maths-and-statistics`](04-maths-and-statistics)) — linear algebra, calculus, probability, and the statistics I actually use.
+5. **Cleaning and exploring data** ([`05-cleaning-and-exploring-data`](05-cleaning-and-exploring-data)) — pandas, missing data, types, and the first honest look at a dataset.
+6. **Classical machine learning** ([`06-classical-machine-learning`](06-classical-machine-learning)) — regression, trees, and the scikit-learn workflow.
+7. **Evaluation and experiments** ([`07-evaluation-and-experiments`](07-evaluation-and-experiments)) — splitting data honestly, picking a metric, cross-validation, keeping track of what I tried.
+8. **Deep learning** ([`08-deep-learning`](08-deep-learning)) — tensors, gradients, and a training loop written by hand before leaning on a framework.
+9. **Shipping and engineering** ([`09-shipping-and-engineering`](09-shipping-and-engineering)) — turning a notebook into a script, a service, and something that still runs next week.
+10. **LLMs and applications** ([`10-llms-and-applications`](10-llms-and-applications)) — prompting, retrieval, tool use, and evaluating the output instead of trusting it.
+11. **Portfolio and the job** ([`11-portfolio-and-the-job`](11-portfolio-and-the-job)) — writing the projects up, the CV, and the interviews.
 
 ## How I work
 
-- One folder per stage. Nothing gets filed outside its stage.
-- A notebook or a script per topic, named for the topic: `groupby-and-window-functions.ipynb`, not `lesson-4.ipynb`.
+- One folder per stage, one folder per block inside it. Nothing gets filed outside its stage.
+- Files are named for what they do: `groupby-and-window-functions.ipynb`, not `lesson-4.ipynb`.
 - Notes and code live together. If I learned something the hard way, it goes in the same folder, not in a separate notes repo.
 - Anything worth showing gets pulled into `projects/` and written up there. The stage folder keeps the messy original.
+- A block is done when its test passes, not when the chapter ends.
 
 Started December 2026.
