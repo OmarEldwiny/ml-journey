@@ -1,7 +1,7 @@
 # Daily entries
 
-One file per day. The box at the bottom of each entry is the only input to every number in the README.
+One file per day. The boxes at the bottom of each entry are the only input to every number in the README.
 
-| Date | Block | Done |
+| Date | Blocks | Done |
 |---|---|---|
-| [2026-12-20](2026-12-20.md) | 0.1 Python and an editor that runs your file |  |
+| [2026-12-20](2026-12-20.md) | 0.1 Python and an editor that runs your file · 0.2 A notebook that opens someone else's data · 0.3 Git as a habit, not a ceremony | 0 of 3 |
