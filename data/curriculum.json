@@ -370,10 +370,10 @@
      "id": "4.2",
      "title": "pandas: five questions, five chains",
      "hours": 6.38,
-     "read": "Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3, and Python for Data Analysis ch. 8 Data Wrangling: Join, Combine and Reshape, for the merge semantics.",
-     "datacamp": "Joining Data with pandas, all four chapters",
-     "apply": "Merge three tables into one summary: one inner join, one left join with a fill, one concat.",
-     "check": "You predict the row count before every merge, and you are right."
+     "read": "Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3 notebooks cover the same ground as runnable cells.",
+     "datacamp": "Data Manipulation with pandas, all four chapters",
+     "apply": "Load titanic and answer five questions with five chained operations. No loops, no intermediate variables.",
+     "check": "Each answer is one expression you can read out loud from left to right."
     },
     {
      "id": "4.3",
