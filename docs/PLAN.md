@@ -35,7 +35,7 @@ piece that belongs in the portfolio.
 
 read 2 h · DataCamp 1 h · code 7 h · checkpoint 1.5 h · 3 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 0.1 | Python and an editor that runs your file | 2.8 | Write mean.py: read a CSV with the csv module, print the mean of one numeric column, no pandas. |
 | 0.2 | A notebook that opens someone else's data | 2.8 | New Colab notebook, load a Kaggle CSV straight from its URL, draw 3 charts with matplotlib. |
@@ -95,7 +95,7 @@ Done when:
 
 read 10 h · DataCamp 12 h · code 48 h · checkpoint 10.5 h · 6 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 1.1 | Functions and conditionals | 9.9 | grades.py: read a CSV of names and scores, print each name with a letter grade, one function per grade band. |
 | 1.2 | Loops and exceptions | 9.9 | Add a --min flag to grades.py with argparse. A bad flag prints one message and exits 2, not a traceback. |
@@ -183,7 +183,7 @@ Done when:
 
 read 5 h · DataCamp 10 h · code 30 h · checkpoint 6.8 h · 6 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 2.1 | Selecting and filtering | 6.4 | Load any CSV into SQLite, then write 10 SELECT and WHERE queries that answer questions you actually have about it. |
 | 2.2 | Aggregates and grouping | 6.4 | Five GROUP BY queries with HAVING: monthly counts, an average per category, the top 3 groups. |
@@ -271,7 +271,7 @@ Done when:
 
 read 30 h · DataCamp 12 h · code 38 h · checkpoint 12 h · 7 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 3.1 | Linear algebra, visually first | 9.7 | Write dot, matmul, transpose and a 2x2 inverse in pure Python, then check all four against numpy on random matrices. |
 | 3.2 | Linear algebra, properly | 9.7 | Do problem sets 1 and 2 from 18.06 and check against the published solutions after you finish, not before. |
@@ -369,7 +369,7 @@ Done when:
 
 read 8 h · DataCamp 10 h · code 27 h · checkpoint 6.8 h · 6 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 4.1 | NumPy arrays instead of loops | 6.4 | Ten drills: broadcasting, boolean masks, fancy indexing, np.where. Each answer is one line with no loop. |
 | 4.2 | pandas: five questions, five chains | 6.4 | Merge three tables into one summary: one inner join, one left join with a fill, one concat. |
@@ -457,7 +457,7 @@ Done when:
 
 read 30 h · DataCamp 24 h · code 66 h · checkpoint 18 h · 8 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 5.1 | What a model actually is | 12.8 | Iris in 12 lines: split, fit, predict, score. Then fit on the test set on purpose and watch the score lie. |
 | 5.2 | Nearest neighbours and naive Bayes, by hand | 12.8 | Write kNN and naive Bayes in numpy, about 60 lines each, then compare accuracy with sklearn on the same split. |
@@ -564,7 +564,7 @@ Done when:
 
 read 12 h · DataCamp 5 h · code 18 h · checkpoint 5.2 h · 5 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 6.1 | What makes a model good | 6 | Take your stage 5 model and write the 10 rules of ML that apply to it, one sentence each on how you meet or break it. |
 | 6.2 | Metrics you can compute by hand | 6 | From a confusion matrix, compute precision, recall, F1 and the ROC points for three thresholds by hand, then check with sklearn. |
@@ -643,7 +643,7 @@ Done when:
 
 read 25 h · DataCamp 8 h · code 77 h · checkpoint 16.5 h · 6 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 7.1 | The whole picture in a week | 15.6 | Run every lab. In one of them change the architecture and record what the accuracy did. |
 | 7.2 | Backprop, by hand | 15.6 | Write a two layer net in numpy with manual gradients, train it on 5,000 MNIST rows, print the loss every epoch. |
@@ -732,7 +732,7 @@ Done when:
 
 read 8 h · DataCamp 8 h · code 34 h · checkpoint 7.5 h · 5 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 8.1 | An API around the model | 8.5 | POST /predict with a pydantic input model, a 422 on bad input, and a /health endpoint. |
 | 8.2 | Tests that catch the next bug | 8.5 | Five pytest tests: happy path, bad input, missing field, a known answer case, and the output shape. Then run them in GitHub Actions. |
@@ -811,7 +811,7 @@ Done when:
 
 read 12 h · DataCamp 12 h · code 46 h · checkpoint 10.5 h · 6 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 9.1 | How these models work, and how they are trained | 9.9 | Tokenise 20 of your own sentences with two tokenizers and compare the token counts and the split points. |
 | 9.2 | Calling a model in code | 9.9 | A script with retries, a timeout, a token counter, and a cost line per call. |
@@ -899,7 +899,7 @@ Done when:
 
 read 8 h · DataCamp 0 h · code 32 h · checkpoint 6 h · 5 blocks
 
-| Block | | Hours | What you build |
+| Block | Title | Hours | What you build |
 |---|---|---|---|
 | 10.1 | Pick the three | 6.8 | For each candidate project, write the problem in one line and the result in one line with a number in it. |
 | 10.2 | The README that gets read | 6.8 | Rewrite three READMEs: problem, result with a number, one image, how to run it, limitations. |
