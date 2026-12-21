@@ -14,8 +14,8 @@ Source: [the training plan](https://files.instinct.com/hzs8wra7f2ve-your-free-da
 |---|---|
 | Introduction to Python | 0.1, 1.1, 1.3, 4.1 |
 | Intermediate Python | 1.2, 1.6 |
-| Data Manipulation with Pandas | no block names it |
-| Joining Data with Pandas | 4.2, 4.3 |
+| Data Manipulation with Pandas | 4.2 |
+| Joining Data with Pandas | 4.3 |
 | Introduction to Statistics in Python | 3.3, 3.4, 3.5 |
 | Data Visualization with Seaborn | 4.5 |
 | Exploratory Data Analysis in Python | 4.4 |
@@ -320,10 +320,10 @@ read 8 h · DataCamp 10 h · code 27 h · checkpoint 6.8 h · 0 of 6 blocks tick
 
 ### ☐ 4.2 pandas: five questions, five chains · 6.4 h
 
-- **Read or watch:** Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3, and Python for Data Analysis ch. 8 Data Wrangling: Join, Combine and Reshape, for the merge semantics.
-- **DataCamp:** Joining Data with pandas, all four chapters · **already done before day 1** (Joining Data with Pandas)
-- **Apply:** Merge three tables into one summary: one inner join, one left join with a fill, one concat.
-- **You got it when:** You predict the row count before every merge, and you are right.
+- **Read or watch:** Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3 notebooks cover the same ground as runnable cells.
+- **DataCamp:** Data Manipulation with pandas, all four chapters · **already done before day 1** (Data Manipulation with Pandas)
+- **Apply:** Load titanic and answer five questions with five chained operations. No loops, no intermediate variables.
+- **You got it when:** Each answer is one expression you can read out loud from left to right.
 - **Project:** [`projects/05-cleaning-and-exploring-data/4.2-pandas-five-questions`](projects/05-cleaning-and-exploring-data/4.2-pandas-five-questions/)
 
 ### ☐ 4.3 Joining tables · 6.4 h

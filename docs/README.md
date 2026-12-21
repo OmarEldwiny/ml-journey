@@ -3,6 +3,7 @@
 The training plan, as markdown, inside the repo. Two generated files:
 
 - [`PLAN.md`](PLAN.md) — the plan in full: 11 stages, 63 blocks, 11 checkpoints and the questions to answer before each one.
+- [`PLAN.md#prior-credit`](PLAN.md#prior-credit) — the DataCamp courses finished before day 1 and the blocks they cover.
 
 63 blocks, 11 stages, 675 hours, 423 of them code.
 
