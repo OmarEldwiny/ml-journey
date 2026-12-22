@@ -1,0 +1,5 @@
+{
+  "hours_per_day": 3.5,
+  "note": "How much work a day carries. daily.py hands out unfinished blocks in path order until this many hours are covered, always at least one block, never crossing a stage checkpoint. 3.5 matches the six-to-eight-month estimate for 771 hours at 3-4 hours a day.",
+  "updated": "2026-12-22"
+}
