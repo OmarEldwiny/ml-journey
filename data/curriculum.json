@@ -1,21 +1,21 @@
 {
- "source": "https://files.instinct.com/hzs8wra7f2ve-your-free-data-science-and-ml/training-plan",
- "start_date": "2026-12-20",
- "total_hours": 675,
- "block_count": 63,
+ "source": "https://files.instinct.com/trzn85qcc2k8-your-data-science-path-rebuilt",
+ "start_date": "2026-12-22",
+ "total_hours": 771,
+ "block_count": 81,
  "stages": [
   {
    "num": 0,
    "title": "Setup and tools",
    "folder": "01-setup-and-tools",
    "hours": 10,
-   "days": 10,
+   "days": 3,
    "split": {
     "read": 2,
     "datacamp": 1,
     "code": 7
    },
-   "objective": "You have Python, an editor, a notebook and a repo, and something of yours runs on the internet.",
+   "objective": "Python, an editor, a notebook and a repo, with something of yours running on the internet.",
    "block_hours": 2.83,
    "checkpoint_hours": 1.5,
    "blocks": [
@@ -60,168 +60,307 @@
    "quiz": [
     "Colab gives you a free GPU. What breaks if you build a six hour training job on it?",
     "You edited a notebook in Colab and closed the tab. What did you lose, and where should it have been?",
-    "What does git commit record that saving the file does not?",
-    "You push a notebook with 3 charts but no data file and no random seed. What can a reader not do?",
-    "Why does the path tell you not to install Anaconda?"
-   ]
+    "What does git commit record that saving the file does not?"
+   ],
+   "dataset": {
+    "name": "Palmer Archipelago penguins",
+    "href": "https://www.kaggle.com/datasets/parulpandey/palmer-archipelago-antarctica-penguin-data",
+    "size": "3 small CSVs",
+    "licence": "CC0",
+    "why": "Three files, a few hundred rows, no cleaning needed. The point of section 0 is that the notebook runs, not that the data is interesting."
+   }
   },
   {
    "num": 1,
-   "title": "Python",
+   "title": "Python and the tools around it",
    "folder": "02-python",
-   "hours": 70,
-   "days": 70,
+   "hours": 19,
+   "days": 5,
    "split": {
-    "read": 10,
-    "datacamp": 12,
-    "code": 48
+    "read": 0,
+    "datacamp": 17,
+    "code": 2
    },
-   "objective": "You can write a 200 line script that reads files, survives bad input, and has tests, without copying from a tutorial.",
-   "block_hours": 9.92,
-   "checkpoint_hours": 10.5,
+   "objective": "A tested package you can import from anywhere, and git used as a habit before the repo grows.",
+   "block_hours": 2.69,
+   "checkpoint_hours": 2.85,
    "blocks": [
     {
      "id": "1.1",
-     "title": "Functions and conditionals",
-     "hours": 9.92,
-     "read": "CS50P week 0 Functions, Variables and week 1 Conditionals: lecture plus the problem set.",
-     "datacamp": "Introduction to Python, ch. 1 Python Basics and ch. 2 Python Lists",
-     "apply": "grades.py: read a CSV of names and scores, print each name with a letter grade, one function per grade band.",
-     "check": "You change the grade bands in one place and every row follows."
+     "title": "Functions in Python",
+     "hours": 2.69,
+     "read": "Nothing separate. The course is the reading.",
+     "datacamp": "Introduction to Functions in Python, every chapter and every exercise (3 hours).",
+     "apply": "Turn your mean.py from section 0 into functions: one per job, a docstring each, no printing inside them.",
+     "check": "You can call the same function on two different files without editing it."
     },
     {
      "id": "1.2",
-     "title": "Loops and exceptions",
-     "hours": 9.92,
-     "read": "CS50P week 2 Loops and week 3 Exceptions.",
-     "datacamp": "Intermediate Python, ch. 4 Loops",
-     "apply": "Add a --min flag to grades.py with argparse. A bad flag prints one message and exits 2, not a traceback.",
-     "check": "You can make it crash on purpose and it does not print a traceback."
+     "title": "Python Toolbox",
+     "hours": 2.69,
+     "read": "Nothing. Bring the messy file from section 0.",
+     "datacamp": "Python Toolbox, every chapter and every exercise (4 hours).",
+     "apply": "Rewrite one loop in your cleaning code as a comprehension, and stream a large CSV with a generator instead of list().",
+     "check": "The script handles a file bigger than your memory without dying."
     },
     {
      "id": "1.3",
-     "title": "Libraries, and the first test",
-     "hours": 9.92,
-     "read": "CS50P week 4 Libraries and week 5 Unit Tests.",
-     "datacamp": "Introduction to Python, ch. 3 Functions and Packages; Writing Functions in Python, ch. 1 Best Practices",
-     "apply": "Move the parsing into grades/io.py and write 3 pytest tests: empty file, missing column, a normal file.",
-     "check": "pytest -q passes, and it fails when you break the parser on purpose."
+     "title": "Writing Functions in Python",
+     "hours": 2.69,
+     "read": "pytest's getting-started page, the first page only.",
+     "datacamp": "Writing Functions in Python, every chapter and every exercise (4 hours).",
+     "apply": "A clean/ folder with six functions you will reuse in section 2, and ten pytest tests. One test must assert a specific error.",
+     "check": "pytest runs green from a fresh clone, and the section 2 notebook imports the module instead of copying code."
     },
     {
      "id": "1.4",
-     "title": "Files and regular expressions",
-     "hours": 9.92,
-     "read": "CS50P week 6 File I/O and week 7 Regular Expressions.",
-     "datacamp": "Introduction to Importing Data in Python, ch. 1 Introduction and flat files",
-     "apply": "Read a log where dates appear as 2026-01-05, 05/01/2026 and Jan 5 2026, and print one ISO date per line.",
-     "check": "It handles all three formats over 50 lines, and a line it cannot parse goes to skipped.txt instead of crashing."
+     "title": "Developing Python Packages",
+     "hours": 2.69,
+     "read": "Nothing separate.",
+     "datacamp": "Developing Python Packages, every chapter and every exercise (4 hours).",
+     "apply": "Turn clean/ into a package with an __init__.py and a README, importable from any folder with one pip install -e .",
+     "check": "A fresh terminal can import it from anywhere without you touching sys.path."
     },
     {
      "id": "1.5",
-     "title": "Classes, and code that stays readable",
-     "hours": 9.92,
-     "read": "CS50P week 8 Object-Oriented Programming and week 9 Et Cetera.",
-     "datacamp": "Software Engineering Principles in Python, ch. 2 Writing a Python Module and ch. 3 Utilizing Classes",
-     "apply": "Wrap the report in a class Report with load(), summary() and write(). main() becomes 5 lines.",
-     "check": "You can add a second report type as a subclass without editing an existing line."
+     "title": "Introduction to Git",
+     "hours": 2.69,
+     "read": "Pro Git chapters 2 and 3, as a reference beside the course.",
+     "datacamp": "Introduction to Git, every chapter and every exercise (2 hours).",
+     "apply": "Five commits on the package with real messages, one branch, one merge.",
+     "check": "git log --oneline reads like a list of decisions, not a list of saves."
     },
     {
      "id": "1.6",
-     "title": "The reps that make it stick",
-     "hours": 9.92,
-     "read": "freeCodeCamp Scientific Computing with Python: the five certification projects, in order.",
-     "datacamp": "Intermediate Python, ch. 1 Matplotlib, ch. 2 Dictionaries & Pandas, ch. 3 Logic, Control Flow and Filtering, ch. 5 Case Study: Hacker Statistics",
-     "apply": "Do all five freeCodeCamp projects: Arithmetic Formatter, Time Calculator, Budget App, Polygon Area Calculator, Probability Calculator.",
-     "check": "All five pass freeCodeCamp's own test suite, and you did not open the solutions."
+     "title": "Intermediate Git",
+     "hours": 2.69,
+     "read": "Pro Git chapter 3, the remote and branching parts.",
+     "datacamp": "Intermediate Git, every chapter and every exercise (2 hours).",
+     "apply": "Push the package to GitHub, work on a branch, open a pull request against your own main, merge it, then revert a commit you regret.",
+     "check": "You can undo a pushed commit and say what happened to the history."
     }
    ],
    "checkpoint": {
-    "title": "A command line tool that reads a CSV",
+    "title": "A package with tests, on a branch",
     "done": [
-     "python tool.py data.csv works on a file you did not create",
-     "Three tests pass, and one of them covers a bad file",
-     "README says what it does, how to run it, and what it does not handle"
+     "Six functions in an installable package",
+     "Ten tests, one of them expecting a specific error",
+     "A branch, a pull request and a merge you did yourself"
     ],
-    "self_check": "Run it on a file with a missing column and a duplicated row. If it dies with a traceback, it is not done.",
-    "carries": "Stage 2 loads the same CSV into a database, and the parsing habits carry into every stage after this."
+    "self_check": "Delete the notebook and rerun it. If it still works, the package is real.",
+    "carries": "clean/ becomes the spine of section 2, and every later project imports it."
    },
    "quiz": [
-    "What is the difference between is and == in Python, and which one do you use against None?",
-    "A function returns None when you expected a list. Name the two most common causes.",
-    "Why does open() belong inside a with block?",
-    "You write except Exception: pass. What did you do to your debugging?",
-    "Why does a mutable default argument, def f(acc=[]), bite?",
-    "When does a dict beat a list for counting things?"
-   ]
+    "Why is def f(acc=[]) a bug?",
+    "When is a comprehension worse than a loop?",
+    "What does a generator buy you on a 4 GB CSV?"
+   ],
+   "dataset": {
+    "name": "Netflix Movies and TV Shows",
+    "href": "https://www.kaggle.com/datasets/shivamb/netflix-shows",
+    "size": "one CSV, about 8,800 rows",
+    "licence": "CC0",
+    "why": "Dates written as text, durations like '90 min', country and cast as comma lists, missing directors. Every function in the module has something real to parse and a case to test."
+   }
   },
   {
    "num": 2,
-   "title": "SQL",
-   "folder": "03-sql",
-   "hours": 45,
-   "days": 45,
+   "title": "Data preparation, first pass",
+   "folder": "03-data-preparation",
+   "hours": 32,
+   "days": 9,
    "split": {
-    "read": 5,
-    "datacamp": 10,
-    "code": 30
+    "read": 0,
+    "datacamp": 24,
+    "code": 8
    },
-   "objective": "You can answer a business question with one query you can defend, including joins, windows and CTEs.",
-   "block_hours": 6.38,
-   "checkpoint_hours": 6.75,
+   "objective": "A messy dataset becomes a table you trust, and the preparation a model needs is done inside a pipeline.",
+   "block_hours": 3.02,
+   "checkpoint_hours": 4.8,
    "blocks": [
     {
      "id": "2.1",
+     "title": "Introduction to Importing Data in Python",
+     "hours": 3.02,
+     "read": "Nothing separate. The course is the reading.",
+     "datacamp": "Introduction to Importing Data in Python, every chapter and every exercise (3 hours).",
+     "apply": "Load the same dataset three ways: a local CSV, an Excel sheet, and a URL. Compare the three frames.",
+     "check": "You can say which import lost a column, and why."
+    },
+    {
+     "id": "2.2",
+     "title": "Cleaning Data in Python",
+     "hours": 3.02,
+     "read": "pandas user guide, the pages on missing data and duplicates.",
+     "datacamp": "Cleaning Data in Python, every chapter and every exercise (4 hours).",
+     "apply": "On a dataset with real problems: diagnose before fixing, and log every fix as a line with its reason.",
+     "check": "Every dropped row has a written reason, and the count matches the log."
+    },
+    {
+     "id": "2.3",
+     "title": "Working with Dates and Times in Python",
+     "hours": 3.02,
+     "read": "pandas user guide, the time series pages on parsing and resampling.",
+     "datacamp": "Working with Dates and Times in Python, every chapter and every exercise (4 hours).",
+     "apply": "Parse a column with two date formats and a time zone, then resample one metric by week and by month.",
+     "check": "You can say what happens to the weekly numbers when the clocks change."
+    },
+    {
+     "id": "2.4",
+     "title": "Working with Categorical Data in Python",
+     "hours": 3.02,
+     "read": "pandas user guide, the categorical data page.",
+     "datacamp": "Working with Categorical Data in Python, every chapter and every exercise (4 hours).",
+     "apply": "Turn a free-text column into categories: normalise the spellings, merge the rare ones, set an order that exists in the world.",
+     "check": "No category was invented, and every merge is listed with its reason."
+    },
+    {
+     "id": "2.5",
+     "title": "Intermediate Importing Data in Python",
+     "hours": 3.02,
+     "read": "Nothing separate.",
+     "datacamp": "Intermediate Importing Data in Python, every chapter and every exercise (2 hours).",
+     "apply": "Pull a dataset from an API and from a web page, and save both to a file so the next run does not need the network.",
+     "check": "The notebook runs with the wifi off."
+    },
+    {
+     "id": "2.6",
+     "title": "Preprocessing for Machine Learning in Python",
+     "hours": 3.02,
+     "read": "scikit-learn user guide, the preprocessing pages.",
+     "datacamp": "Preprocessing for Machine Learning in Python, every chapter and every exercise (4 hours).",
+     "apply": "Take the cleaned table and prepare it for a model: missing values, encoding, scaling, and a train/test split done before any of it.",
+     "check": "Every transformation happens inside a pipeline that can be fitted on the training rows alone."
+    },
+    {
+     "id": "2.7",
+     "title": "Introduction to Data Visualization with Matplotlib",
+     "hours": 3.02,
+     "read": "Nothing separate.",
+     "datacamp": "Introduction to Data Visualization with Matplotlib, every chapter and every exercise (4 hours).",
+     "apply": "Five charts from your cleaned data, each with a title that is a claim and an axis that starts where it should.",
+     "check": "You can say why each chart is a bar, a line, a histogram or a scatter."
+    },
+    {
+     "id": "2.8",
+     "title": "Data Communication Concepts",
+     "hours": 3.02,
+     "read": "Nothing separate.",
+     "datacamp": "Data Communication Concepts, every chapter and every exercise (3 hours).",
+     "apply": "Write the five findings of your dataset as five sentences, each with the number and the action it implies.",
+     "check": "Any sentence with a percentage and no comparison gets deleted."
+    },
+    {
+     "id": "2.9",
+     "title": "The two preparation projects",
+     "hours": 3.02,
+     "read": "Nothing. This block is work.",
+     "datacamp": "Customer Analytics: Preparing Data for Modeling (2 hours) and Exploring Airbnb Market Trends (2 hours), both in the track.",
+     "apply": "Both projects, then your own messy dataset: the cleaning notebook and the cleaning log.",
+     "check": "Someone else can read the log and reproduce the final table without asking you a question."
+    }
+   ],
+   "checkpoint": {
+    "title": "A dataset you can trust",
+    "done": [
+     "A messy public dataset, chosen because it is messy",
+     "A cleaning log: what was found, what was done, why, and what it would break",
+     "Five questions answered, five charts, each with its conclusion under it"
+    ],
+    "self_check": "Rerun the notebook from the raw file. If the final table changes, something was not written down.",
+    "carries": "The cleaned table is the input to section 7's models, and this notebook is the first portfolio project."
+   },
+   "quiz": [
+    "When is dropping rows the right call?",
+    "Why is imputing the mean a decision, not a cleanup?",
+    "What is the tell that a date column is being read as text?",
+    "Why does preprocessing belong inside a pipeline?"
+   ],
+   "dataset": {
+    "name": "Medical Appointment No Shows",
+    "href": "https://www.kaggle.com/datasets/joniarroba/noshowappointments",
+    "size": "10.74 MB, 110,527 rows",
+    "licence": "CC BY-NC-SA 4.0",
+    "why": "Real dirt: two date columns, a neighbourhood column with missing values, ages of -1, and a target worth studying. Messy enough that the cleaning log has to be written."
+   }
+  },
+  {
+   "num": 3,
+   "title": "SQL",
+   "folder": "04-sql",
+   "hours": 55,
+   "days": 16,
+   "split": {
+    "read": 8,
+    "datacamp": 10,
+    "code": 37
+   },
+   "objective": "A business question answered with one query you can defend, and the three DataCamp SQL courses behind it.",
+   "block_hours": 6.68,
+   "checkpoint_hours": 8.25,
+   "blocks": [
+    {
+     "id": "3.1",
      "title": "Selecting and filtering",
-     "hours": 6.38,
+     "hours": 6.68,
      "read": "SQLBolt, every lesson up to and including the joins, in the browser.",
      "datacamp": "Introduction to SQL, both chapters (Relational Databases, Querying)",
      "apply": "Load any CSV into SQLite, then write 10 SELECT and WHERE queries that answer questions you actually have about it.",
      "check": "You can write a WHERE with three conditions and predict the row count before running it."
     },
     {
-     "id": "2.2",
+     "id": "3.2",
      "title": "Aggregates and grouping",
-     "hours": 6.38,
+     "hours": 6.68,
      "read": "Kaggle Intro to SQL, the first two lessons: getting started with SQL and BigQuery, then SELECT, FROM and WHERE.",
      "datacamp": "Intermediate SQL, ch. 3 Aggregate Functions and ch. 4 Sorting and Grouping",
      "apply": "Five GROUP BY queries with HAVING: monthly counts, an average per category, the top 3 groups.",
      "check": "You can say why WHERE cannot filter a SUM() and HAVING can."
     },
     {
-     "id": "2.3",
+     "id": "3.3",
      "title": "Joins",
-     "hours": 6.38,
+     "hours": 6.68,
      "read": "pgexercises, the Basic section and the Joins and Subqueries section.",
      "datacamp": "Joining Data in SQL, ch. 1 Introducing Inner Joins and ch. 2 Outer, Cross and Self Joins",
      "apply": "Build a two table schema, then write six joins: inner, left, one that drops rows, one that duplicates them on purpose.",
      "check": "You can say why the row count went up after a join, without guessing."
     },
     {
-     "id": "2.4",
+     "id": "3.4",
      "title": "Subqueries and CTEs",
-     "hours": 6.38,
+     "hours": 6.68,
      "read": "pgexercises, the second half of Joins and Subqueries.",
      "datacamp": "Joining Data in SQL, ch. 4 Subqueries",
      "apply": "Rewrite the three ugliest queries from 2.3 as CTEs, each CTE doing exactly one thing.",
      "check": "Each query now reads top to bottom like a sentence."
     },
     {
-     "id": "2.5",
+     "id": "3.5",
      "title": "Windows",
-     "hours": 6.38,
+     "hours": 6.68,
      "read": "Kaggle Advanced SQL, the analytic functions lessons.",
      "datacamp": "Nothing new: Kaggle Advanced SQL is the material for this block",
      "apply": "On one table: a running total, a rank per group, and a 7 day moving average.",
      "check": "You can explain ROW_NUMBER, RANK and DENSE_RANK on a tie you built yourself."
     },
     {
-     "id": "2.6",
+     "id": "3.6",
      "title": "The game",
-     "hours": 6.38,
+     "hours": 6.68,
      "read": "SQL Murder Mystery, the whole thing.",
      "datacamp": "Nothing new. This is the test.",
      "apply": "Solve it and commit the query trail, dead ends included.",
      "check": "You got the murderer with queries only, never by eyeballing a table."
+    },
+    {
+     "id": "3.7",
+     "title": "The three DataCamp SQL courses",
+     "hours": 6.68,
+     "read": "Nothing separate.",
+     "datacamp": "Introduction to SQL (1 hour), Intermediate SQL (6 hours), Joining Data in SQL (3 hours), plus the track's SQL project.",
+     "apply": "Redo three of your ten queries in the DataCamp style: CTEs instead of nesting, explicit join types, a window instead of a self join.",
+     "check": "The rewritten queries give the same numbers, and read better."
     }
    ],
    "checkpoint": {
@@ -235,91 +374,86 @@
     "carries": "These queries are the reference you check your pandas joins against in stage 4."
    },
    "quiz": [
-    "INNER and LEFT JOIN in one sentence, and which one can silently lose rows?",
     "Why can WHERE not filter an aggregate?",
     "COUNT(*) and COUNT(column): what is the difference on a nullable column?",
-    "You join orders to items and total revenue doubles. What happened?",
-    "What does a window function give you that GROUP BY cannot?",
-    "What is a CTE for, apart from looking tidy?"
-   ]
+    "You join orders to items and total revenue doubles. What happened?"
+   ],
+   "dataset": {
+    "name": "Brazilian E-Commerce by Olist",
+    "href": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "size": "9 CSVs, 9 MB zipped, 126 MB unzipped",
+    "licence": "CC BY-NC-SA 4.0",
+    "why": "Nine related tables with keys that actually join, so the ten SQL questions can be real questions: revenue by state, delivery late by seller, repeat customers."
+   }
   },
   {
-   "num": 3,
-   "title": "Maths and statistics",
-   "folder": "04-maths-and-statistics",
-   "hours": 80,
-   "days": 80,
+   "num": 4,
+   "title": "Statistics",
+   "folder": "05-statistics",
+   "hours": 77,
+   "days": 22,
    "split": {
-    "read": 30,
-    "datacamp": 12,
-    "code": 38
+    "read": 12,
+    "datacamp": 20,
+    "code": 45
    },
-   "objective": "You can derive what a model is doing, and run and read a hypothesis test without a library hiding it.",
-   "block_hours": 9.71,
-   "checkpoint_hours": 12.0,
+   "objective": "You can run an experiment analysis end to end and defend the decision in one paragraph.",
+   "block_hours": 10.91,
+   "checkpoint_hours": 11.55,
    "blocks": [
     {
-     "id": "3.1",
-     "title": "Linear algebra, visually first",
-     "hours": 9.71,
-     "read": "3Blue1Brown, the Essence of Linear Algebra series, all 16 short videos.",
-     "datacamp": "Nothing yet: this section is visual, and DataCamp starts at 3.3",
-     "apply": "Write dot, matmul, transpose and a 2x2 inverse in pure Python, then check all four against numpy on random matrices.",
-     "check": "Your matmul matches numpy on a 3x4 times 4x2, and you can draw what a projection does."
-    },
-    {
-     "id": "3.2",
-     "title": "Linear algebra, properly",
-     "hours": 9.71,
-     "read": "MIT 18.06 lectures 1 to 15, with Gilbert Strang. DSFS ch. 4 Linear Algebra alongside for the code.",
-     "datacamp": "Nothing new",
-     "apply": "Do problem sets 1 and 2 from 18.06 and check against the published solutions after you finish, not before.",
-     "check": "You can explain what a basis is using a matrix you built, not the definition from the book."
-    },
-    {
-     "id": "3.3",
+     "id": "4.1",
      "title": "Describing data",
-     "hours": 9.71,
+     "hours": 10.91,
      "read": "PSDS ch. 1 Exploratory Data Analysis; DSFS ch. 5 Statistics.",
      "datacamp": "Introduction to Statistics in Python, ch. 1 Summary Statistics",
      "apply": "Compute mean, median, trimmed mean, variance and the five number summary by hand, then the same in pandas, then explain each gap.",
      "check": "You can say why the mean of a skewed column misleads, using your own numbers."
     },
     {
-     "id": "3.4",
+     "id": "4.2",
      "title": "Distributions and the central limit theorem",
-     "hours": 9.71,
+     "hours": 10.91,
      "read": "PSDS ch. 2 Data and Sampling Distributions.",
      "datacamp": "Introduction to Statistics in Python, ch. 3 More Distributions and the Central Limit Theorem; Sampling in Python, ch. 3 Sampling Distributions",
      "apply": "Draw 10,000 samples of size 30 from an exponential distribution and plot the distribution of their means.",
      "check": "The plot is normal even though the data is not, and you can say what that buys you for a confidence interval."
     },
     {
-     "id": "3.5",
+     "id": "4.3",
      "title": "Probability you can simulate",
-     "hours": 9.71,
+     "hours": 10.91,
      "read": "DSFS ch. 6 Probability.",
      "datacamp": "Introduction to Statistics in Python, ch. 2 Random Numbers and Probability",
      "apply": "Monte Carlo Monty Hall and the birthday problem in 20 lines each, then compare with the formula.",
      "check": "Your simulation lands within a percent of the theory, and you can win the Monty Hall argument."
     },
     {
-     "id": "3.6",
+     "id": "4.4",
      "title": "Hypothesis tests, by hand then by library",
-     "hours": 9.71,
+     "hours": 10.91,
      "read": "PSDS ch. 3 Statistical Experiments and Significance Testing; DSFS ch. 7 Hypothesis and Inference.",
      "datacamp": "Hypothesis Testing in Python, ch. 1 Hypothesis Testing Fundamentals and ch. 2 Two-Sample and ANOVA Tests",
      "apply": "Two sample t-test on a real dataset: compute t and p with the formulas, then check with scipy, then write the conclusion in one sentence.",
      "check": "Your hand p-value matches scipy to 3 decimals, and your sentence says what the p-value is not."
     },
     {
-     "id": "3.7",
+     "id": "4.5",
      "title": "Gradient descent, the engine of everything after",
-     "hours": 9.71,
+     "hours": 10.91,
      "read": "DSFS ch. 8 Gradient Descent.",
      "datacamp": "Introduction to Regression with statsmodels in Python, ch. 1 Simple Linear Regression Modeling",
      "apply": "Fit a line to noisy data by gradient descent from scratch, plot the loss per epoch, compare the coefficients with statsmodels.",
      "check": "Coefficients within 1% of statsmodels, and the loss curve falls and then flattens."
+    },
+    {
+     "id": "4.6",
+     "title": "The DataCamp statistics pathway",
+     "hours": 10.91,
+     "read": "Practical Statistics for Data Scientists, the chapters that match each course.",
+     "datacamp": "Introduction to Regression with statsmodels (4 h), Sampling (4 h), Hypothesis Testing (4 h), Experimental Design (4 h), Intermediate Regression with statsmodels (4 h).",
+     "apply": "One model with an interaction and one categorical predictor, interpreted in a sentence a manager would understand.",
+     "check": "You can say what the interaction means without pointing at a coefficient table."
     }
    ],
    "checkpoint": {
@@ -333,32 +467,92 @@
     "carries": "This test machinery is what stage 6 turns on a model's errors."
    },
    "quiz": [
-    "A p-value of 0.03 does not mean the effect is large. What does it mean?",
     "You run 20 tests and one comes back at p = 0.04. What should you think?",
     "Why does a 95% confidence interval narrow as n grows, and what does that not tell you?",
-    "Type I and Type II error, in the language of a smoke alarm.",
-    "Why is the median more useful than the mean on income data?",
-    "You compare five groups with five t-tests. Why is ANOVA the right test?",
-    "What does the central limit theorem promise, and about what?"
-   ]
+    "Type I and Type II error, in the language of a smoke alarm."
+   ],
+   "dataset": {
+    "name": "Cookie Cats A/B test",
+    "href": "https://www.kaggle.com/datasets/yufengsui/mobile-games-ab-testing",
+    "size": "2.8 MB, 90,189 players",
+    "licence": "not stated on the page (it is DataCamp's own project data)",
+    "why": "A real randomised test with a gate placement, retention and game rounds. Small enough to compute every number by hand before touching a library."
+   }
   },
   {
-   "num": 4,
-   "title": "Cleaning and exploring data",
-   "folder": "05-cleaning-and-exploring-data",
-   "hours": 45,
-   "days": 45,
+   "num": 5,
+   "title": "Linear algebra",
+   "folder": "06-linear-algebra",
+   "hours": 23,
+   "days": 7,
    "split": {
-    "read": 8,
-    "datacamp": 10,
-    "code": 27
+    "read": 22,
+    "datacamp": 0,
+    "code": 1
    },
-   "objective": "You can take a file nobody wants to open and turn it into a table you trust, with every decision written down.",
+   "objective": "A matrix is a transformation you can see, and a PCA you can compute by hand and explain.",
+   "block_hours": 9.78,
+   "checkpoint_hours": 3.45,
+   "blocks": [
+    {
+     "id": "5.1",
+     "title": "Linear algebra, visually first",
+     "hours": 9.78,
+     "read": "3Blue1Brown, the Essence of Linear Algebra series, all 16 short videos.",
+     "datacamp": "Nothing yet: this section is visual, and DataCamp starts at 3.3",
+     "apply": "Write dot, matmul, transpose and a 2x2 inverse in pure Python, then check all four against numpy on random matrices.",
+     "check": "Your matmul matches numpy on a 3x4 times 4x2, and you can draw what a projection does."
+    },
+    {
+     "id": "5.2",
+     "title": "Linear algebra, properly",
+     "hours": 9.78,
+     "read": "MIT 18.06 lectures 1 to 15, with Gilbert Strang. DSFS ch. 4 Linear Algebra alongside for the code.",
+     "datacamp": "Nothing new",
+     "apply": "Do problem sets 1 and 2 from 18.06 and check against the published solutions after you finish, not before.",
+     "check": "You can explain what a basis is using a matrix you built, not the definition from the book."
+    }
+   ],
+   "checkpoint": {
+    "title": "PCA twice, same answer",
+    "done": [
+     "Sixteen videos watched, one sentence each",
+     "Fifteen lectures with the problem sets attempted",
+     "A PCA by hand and by sklearn on the same data, with the plots compared"
+    ],
+    "self_check": "Explain why the first principal component is the eigenvector with the largest eigenvalue. If you reach for a metaphor instead of the definition, go back to lecture 15.",
+    "carries": "The PCA notebook is a portfolio candidate, and section 7's dimensionality reduction will look familiar."
+   },
+   "quiz": [
+    "What does an eigenvector of a transformation keep?",
+    "Why standardise before PCA?",
+    "What does SVD give you that eig does not?"
+   ],
+   "dataset": {
+    "name": "Red Wine Quality",
+    "href": "https://www.kaggle.com/datasets/uciml/red-wine-quality-cortez-et-al-2009",
+    "size": "one CSV, 1,599 rows, 11 numeric columns",
+    "licence": "Open Database",
+    "why": "Eleven numeric features on the same scale-free footing is exactly what a PCA needs, and the covariance matrix is small enough to check by hand."
+   }
+  },
+  {
+   "num": 6,
+   "title": "pandas and exploratory analysis",
+   "folder": "07-pandas-and-exploration",
+   "hours": 45,
+   "days": 13,
+   "split": {
+    "read": 4,
+    "datacamp": 0,
+    "code": 41
+   },
+   "objective": "Five questions, five chains, five charts, each with a conclusion under it.",
    "block_hours": 6.38,
    "checkpoint_hours": 6.75,
    "blocks": [
     {
-     "id": "4.1",
+     "id": "6.1",
      "title": "NumPy arrays instead of loops",
      "hours": 6.38,
      "read": "Python for Data Analysis ch. 4 NumPy Basics is the spine. If a section reads too abstract, the Python Data Science Handbook ch. 2 notebooks are the same ideas as cells you can run.",
@@ -367,7 +561,7 @@
      "check": "You rewrote a loop over a million rows as one vectorised line and timed the difference."
     },
     {
-     "id": "4.2",
+     "id": "6.2",
      "title": "pandas: five questions, five chains",
      "hours": 6.38,
      "read": "Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3 notebooks cover the same ground as runnable cells.",
@@ -376,16 +570,16 @@
      "check": "Each answer is one expression you can read out loud from left to right."
     },
     {
-     "id": "4.3",
-     "title": "Joining tables",
+     "id": "6.3",
+     "title": "Joining tables in pandas",
      "hours": 6.38,
-     "read": "Python for Data Analysis ch. 8 Data Wrangling: Join, Combine and Reshape, the parts on merge and join.",
+     "read": "Python for Data Analysis ch. 8 Data Wrangling: Join, Combine and Reshape, for the merge semantics.",
      "datacamp": "Joining Data with pandas, all four chapters",
      "apply": "Merge three tables into one summary: one inner join, one left join with a fill, one concat.",
-     "check": "You can say how many rows you expect before you run the merge, and be right."
+     "check": "You predict the row count before every merge, and you are right."
     },
     {
-     "id": "4.4",
+     "id": "6.4",
      "title": "Cleaning, with a log",
      "hours": 6.38,
      "read": "Nothing to read: this section is the work.",
@@ -394,7 +588,7 @@
      "check": "Someone else can rerun your cleaning script on next month's file and get a clean table."
     },
     {
-     "id": "4.5",
+     "id": "6.5",
      "title": "Charts that say something",
      "hours": 6.38,
      "read": "Python for Data Analysis ch. 9 Plotting and Visualization; From Data to Viz, the decision tree. The Python Data Science Handbook ch. 4 notebooks are the same plots as cells.",
@@ -403,7 +597,7 @@
      "check": "Every chart's title is a claim, and the caption says what to do about it."
     },
     {
-     "id": "4.6",
+     "id": "6.6",
      "title": "Getting data in",
      "hours": 6.38,
      "read": "Nothing to read: the DataCamp chapters cover the formats.",
@@ -425,29 +619,33 @@
    "quiz": [
     "A column is 12% missing. Name the three honest options and when each is wrong.",
     "Why is drop_duplicates() dangerous without a key?",
-    "Why does writing to a slice of a DataFrame sometimes silently do nothing?",
-    "You impute the mean before splitting into train and test. What did you leak?",
-    "A bar chart with 40 categories: what is wrong, and what do you draw instead?",
-    "Why does a bar chart whose y-axis starts at 3 mislead?"
-   ]
+    "Why does writing to a slice of a DataFrame sometimes silently do nothing?"
+   ],
+   "dataset": {
+    "name": "New York City Airbnb Open Data",
+    "href": "https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data",
+    "size": "7.08 MB, 48,895 rows",
+    "licence": "CC0",
+    "why": "Prices, boroughs, room types, dates and coordinates: enough columns for five questions that need grouping, filtering and a chart each, without a merge."
+   }
   },
   {
-   "num": 5,
+   "num": 7,
    "title": "Classical machine learning",
-   "folder": "06-classical-machine-learning",
-   "hours": 120,
-   "days": 120,
+   "folder": "08-classical-machine-learning",
+   "hours": 135,
+   "days": 39,
    "split": {
-    "read": 30,
-    "datacamp": 24,
-    "code": 66
+    "read": 20,
+    "datacamp": 15,
+    "code": 100
    },
-   "objective": "You can take a table, choose a model for a reason, validate it honestly, and explain why it fails where it fails.",
+   "objective": "A model chosen for a reason, validated honestly, and the DataCamp machine learning courses behind it.",
    "block_hours": 12.75,
-   "checkpoint_hours": 18.0,
+   "checkpoint_hours": 20.25,
    "blocks": [
     {
-     "id": "5.1",
+     "id": "7.1",
      "title": "What a model actually is",
      "hours": 12.75,
      "read": "DSFS ch. 11 Machine Learning; HOML3 ch. 1 and ch. 2, notebook 01_the_machine_learning_landscape and the framing part of 02.",
@@ -456,7 +654,7 @@
      "check": "You can say what the model learned in one sentence, without using the word algorithm."
     },
     {
-     "id": "5.2",
+     "id": "7.2",
      "title": "Nearest neighbours and naive Bayes, by hand",
      "hours": 12.75,
      "read": "DSFS ch. 12 k-Nearest Neighbors and ch. 13 Naive Bayes; HOML3 ch. 3 Classification, notebook 03.",
@@ -465,7 +663,7 @@
      "check": "Your accuracy is within a point of sklearn's, and you know why the gap is not zero."
     },
     {
-     "id": "5.3",
+     "id": "7.3",
      "title": "Regression",
      "hours": 12.75,
      "read": "DSFS ch. 14 Simple Linear Regression and ch. 15 Multiple Regression; HOML3 ch. 4 Training Models, notebook 04.",
@@ -474,7 +672,7 @@
      "check": "You can explain why the four differ, not just that they do."
     },
     {
-     "id": "5.4",
+     "id": "7.4",
      "title": "Logistic regression",
      "hours": 12.75,
      "read": "DSFS ch. 16 Logistic Regression.",
@@ -483,7 +681,7 @@
      "check": "Your loss falls at every step and your AUC is within 0.02 of sklearn's."
     },
     {
-     "id": "5.5",
+     "id": "7.5",
      "title": "Trees and ensembles",
      "hours": 12.75,
      "read": "DSFS ch. 17 Decision Trees; HOML3 ch. 6 Decision Trees and ch. 7 Ensemble Learning, notebooks 06 and 07.",
@@ -492,7 +690,7 @@
      "check": "You can point at the tree's first split and say why the model chose that feature."
     },
     {
-     "id": "5.6",
+     "id": "7.6",
      "title": "Validation, and the leak that flatters you",
      "hours": 12.75,
      "read": "HOML3 ch. 2 End-to-End Project, notebook 02, and the cross-validation part of ch. 4; Kaggle Intermediate Machine Learning.",
@@ -501,7 +699,7 @@
      "check": "Both numbers are in the notebook, labelled, and you can say which one an interviewer would catch."
     },
     {
-     "id": "5.7",
+     "id": "7.7",
      "title": "Features and pipelines",
      "hours": 12.75,
      "read": "HOML3 ch. 2, the feature engineering section, for the reasoning.",
@@ -510,13 +708,22 @@
      "check": "The pipeline runs on a raw CSV with strings and NaNs, untouched."
     },
     {
-     "id": "5.8",
+     "id": "7.8",
      "title": "Clustering and dimensionality",
      "hours": 12.75,
      "read": "HOML3 ch. 8 Dimensionality Reduction and ch. 9 Unsupervised Learning, notebooks 08 and 09.",
      "datacamp": "Unsupervised Learning in Python, all four chapters; Cluster Analysis in Python, ch. 1 to ch. 3",
      "apply": "k-means on a real table: pick k with the elbow and the silhouette, then colour the points by cluster and by the truth.",
      "check": "You can say what the clusters mean in business words, or say plainly that they mean nothing."
+    },
+    {
+     "id": "7.9",
+     "title": "The DataCamp machine learning courses",
+     "hours": 12.75,
+     "read": "scikit-learn user guide, the model selection and ensemble sections.",
+     "datacamp": "Supervised Learning with scikit-learn (4 h), Unsupervised Learning in Python (4 h), Machine Learning with Tree-Based Models (5 h), Machine Learning for Business (2 h).",
+     "apply": "Run the same split through three of your own models and the four from the courses, and table the scores against the baseline.",
+     "check": "The best score is explained by the model, not by a lucky split."
     }
    ],
    "checkpoint": {
@@ -532,30 +739,33 @@
    "quiz": [
     "Training accuracy 0.99, test accuracy 0.71. What is happening and what do you change first?",
     "Why is accuracy a bad metric on a 2% positive class?",
-    "Parameter and hyperparameter: what is the difference?",
-    "Give one concrete example of leakage from your own project.",
-    "Why does k-fold cross-validation estimate better than one train/test split?",
-    "Random forest or gradient boosting: when does each win?",
-    "Your model is 92% accurate and useless. How?"
-   ]
+    "Parameter and hyperparameter: what is the difference?"
+   ],
+   "dataset": {
+    "name": "Telco Customer Churn",
+    "href": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+    "size": "one CSV, 7,043 rows",
+    "licence": "data files (c) original authors",
+    "why": "A clean, small, mixed-type classification problem with an unbalanced target, so the baseline, the split and the metric choice all matter and are all visible."
+   }
   },
   {
-   "num": 6,
+   "num": 8,
    "title": "Evaluation and experiments",
-   "folder": "07-evaluation-and-experiments",
+   "folder": "09-evaluation-and-experiments",
    "hours": 35,
-   "days": 35,
+   "days": 10,
    "split": {
-    "read": 12,
-    "datacamp": 5,
-    "code": 18
+    "read": 6,
+    "datacamp": 0,
+    "code": 29
    },
-   "objective": "You can say whether a model is good, for whom and under what conditions, and defend it in a meeting.",
+   "objective": "You can say how good a model is, for whom, on what, and where it breaks.",
    "block_hours": 5.95,
    "checkpoint_hours": 5.25,
    "blocks": [
     {
-     "id": "6.1",
+     "id": "8.1",
      "title": "What makes a model good",
      "hours": 5.95,
      "read": "DSfB ch. 5 Overfitting and Its Avoidance and ch. 7 What Is a Good Model; Google's Rules of ML, once, end to end.",
@@ -564,7 +774,7 @@
      "check": "Each of your ten lines names something in your own code."
     },
     {
-     "id": "6.2",
+     "id": "8.2",
      "title": "Metrics you can compute by hand",
      "hours": 5.95,
      "read": "PSDS ch. 5 Classification; DSfB ch. 8 Visualizing Model Performance.",
@@ -573,7 +783,7 @@
      "check": "Your numbers match sklearn's, and you can say which threshold you would ship and why."
     },
     {
-     "id": "6.3",
+     "id": "8.3",
      "title": "Calibration and subgroups",
      "hours": 5.95,
      "read": "HOML3 ch. 3, the precision and recall tradeoff section; the permutation importance chapter of Interpretable Machine Learning.",
@@ -582,7 +792,7 @@
      "check": "You found a subgroup where the model is materially worse, or you can show it is not."
     },
     {
-     "id": "6.4",
+     "id": "8.4",
      "title": "A/B tests, from design to decision",
      "hours": 5.95,
      "read": "PSDS ch. 3, read again now for the design; Experiment Guide, the sections on power and peeking.",
@@ -591,7 +801,7 @@
      "check": "Your write-up says what you would have done if the result had gone the other way."
     },
     {
-     "id": "6.5",
+     "id": "8.5",
      "title": "The model card",
      "hours": 5.95,
      "read": "DSfB ch. 7 again, for the language of a good model.",
@@ -611,31 +821,35 @@
     "carries": "The failure section becomes the monitoring plan in stage 8."
    },
    "quiz": [
+    "Your model is 92% accurate and useless. How?",
     "Precision or recall for a cancer screen, and why?",
-    "What does a model that is calibrated but inaccurate look like?",
-    "ROC-AUC of 0.9 and the model is useless in production. Give two ways that happens.",
-    "Business metric and model metric, with an example.",
-    "Why does a subgroup analysis matter more than the overall number?",
-    "What is a model card for?"
-   ]
+    "What does a model that is calibrated but inaccurate look like?"
+   ],
+   "dataset": {
+    "name": "Credit Card Fraud Detection",
+    "href": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+    "size": "150.83 MB, 284,807 rows, 0.172% fraud",
+    "licence": "Open Database",
+    "why": "The canonical example of a metric that lies: accuracy of 99.8% means nothing here. It is where calibration, thresholds and subgroup scores stop being theory."
+   }
   },
   {
-   "num": 7,
+   "num": 9,
    "title": "Deep learning",
-   "folder": "08-deep-learning",
+   "folder": "10-deep-learning",
    "hours": 110,
-   "days": 110,
+   "days": 31,
    "split": {
-    "read": 25,
-    "datacamp": 8,
-    "code": 77
+    "read": 20,
+    "datacamp": 0,
+    "code": 90
    },
-   "objective": "You can write backprop yourself, train a small network on your own data, and fine-tune a pretrained model.",
+   "objective": "Backprop by hand, then a small model trained on your own data.",
    "block_hours": 15.58,
    "checkpoint_hours": 16.5,
    "blocks": [
     {
-     "id": "7.1",
+     "id": "9.1",
      "title": "The whole picture in a week",
      "hours": 15.58,
      "read": "MIT 6.S191, the lectures, then the labs on GitHub.",
@@ -644,7 +858,7 @@
      "check": "You can explain what a convolution does using the numbers from your own lab."
     },
     {
-     "id": "7.2",
+     "id": "9.2",
      "title": "Backprop, by hand",
      "hours": 15.58,
      "read": "DSFS ch. 18 Neural Networks; Karpathy's spelled-out intro to backpropagation, building micrograd, 2h25m.",
@@ -653,7 +867,7 @@
      "check": "Your gradients match a numerical check to 1e-6, and the loss falls."
     },
     {
-     "id": "7.3",
+     "id": "9.3",
      "title": "The same net in a framework",
      "hours": 15.58,
      "read": "DSFS ch. 19 Deep Learning; HOML3 ch. 10 and ch. 11, notebooks 10 and 11.",
@@ -662,7 +876,7 @@
      "check": "Same accuracy, and you can name the three lines that replaced your entire backward pass."
     },
     {
-     "id": "7.4",
+     "id": "9.4",
      "title": "Vision",
      "hours": 15.58,
      "read": "HOML3 ch. 14 Deep Computer Vision, notebook 14.",
@@ -671,7 +885,7 @@
      "check": "You beat the frozen baseline, and you can say how many images you would need for more."
     },
     {
-     "id": "7.5",
+     "id": "9.5",
      "title": "Sequences and attention",
      "hours": 15.58,
      "read": "HOML3 ch. 15 Processing Sequences and ch. 16 NLP with RNNs and Attention, notebooks 15 and 16; Karpathy's Let's build GPT.",
@@ -680,7 +894,7 @@
      "check": "The samples look like the language, and you can draw the shape of every tensor in attention."
     },
     {
-     "id": "7.6",
+     "id": "9.6",
      "title": "Fine-tune something real",
      "hours": 15.58,
      "read": "Hugging Face Transformers course, ch. 1 to ch. 3.",
@@ -700,32 +914,35 @@
     "carries": "The Arabic model and the GPT are two of the three portfolio projects in stage 10."
    },
    "quiz": [
+    "What is a model card for?",
     "Why does a deep network need non-linear activations?",
-    "What does the learning rate do to the loss curve at 10x too high and 10x too low?",
-    "Batch normalisation at inference: what is different?",
-    "Why does dropout apply only in training?",
-    "Attention in one sentence: what is it weighting?",
-    "You fine-tune a pretrained model on 500 rows and it forgets everything. What happened, and what do you change?",
-    "Why do you never tune on the test set?"
-   ]
+    "What does the learning rate do to the loss curve at 10x too high and 10x too low?"
+   ],
+   "dataset": {
+    "name": "Fashion-MNIST",
+    "href": "https://www.kaggle.com/datasets/zalando-research/fashionmnist",
+    "size": "70,000 images, 28x28, 22 MB test CSV",
+    "licence": "MIT",
+    "why": "Small enough to train a first network on a laptop, hard enough that 90% accuracy is a real result, and it is not MNIST digits."
+   }
   },
   {
-   "num": 8,
+   "num": 10,
    "title": "Shipping and engineering",
-   "folder": "09-shipping-and-engineering",
+   "folder": "11-shipping-and-engineering",
    "hours": 50,
-   "days": 50,
+   "days": 14,
    "split": {
     "read": 8,
-    "datacamp": 8,
-    "code": 34
+    "datacamp": 0,
+    "code": 42
    },
-   "objective": "Your model answers a request at a URL, has tests, and deploys with one command.",
+   "objective": "A model that answers at a URL, with tests, and deploys in one command.",
    "block_hours": 8.5,
    "checkpoint_hours": 7.5,
    "blocks": [
     {
-     "id": "8.1",
+     "id": "10.1",
      "title": "An API around the model",
      "hours": 8.5,
      "read": "FastAPI tutorial, the first ten sections, in order.",
@@ -734,7 +951,7 @@
      "check": "A curl with a wrong field returns a readable 422, not a 500."
     },
     {
-     "id": "8.2",
+     "id": "10.2",
      "title": "Tests that catch the next bug",
      "hours": 8.5,
      "read": "Nothing to read: the DataCamp chapters are the material.",
@@ -743,7 +960,7 @@
      "check": "pytest finishes in under 5 seconds and CI runs it on every push."
     },
     {
-     "id": "8.3",
+     "id": "10.3",
      "title": "Docker",
      "hours": 8.5,
      "read": "Docker's Get Started, parts 1 to 3.",
@@ -752,7 +969,7 @@
      "check": "The image builds on a machine that has never seen your virtualenv."
     },
     {
-     "id": "8.4",
+     "id": "10.4",
      "title": "A link someone can open",
      "hours": 8.5,
      "read": "Hugging Face Spaces docs, or Streamlit Community Cloud, whichever you use.",
@@ -761,7 +978,7 @@
      "check": "You opened the link from your phone on mobile data, signed out of everything, and it worked."
     },
     {
-     "id": "8.5",
+     "id": "10.5",
      "title": "Tracking and monitoring",
      "hours": 8.5,
      "read": "Made With ML, the monitoring chapter.",
@@ -781,31 +998,35 @@
     "carries": "This link is portfolio project one."
    },
    "quiz": [
-    "What is the difference between a 422 and a 500, and which one is your fault?",
-    "Why does a test that needs the network make CI flaky?",
-    "What does a Docker image contain that your repo does not?",
-    "Your model is deployed and its accuracy drops over a month. Name two causes.",
-    "Why log prediction inputs?",
-    "What is the smallest useful CI pipeline for this project?"
-   ]
+    "You fine-tune a pretrained model on 500 rows and it forgets everything. What happened, and what do you change?",
+    "Why do you never tune on the test set?",
+    "What is the difference between a 422 and a 500, and which one is your fault?"
+   ],
+   "dataset": {
+    "name": "Telco Customer Churn, served",
+    "href": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+    "size": "the model from section 7",
+    "licence": "data files (c) original authors",
+    "why": "Shipping is not a new dataset, it is the model you already built behind a URL. Deploying a model you have not evaluated would teach the wrong lesson."
+   }
   },
   {
-   "num": 9,
+   "num": 11,
    "title": "LLMs and applications",
-   "folder": "10-llms-and-applications",
+   "folder": "12-llms-and-applications",
    "hours": 70,
-   "days": 70,
+   "days": 20,
    "split": {
     "read": 12,
-    "datacamp": 12,
-    "code": 46
+    "datacamp": 0,
+    "code": 58
    },
-   "objective": "You can build a RAG system on your own documents, measure whether it is right, and put it on a schedule.",
+   "objective": "Retrieval on your own documents, measured instead of admired.",
    "block_hours": 9.92,
    "checkpoint_hours": 10.5,
    "blocks": [
     {
-     "id": "9.1",
+     "id": "11.1",
      "title": "How these models work, and how they are trained",
      "hours": 9.92,
      "read": "Hugging Face LLM course, ch. 1 to ch. 3.",
@@ -814,7 +1035,7 @@
      "check": "You can say why Arabic costs more tokens than English on the same sentence, with the numbers in front of you."
     },
     {
-     "id": "9.2",
+     "id": "11.2",
      "title": "Calling a model in code",
      "hours": 9.92,
      "read": "Hugging Face LLM Course, ch. 2 and ch. 3: using a model from the Hub, and fine-tuning one.",
@@ -823,7 +1044,7 @@
      "check": "Kill the network mid-run: it retries twice, fails with a readable message, and the cost log is still right."
     },
     {
-     "id": "9.3",
+     "id": "11.3",
      "title": "Embeddings and a vector store",
      "hours": 9.92,
      "read": "LLM Zoomcamp, Module 2: Vector Search. Build an index by hand before you touch a vector database.",
@@ -832,7 +1053,7 @@
      "check": "For 7 of the 10, the right document is in the top 3."
     },
     {
-     "id": "9.4",
+     "id": "11.4",
      "title": "RAG, end to end",
      "hours": 9.92,
      "read": "LLM Zoomcamp, Module 1: Agentic RAG.",
@@ -841,7 +1062,7 @@
      "check": "Every answer shows its sources, and you can point at a wrong answer and see which chunk caused it."
     },
     {
-     "id": "9.5",
+     "id": "11.5",
      "title": "Measuring it",
      "hours": 9.92,
      "read": "LLM Zoomcamp, Module 4: Evaluation, offline and online.",
@@ -850,7 +1071,7 @@
      "check": "You have a number you can improve, and one change that improved it."
     },
     {
-     "id": "9.6",
+     "id": "11.6",
      "title": "On a schedule",
      "hours": 9.92,
      "read": "Data Engineering Zoomcamp, the Airflow module.",
@@ -870,31 +1091,128 @@
     "carries": "This is portfolio project two."
    },
    "quiz": [
-    "Why not paste your whole notes folder into the prompt?",
-    "What does an embedding model produce, and why does cosine similarity work on it?",
-    "Your RAG answers are wrong but retrieval looks right. What is the next suspect?",
-    "Why is the answer looks good not an evaluation?",
-    "Fine-tuning or RAG for a knowledge question?",
-    "What does chunk overlap buy you?"
-   ]
+    "Why log prediction inputs?",
+    "What is the smallest useful CI pipeline for this project?",
+    "Why not paste your whole notes folder into the prompt?"
+   ],
+   "dataset": {
+    "name": "Wikipedia Movie Plots",
+    "href": "https://www.kaggle.com/datasets/jrobischon/wikipedia-movie-plots",
+    "size": "34,886 plot summaries",
+    "licence": "CC BY-SA 4.0",
+    "why": "A text corpus you own a copy of, which is what retrieval needs: long documents, real questions, and no API key between you and the result."
+   }
   },
   {
-   "num": 10,
-   "title": "Portfolio and the job",
-   "folder": "11-portfolio-and-the-job",
-   "hours": 40,
-   "days": 40,
+   "num": 12,
+   "title": "Python from the ground up",
+   "folder": "13-python-from-the-ground-up",
+   "hours": 70,
+   "days": 20,
    "split": {
-    "read": 8,
+    "read": 10,
     "datacamp": 0,
-    "code": 32
+    "code": 60
    },
-   "objective": "Three projects with working links, each explained in a minute, and a CV that matches them.",
+   "objective": "The language itself, at the depth you can only appreciate after writing real cleaning code.",
+   "block_hours": 9.92,
+   "checkpoint_hours": 10.5,
+   "blocks": [
+    {
+     "id": "12.1",
+     "title": "Functions and conditionals",
+     "hours": 9.92,
+     "read": "CS50P week 0 Functions, Variables and week 1 Conditionals: lecture plus the problem set.",
+     "datacamp": "Introduction to Python, ch. 1 Python Basics and ch. 2 Python Lists",
+     "apply": "grades.py: read a CSV of names and scores, print each name with a letter grade, one function per grade band.",
+     "check": "You change the grade bands in one place and every row follows."
+    },
+    {
+     "id": "12.2",
+     "title": "Loops and exceptions",
+     "hours": 9.92,
+     "read": "CS50P week 2 Loops and week 3 Exceptions.",
+     "datacamp": "Intermediate Python, ch. 4 Loops",
+     "apply": "Add a --min flag to grades.py with argparse. A bad flag prints one message and exits 2, not a traceback.",
+     "check": "You can make it crash on purpose and it does not print a traceback."
+    },
+    {
+     "id": "12.3",
+     "title": "Libraries, and the first test",
+     "hours": 9.92,
+     "read": "CS50P week 4 Libraries and week 5 Unit Tests.",
+     "datacamp": "Introduction to Python, ch. 3 Functions and Packages; Writing Functions in Python, ch. 1 Best Practices",
+     "apply": "Move the parsing into grades/io.py and write 3 pytest tests: empty file, missing column, a normal file.",
+     "check": "pytest -q passes, and it fails when you break the parser on purpose."
+    },
+    {
+     "id": "12.4",
+     "title": "Files and regular expressions",
+     "hours": 9.92,
+     "read": "CS50P week 6 File I/O and week 7 Regular Expressions.",
+     "datacamp": "Introduction to Importing Data in Python, ch. 1 Introduction and flat files",
+     "apply": "Read a log where dates appear as 2026-01-05, 05/01/2026 and Jan 5 2026, and print one ISO date per line.",
+     "check": "It handles all three formats over 50 lines, and a line it cannot parse goes to skipped.txt instead of crashing."
+    },
+    {
+     "id": "12.5",
+     "title": "Classes, and code that stays readable",
+     "hours": 9.92,
+     "read": "CS50P week 8 Object-Oriented Programming and week 9 Et Cetera.",
+     "datacamp": "Software Engineering Principles in Python, ch. 2 Writing a Python Module and ch. 3 Utilizing Classes",
+     "apply": "Wrap the report in a class Report with load(), summary() and write(). main() becomes 5 lines.",
+     "check": "You can add a second report type as a subclass without editing an existing line."
+    },
+    {
+     "id": "12.6",
+     "title": "The reps that make it stick",
+     "hours": 9.92,
+     "read": "freeCodeCamp Scientific Computing with Python: the five certification projects, in order.",
+     "datacamp": "Intermediate Python, ch. 1 Matplotlib, ch. 2 Dictionaries & Pandas, ch. 3 Logic, Control Flow and Filtering, ch. 5 Case Study: Hacker Statistics",
+     "apply": "Do all five freeCodeCamp projects: Arithmetic Formatter, Time Calculator, Budget App, Polygon Area Calculator, Probability Calculator.",
+     "check": "All five pass freeCodeCamp's own test suite, and you did not open the solutions."
+    }
+   ],
+   "checkpoint": {
+    "title": "A command line tool that reads a CSV",
+    "done": [
+     "python tool.py data.csv works on a file you did not create",
+     "Three tests pass, and one of them covers a bad file",
+     "README says what it does, how to run it, and what it does not handle"
+    ],
+    "self_check": "Run it on a file with a missing column and a duplicated row. If it dies with a traceback, it is not done.",
+    "carries": "Stage 2 loads the same CSV into a database, and the parsing habits carry into every stage after this."
+   },
+   "quiz": [
+    "A function returns None when you expected a list. Name the two most common causes.",
+    "Why does open() belong inside a with block?",
+    "You write except Exception: pass. What did you do to your debugging?"
+   ],
+   "dataset": {
+    "name": "Data Science Job Salaries",
+    "href": "https://www.kaggle.com/datasets/ruchi798/data-science-job-salaries",
+    "size": "one CSV, 607 rows",
+    "licence": "CC0",
+    "why": "Salaries in mixed currencies, experience levels as text, remote ratios: a good file for a command line tool that has to parse arguments and survive bad values."
+   }
+  },
+  {
+   "num": 13,
+   "title": "Portfolio and the job",
+   "folder": "14-portfolio-and-the-job",
+   "hours": 40,
+   "days": 11,
+   "split": {
+    "read": 2,
+    "datacamp": 0,
+    "code": 38
+   },
+   "objective": "Three projects with working links, each explained in a minute.",
    "block_hours": 6.8,
    "checkpoint_hours": 6.0,
    "blocks": [
     {
-     "id": "10.1",
+     "id": "13.1",
      "title": "Pick the three",
      "hours": 6.8,
      "read": "DSfB ch. 2 Business Problems and Data Science Solutions.",
@@ -903,7 +1221,7 @@
      "check": "If you cannot write the result with a number, the project is not done."
     },
     {
-     "id": "10.2",
+     "id": "13.2",
      "title": "The README that gets read",
      "hours": 6.8,
      "read": "DSfB ch. 13 Data Science and Business Strategy.",
@@ -912,7 +1230,7 @@
      "check": "A stranger reads for 40 seconds and can say what it does and whether it worked."
     },
     {
-     "id": "10.3",
+     "id": "13.3",
      "title": "Links that work",
      "hours": 6.8,
      "read": "Nothing to read.",
@@ -921,7 +1239,7 @@
      "check": "All three load in under 10 seconds and do something without a login."
     },
     {
-     "id": "10.4",
+     "id": "13.4",
      "title": "Interview reps",
      "hours": 6.8,
      "read": "ML Interviews Book, ch. 1 to ch. 3.",
@@ -930,7 +1248,7 @@
      "check": "You can explain your own project's biggest weakness without flinching."
     },
     {
-     "id": "10.5",
+     "id": "13.5",
      "title": "CV and LinkedIn",
      "hours": 6.8,
      "read": "Nothing to read.",
@@ -950,12 +1268,17 @@
     "carries": "End of the path. Everything after this is applying."
    },
    "quiz": [
-    "Three deep projects or ten shallow ones: why does depth win?",
-    "What belongs in the first two lines of a README?",
-    "Why does a working demo link beat a notebook on GitHub?",
-    "What is the strongest answer to what would you do differently?",
-    "Why put limitations in the README?"
-   ]
+    "Fine-tuning or RAG for a knowledge question?",
+    "What does chunk overlap buy you?",
+    "Three deep projects or ten shallow ones: why does depth win?"
+   ],
+   "dataset": {
+    "name": "No new dataset",
+    "href": "https://github.com/OmarEldwiny/ml-journey",
+    "size": "the three projects",
+    "licence": "yours",
+    "why": "Section 13 is where the cleaning project, the churn model and the fraud evaluation become a portfolio. A fourth dataset would be a fourth unfinished thing."
+   }
   }
  ]
 }
