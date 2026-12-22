@@ -25,10 +25,8 @@ Done when
 Run it from this folder, on a file you did not write.
 """
 
-
 def main():
     raise SystemExit("start here: build it, run it on a real file, then tick {bid} in that day's entry")
-
 
 if __name__ == "__main__":
     main()
@@ -53,6 +51,22 @@ def notebook(bid, title, apply_task, check):
     return json.dumps(doc, indent=1, ensure_ascii=False) + "\n"
 
 
+def dataset_lines(stage):
+    d = stage.get("dataset")
+    if not d:
+        return []
+    return [
+        "## The dataset",
+        "",
+        f"**{d['name']}** · {d['size']} · {d['licence']}",
+        "",
+        f"Download: {d['href']}",
+        "",
+        d["why"],
+        "",
+    ]
+
+
 def block_brief(stage, block, st):
     path = common.project_dir(stage, block)
     code = common.code_file(stage, block)
@@ -67,6 +81,7 @@ def block_brief(stage, block, st):
     lines.append("")
     lines.append(block["apply"])
     lines.append("")
+    lines.extend(dataset_lines(stage))
     lines.append("## Acceptance criteria")
     lines.append("")
     lines.append(f"- {block['check']}")
@@ -103,6 +118,7 @@ def checkpoint_brief(stage, st):
     lines.append(f"**Stage {stage['num']} · {stage['title']}** · {common.hours(stage['checkpoint_hours'])} h · "
                  f"gathers the {len(stage['blocks'])} block projects below into one portfolio piece")
     lines.append("")
+    lines.extend(dataset_lines(stage))
     lines.append("## What has to exist")
     lines.append("")
     for item in checkpoint["done"]:
