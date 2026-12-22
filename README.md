@@ -8,18 +8,18 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 
 <!-- dashboard:start -->
 
-`░░░░░░░░░░░░░░░░░░░░░░░░` **0.0%** — 0 of 675 hours
+`░░░░░░░░░░░░░░░░░░░░░░░░` **0.0%** — 0 of 771 hours
 
-`▓░░░░░░░░░░░░░░░░░░░░░░░` **2.7%** — 18.5 of 675 hours counting the 7 DataCamp courses finished before day 1
+`░░░░░░░░░░░░░░░░░░░░░░░░` **1.1%** — 8.8 of 771 hours counting the 7 DataCamp courses finished before day 1
 
 | | |
 |---|---|
-| **Blocks** | 0 of 63 ticked |
+| **Blocks** | 0 of 81 ticked |
 | **Today** | 0 of 3 blocks ticked · 0.1, 0.2, 0.3 · [the entry](daily/2026-12-22.md) |
 | **Stages** | 0 of 11 finished |
-| **Projects** | 0 of 63 built · 11 stage pieces · [all of them](projects/) |
-| **Prior credit** | 18.5 h of DataCamp already done — 7 courses, the DataCamp line of 13 blocks |
-| **Hours left** | 675 — about 675 days at an hour a day |
+| **Projects** | 0 of 81 built · 11 stage pieces · [all of them](projects/) |
+| **Prior credit** | 8.8 h of DataCamp already done — 7 courses, the DataCamp line of 13 blocks |
+| **Hours left** | 771 — about 771 days at an hour a day |
 | **Now** | **0. Setup and tools** — 0 of 3 blocks |
 | **Next** | **0.1 Python and an editor that runs your file** — 2.8 h |
 | **Days** | 3 entries written · 0 with a tick · streak 0 |
@@ -27,16 +27,19 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 | # | Stage | Blocks | Hours | Progress |
 |---|---|---|---|---|
 | 0 | [Setup and tools](01-setup-and-tools) | 0 of 3 | 0 of 10 | `░░░░░░░░░░` 0% |
-| 1 | [Python](02-python) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
-| 2 | [SQL](03-sql) | 0 of 6 | 0 of 45 | `░░░░░░░░░░` 0% |
-| 3 | [Maths and statistics](04-maths-and-statistics) | 0 of 7 | 0 of 80 | `░░░░░░░░░░` 0% |
-| 4 | [Cleaning and exploring data](05-cleaning-and-exploring-data) | 0 of 6 | 0 of 45 | `░░░░░░░░░░` 0% |
-| 5 | [Classical machine learning](06-classical-machine-learning) | 0 of 8 | 0 of 120 | `░░░░░░░░░░` 0% |
-| 6 | [Evaluation and experiments](07-evaluation-and-experiments) | 0 of 5 | 0 of 35 | `░░░░░░░░░░` 0% |
-| 7 | [Deep learning](08-deep-learning) | 0 of 6 | 0 of 110 | `░░░░░░░░░░` 0% |
-| 8 | [Shipping and engineering](09-shipping-and-engineering) | 0 of 5 | 0 of 50 | `░░░░░░░░░░` 0% |
-| 9 | [LLMs and applications](10-llms-and-applications) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
-| 10 | [Portfolio and the job](11-portfolio-and-the-job) | 0 of 5 | 0 of 40 | `░░░░░░░░░░` 0% |
+| 1 | [Python and the tools around it](02-python) | 0 of 6 | 0 of 19 | `░░░░░░░░░░` 0% |
+| 2 | [Data preparation, first pass](03-data-preparation) | 0 of 9 | 0 of 32 | `░░░░░░░░░░` 0% |
+| 3 | [SQL](04-sql) | 0 of 7 | 0 of 55 | `░░░░░░░░░░` 0% |
+| 4 | [Statistics](05-statistics) | 0 of 6 | 0 of 77 | `░░░░░░░░░░` 0% |
+| 5 | [Linear algebra](06-linear-algebra) | 0 of 2 | 0 of 23 | `░░░░░░░░░░` 0% |
+| 6 | [pandas and exploratory analysis](07-pandas-and-exploration) | 0 of 6 | 0 of 45 | `░░░░░░░░░░` 0% |
+| 7 | [Classical machine learning](08-classical-machine-learning) | 0 of 9 | 0 of 135 | `░░░░░░░░░░` 0% |
+| 8 | [Evaluation and experiments](09-evaluation-and-experiments) | 0 of 5 | 0 of 35 | `░░░░░░░░░░` 0% |
+| 9 | [Deep learning](10-deep-learning) | 0 of 6 | 0 of 110 | `░░░░░░░░░░` 0% |
+| 10 | [Shipping and engineering](11-shipping-and-engineering) | 0 of 5 | 0 of 50 | `░░░░░░░░░░` 0% |
+| 11 | [LLMs and applications](12-llms-and-applications) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
+| 12 | [Python from the ground up](13-python-from-the-ground-up) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
+| 13 | [Portfolio and the job](14-portfolio-and-the-job) | 0 of 5 | 0 of 40 | `░░░░░░░░░░` 0% |
 
 Last seven days: Dec 16 – · Dec 17 – · Dec 18 – · Dec 19 – · Dec 20 · · Dec 21 · · Dec 22 ·
 

@@ -1,0 +1,34 @@
+# 2.5 Intermediate Importing Data in Python
+
+**Stage 2 · Data preparation, first pass** · 3 h · block 2.5 of 9 · [in the roadmap](../../../ROADMAP.md)
+
+## What to build
+
+Pull a dataset from an API and from a web page, and save both to a file so the next run does not need the network.
+
+## The dataset
+
+**Medical Appointment No Shows** · 10.74 MB, 110,527 rows · CC BY-NC-SA 4.0
+
+Download: https://www.kaggle.com/datasets/joniarroba/noshowappointments
+
+Real dirt: two date columns, a neighbourhood column with missing values, ages of -1, and a target worth studying. Messy enough that the cleaning log has to be written.
+
+## Acceptance criteria
+
+- The notebook runs with the wifi off.
+- It runs from a clean start: nothing left over from an earlier run, no manual step in the middle.
+- This folder's README says what it does and how to run it, in enough detail that someone else can.
+
+## Inputs
+
+- **Read or watch:** Nothing separate.
+- **DataCamp:** Intermediate Importing Data in Python, every chapter and every exercise (2 hours).
+
+## The code
+
+`2.5-intermediate-importing-data.py` sits next to this file. Keep the data small enough to commit, or download it from a URL in the first cell.
+
+## Ticking it
+
+When the acceptance criteria are true, tick block 2.5 in that day's entry in `daily/`. The dashboard counts ticks, not files.
