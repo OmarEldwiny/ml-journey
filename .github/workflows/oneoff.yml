@@ -1,0 +1,22 @@
+name: one-off
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 scripts/projects.py
+          mkdir -p projects/07-pandas-and-exploration
+          [ -f 05-cleaning-and-exploring-data/titanic-first-look.ipynb ] && git mv 05-cleaning-and-exploring-data/titanic-first-look.ipynb projects/07-pandas-and-exploration/titanic-first-look.ipynb || true
+          for g in 0[3-9]-* 1[01]-*; do git rm -rq "projects/$g" 2>/dev/null || true; git rm -rq "$g" 2>/dev/null || true; done
+          sed -i "s/of 11 finished/of {len(cur['stages'])} finished/; s/of 11 stage pieces/of {len(cur['stages'])} stage pieces/; s/ 11 stage pieces / {len(cur['stages'])} stage pieces /g; s/\"11 stage pieces\. Each folder/f\"{len(cur['stages'])} stage pieces. Each folder/; s/ days at an hour a day/ days at 3-4 hours a day/; s/{int(round(st\['hours_left'\]))}/{int(round(st['hours_left'] \/ 3.5))}/" scripts/dashboard.py
+          python3 scripts/docs.py
+          python3 scripts/dashboard.py
+          git config user.name OmarEldwiny
+          git config user.email 199091604+OmarEldwiny@users.noreply.github.com
+          git add -A
+          git commit -m "rebuild: computed stage count, pace 3.5, stale folders removed" || true
+          git push
