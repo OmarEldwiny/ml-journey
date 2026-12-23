@@ -1,0 +1,88 @@
+name: one-off docs
+
+# One run: the regenerated pages carry the corrected block hours, and a
+# checkpoint reads as a day that closes a stage, not as hours.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Africa/Cairo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Patch the checkpoint wording
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+
+
+          def patch(path, old, new):
+              p = pathlib.Path(path)
+              text = p.read_text(encoding="utf-8")
+              assert text.count(old) == 1, (path, old)
+              p.write_text(text.replace(old, new), encoding="utf-8")
+
+
+          def cut(path, pattern):
+              p = pathlib.Path(path)
+              text = p.read_text(encoding="utf-8")
+              text, n = re.subn(pattern, "", text, count=1)
+              assert n == 1, (path, pattern)
+              p.write_text(text, encoding="utf-8")
+
+
+          patch("scripts/daily.py",
+                '''f"the checkpoint is worth {common.hours(stage['checkpoint_hours'])} h"''',
+                '''"the checkpoint closes the stage, with no hours of its own"''')
+
+          patch("scripts/docs.py",
+                '''checkpoints worth {h(sum(s['checkpoint_hours'] for s in cur['stages']))} h "''',
+                '''stage checkpoints that close a stage without hours of their own.",''')
+          cut("scripts/docs.py", r'\n\s*"inside those stages\.",')
+
+          patch("scripts/docs.py",
+                '''f"checkpoint {h(stage['checkpoint_hours'])} h · {len(stage['blocks'])} blocks",''',
+                '''f"checkpoint closes the stage · {len(stage['blocks'])} blocks",''')
+
+          patch("scripts/docs.py",
+                '''f"### Checkpoint {stage['num']} — {checkpoint['title']} · {h(stage['checkpoint_hours'])} h",''',
+                '''f"### Checkpoint {stage['num']} — {checkpoint['title']}",''')
+
+          patch("scripts/dashboard.py",
+                '''f"checkpoint {common.hours(stage['checkpoint_hours'])} h · "''',
+                '''f"checkpoint closes the stage · "''')
+
+          patch("scripts/dashboard.py",
+                '''f"### {ck_mark} Checkpoint · {checkpoint['title']} · {common.hours(stage['checkpoint_hours'])} h"''',
+                '''f"### {ck_mark} Checkpoint · {checkpoint['title']}"''')
+
+          patch("scripts/dashboard.py",
+                '''f"- {mark} [the stage piece: {stage['checkpoint']['title']}]({rel}/) · "
+                             f"{common.hours(stage['checkpoint_hours'])} h"''',
+                '''f"- {mark} [the stage piece: {stage['checkpoint']['title']}]({rel}/)"''')
+
+          print("scripts patched")
+          PY
+      - name: Regenerate the pages
+        run: |
+          python3 scripts/docs.py
+          python3 scripts/dashboard.py
+      - name: Commit, and drop this workflow
+        run: |
+          git config user.name "OmarEldwiny"
+          git config user.email "199091604+OmarEldwiny@users.noreply.github.com"
+          git rm -q .github/workflows/oneoff-docs.yml
+          git add -A
+          git commit -m "docs: the pages carry the block hours, and a checkpoint is a day, not hours"
+          git pull --rebase --autostash origin main
+          git push
