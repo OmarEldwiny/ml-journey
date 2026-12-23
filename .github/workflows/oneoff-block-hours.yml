@@ -1,0 +1,56 @@
+name: one-off block hours
+
+# One run: put every stage's hours into its blocks, rewrite today's entry, then
+# delete this file. Nothing else is touched.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Africa/Cairo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Put every stage's hours into its blocks
+        run: |
+          python3 - <<'PY'
+          import json
+          path = "data/curriculum.json"
+          cur = json.load(open(path, encoding="utf-8"))
+
+          def split(hours, n):
+              tenths = int(round(hours * 10))
+              base, rem = divmod(tenths, n)
+              return [(base + (1 if i < rem else 0)) / 10 for i in range(n)]
+
+          for stage in cur["stages"]:
+              hours = split(stage["hours"], len(stage["blocks"]))
+              for block, h in zip(stage["blocks"], hours):
+                  block["hours"] = round(h, 2)
+              stage["block_hours"] = round(stage["hours"] / len(stage["blocks"]), 2)
+              stage["checkpoint_hours"] = 0.0
+
+          total = sum(b["hours"] for s in cur["stages"] for b in s["blocks"])
+          assert round(total, 2) == 771.0, total
+          open(path, "w", encoding="utf-8").write(json.dumps(cur, indent=1, ensure_ascii=False))
+          print("blocks", round(total, 2))
+          PY
+      - name: Rewrite today's entry
+        run: python3 scripts/daily.py --date 2026-12-23 --force
+      - name: Commit, and drop this workflow
+        run: |
+          git config user.name "OmarEldwiny"
+          git config user.email "199091604+OmarEldwiny@users.noreply.github.com"
+          git rm -q .github/workflows/oneoff-block-hours.yml
+          git add data/curriculum.json daily/2026-12-23.md
+          git commit -m "data: every stage's hours sit in its blocks, so 81 blocks sum to 771"
+          git pull --rebase --autostash origin main
+          git push
