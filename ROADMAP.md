@@ -1,4 +1,5 @@
 # The path, block by block
+Every stage ends at a gate: [the gates](CHECKPOINTS.md).
 
 81 blocks, 14 stages, 771 hours. Each block is one line of reading, one DataCamp chapter, one thing to code, and one test for whether you got it. The stage checkpoint is the only thing that counts as finished.
 

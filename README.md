@@ -17,9 +17,11 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 | **Blocks** | 0 of 81 ticked |
 | **Today** | 0 of 1 blocks ticked · 0.1 · [the entry](daily/2026-12-23.md) |
 | **Stages** | 0 of 14 finished |
+| **Gates** | 14 stage gates · [what each one asks](CHECKPOINTS.md) |
 | **Projects** | 0 of 81 built · 14 stage pieces · [all of them](projects/) |
 | **Prior credit** | 8.8 h of DataCamp already done — 7 courses, the DataCamp line of 13 blocks |
 | **Hours left** | 771 — about 220 days at 3-4 hours a day |
+| **With the gates** | 813 h in total — about 232 days at 3.5 hours a day |
 | **Now** | **0. Setup and tools** — 0 of 3 blocks |
 | **Next** | **0.1 Python and an editor that runs your file** — 2.8 h |
 | **Days** | 4 entries written · 0 with a tick · streak 0 |

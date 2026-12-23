@@ -52,12 +52,14 @@ def dashboard(st):
         out.append(f"| **Today** | {len(ticked)} of {len(handed)} blocks ticked · "
                    f"{', '.join(handed)} · [the entry](daily/{common.today().isoformat()}.md) |")
     out.append(f"| **Stages** | {st['stages_done']} of {len(st['curriculum']['stages'])} finished |")
+    out.append(f"| **Gates** | {len(st['curriculum']['stages'])} stage gates · [what each one asks](CHECKPOINTS.md) |")
     out.append(f"| **Projects** | {st['blocks_done']} of {st['blocks_total']} built · {len(st['curriculum']['stages'])} stage pieces · [all of them](projects/) |")
     if st["hours_credited"]:
         courses = st["prior"].get("courses", [])
         out.append(f"| **Prior credit** | {common.hours(st['hours_credited'])} h of DataCamp already done — "
                    f"{len(courses)} courses, the DataCamp line of {len(st['credit'])} blocks |")
     out.append(f"| **Hours left** | {common.hours(st['hours_left'])} — about {int(round(st['hours_left'] / 3.5))} days at 3-4 hours a day |")
+    out.append(f"| **With the gates** | {common.hours(st['hours_total'] + 42)} h in total — about {int(round((st['hours_left'] + 42) / 3.5))} days at 3.5 hours a day |")
     current = st["current"]
     if current is None:
         out.append("| **Now** | the path is finished |")
@@ -126,6 +128,7 @@ def write_roadmap(st):
     done = st["done_blocks"]
     out = []
     out.append("# The path, block by block")
+    out.append("Every stage ends at a gate: [the gates](CHECKPOINTS.md).")
     out.append("")
     out.append(f"{cur['block_count']} blocks, {len(cur['stages'])} stages, {common.hours(cur['total_hours'])} hours. "
                "Each block is one line of reading, one DataCamp chapter, one thing to code, and one test for whether you got it. "
