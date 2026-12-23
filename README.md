@@ -15,14 +15,14 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 | | |
 |---|---|
 | **Blocks** | 0 of 81 ticked |
-| **Today** | 0 of 3 blocks ticked · 0.1, 0.2, 0.3 · [the entry](daily/2026-12-22.md) |
+| **Today** | 0 of 1 blocks ticked · 0.1 · [the entry](daily/2026-12-23.md) |
 | **Stages** | 0 of 14 finished |
 | **Projects** | 0 of 81 built · 14 stage pieces · [all of them](projects/) |
 | **Prior credit** | 8.8 h of DataCamp already done — 7 courses, the DataCamp line of 13 blocks |
 | **Hours left** | 771 — about 220 days at 3-4 hours a day |
 | **Now** | **0. Setup and tools** — 0 of 3 blocks |
 | **Next** | **0.1 Python and an editor that runs your file** — 2.8 h |
-| **Days** | 3 entries written · 0 with a tick · streak 0 |
+| **Days** | 4 entries written · 0 with a tick · streak 0 |
 
 | # | Stage | Blocks | Hours | Progress |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ It's a working repo, not a tutorial. Nothing here is polished before it lands.
 | 12 | [Python from the ground up](13-python-from-the-ground-up) | 0 of 6 | 0 of 70 | `░░░░░░░░░░` 0% |
 | 13 | [Portfolio and the job](14-portfolio-and-the-job) | 0 of 5 | 0 of 40 | `░░░░░░░░░░` 0% |
 
-Last seven days: Dec 16 – · Dec 17 – · Dec 18 – · Dec 19 – · Dec 20 · · Dec 21 · · Dec 22 ·
+Last seven days: Dec 17 – · Dec 18 – · Dec 19 – · Dec 20 · · Dec 21 · · Dec 22 · · Dec 23 ·
 
 <!-- dashboard:end -->
 
