@@ -1,6 +1,6 @@
 # Stage 6 piece: A data quality report
 
-**Stage 6 · pandas and exploratory analysis** · 6.8 h · gathers the 6 block projects below into one portfolio piece
+**Stage 6 · pandas and exploratory analysis** · gathers the 6 block projects below into one portfolio piece
 
 ## The dataset
 

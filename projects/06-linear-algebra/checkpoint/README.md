@@ -1,6 +1,6 @@
 # Stage 5 piece: PCA twice, same answer
 
-**Stage 5 · Linear algebra** · 3.5 h · gathers the 2 block projects below into one portfolio piece
+**Stage 5 · Linear algebra** · gathers the 2 block projects below into one portfolio piece
 
 ## The dataset
 

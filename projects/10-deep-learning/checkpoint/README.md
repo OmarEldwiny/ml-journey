@@ -1,6 +1,6 @@
 # Stage 9 piece: A small GPT and an Arabic model
 
-**Stage 9 · Deep learning** · 16.5 h · gathers the 6 block projects below into one portfolio piece
+**Stage 9 · Deep learning** · gathers the 6 block projects below into one portfolio piece
 
 ## The dataset
 

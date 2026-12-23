@@ -1,6 +1,6 @@
 # 1.5 Introduction to Git
 
-**Stage 1 · Python and the tools around it** · 2.7 h · block 1.5 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 1 · Python and the tools around it** · 3.1 h · block 1.5 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

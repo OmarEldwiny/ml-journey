@@ -1,6 +1,6 @@
 # 4.3 Probability you can simulate
 
-**Stage 4 · Statistics** · 10.9 h · block 4.3 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 4 · Statistics** · 12.8 h · block 4.3 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

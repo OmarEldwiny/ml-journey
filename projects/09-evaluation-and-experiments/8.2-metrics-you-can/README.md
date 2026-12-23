@@ -1,6 +1,6 @@
 # 8.2 Metrics you can compute by hand
 
-**Stage 8 · Evaluation and experiments** · 6 h · block 8.2 of 5 · [in the roadmap](../../../ROADMAP.md)
+**Stage 8 · Evaluation and experiments** · 7 h · block 8.2 of 5 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

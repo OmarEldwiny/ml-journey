@@ -1,6 +1,6 @@
 # Stage 12 piece: A command line tool that reads a CSV
 
-**Stage 12 · Python from the ground up** · 10.5 h · gathers the 6 block projects below into one portfolio piece
+**Stage 12 · Python from the ground up** · gathers the 6 block projects below into one portfolio piece
 
 ## The dataset
 

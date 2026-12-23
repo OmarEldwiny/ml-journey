@@ -1,6 +1,6 @@
 # 11.5 Measuring it
 
-**Stage 11 · LLMs and applications** · 9.9 h · block 11.5 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 11 · LLMs and applications** · 11.6 h · block 11.5 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

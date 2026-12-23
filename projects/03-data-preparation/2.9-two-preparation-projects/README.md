@@ -1,6 +1,6 @@
 # 2.9 The two preparation projects
 
-**Stage 2 · Data preparation, first pass** · 3 h · block 2.9 of 9 · [in the roadmap](../../../ROADMAP.md)
+**Stage 2 · Data preparation, first pass** · 3.5 h · block 2.9 of 9 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

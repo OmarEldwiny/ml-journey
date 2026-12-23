@@ -1,6 +1,6 @@
 # Stage 4 piece: A full A/B test analysis
 
-**Stage 4 · Statistics** · 11.6 h · gathers the 6 block projects below into one portfolio piece
+**Stage 4 · Statistics** · gathers the 6 block projects below into one portfolio piece
 
 ## The dataset
 

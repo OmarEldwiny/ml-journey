@@ -1,6 +1,6 @@
 # 9.3 The same net in a framework
 
-**Stage 9 · Deep learning** · 15.6 h · block 9.3 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 9 · Deep learning** · 18.3 h · block 9.3 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

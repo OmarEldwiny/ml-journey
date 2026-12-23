@@ -1,6 +1,6 @@
 # Stage 10 piece: A model with a link
 
-**Stage 10 · Shipping and engineering** · 7.5 h · gathers the 5 block projects below into one portfolio piece
+**Stage 10 · Shipping and engineering** · gathers the 5 block projects below into one portfolio piece
 
 ## The dataset
 

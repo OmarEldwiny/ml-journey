@@ -1,6 +1,6 @@
 # 9.4 Vision
 
-**Stage 9 · Deep learning** · 15.6 h · block 9.4 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 9 · Deep learning** · 18.3 h · block 9.4 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

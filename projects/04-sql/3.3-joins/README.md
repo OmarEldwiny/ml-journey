@@ -1,6 +1,6 @@
 # 3.3 Joins
 
-**Stage 3 · SQL** · 6.7 h · block 3.3 of 7 · [in the roadmap](../../../ROADMAP.md)
+**Stage 3 · SQL** · 7.9 h · block 3.3 of 7 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

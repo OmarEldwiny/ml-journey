@@ -1,6 +1,6 @@
 # Stage 2 piece: A dataset you can trust
 
-**Stage 2 · Data preparation, first pass** · 4.8 h · gathers the 9 block projects below into one portfolio piece
+**Stage 2 · Data preparation, first pass** · gathers the 9 block projects below into one portfolio piece
 
 ## The dataset
 

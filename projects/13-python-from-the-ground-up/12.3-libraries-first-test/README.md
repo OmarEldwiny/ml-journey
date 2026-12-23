@@ -1,6 +1,6 @@
 # 12.3 Libraries, and the first test
 
-**Stage 12 · Python from the ground up** · 9.9 h · block 12.3 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 12 · Python from the ground up** · 11.7 h · block 12.3 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

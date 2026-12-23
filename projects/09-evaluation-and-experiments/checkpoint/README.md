@@ -1,6 +1,6 @@
 # Stage 8 piece: A model card and a second look
 
-**Stage 8 · Evaluation and experiments** · 5.2 h · gathers the 5 block projects below into one portfolio piece
+**Stage 8 · Evaluation and experiments** · gathers the 5 block projects below into one portfolio piece
 
 ## The dataset
 

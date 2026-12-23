@@ -1,6 +1,6 @@
 # 7.1 What a model actually is
 
-**Stage 7 · Classical machine learning** · 12.8 h · block 7.1 of 9 · [in the roadmap](../../../ROADMAP.md)
+**Stage 7 · Classical machine learning** · 15 h · block 7.1 of 9 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

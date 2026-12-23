@@ -1,6 +1,6 @@
 # Stage 11 piece: RAG on your own notes
 
-**Stage 11 · LLMs and applications** · 10.5 h · gathers the 6 block projects below into one portfolio piece
+**Stage 11 · LLMs and applications** · gathers the 6 block projects below into one portfolio piece
 
 ## The dataset
 

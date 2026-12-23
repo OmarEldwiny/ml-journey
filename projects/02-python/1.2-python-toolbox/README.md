@@ -1,6 +1,6 @@
 # 1.2 Python Toolbox
 
-**Stage 1 · Python and the tools around it** · 2.7 h · block 1.2 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 1 · Python and the tools around it** · 3.2 h · block 1.2 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

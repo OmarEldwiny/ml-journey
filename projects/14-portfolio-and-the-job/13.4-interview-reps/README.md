@@ -1,6 +1,6 @@
 # 13.4 Interview reps
 
-**Stage 13 · Portfolio and the job** · 6.8 h · block 13.4 of 5 · [in the roadmap](../../../ROADMAP.md)
+**Stage 13 · Portfolio and the job** · 8 h · block 13.4 of 5 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

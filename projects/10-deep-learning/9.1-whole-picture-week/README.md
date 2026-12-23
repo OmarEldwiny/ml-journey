@@ -1,6 +1,6 @@
 # 9.1 The whole picture in a week
 
-**Stage 9 · Deep learning** · 15.6 h · block 9.1 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 9 · Deep learning** · 18.4 h · block 9.1 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

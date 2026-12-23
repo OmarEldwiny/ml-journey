@@ -1,6 +1,14 @@
 # Stage 0 piece: A notebook that runs, on GitHub
 
-**Stage 0 · Setup and tools** · 1.5 h · gathers the 3 block projects below into one portfolio piece
+**Stage 0 · Setup and tools** · gathers the 3 block projects below into one portfolio piece
+
+## The dataset
+
+**Palmer Archipelago penguins** · 3 small CSVs · CC0
+
+Download: https://www.kaggle.com/datasets/parulpandey/palmer-archipelago-antarctica-penguin-data
+
+Three files, a few hundred rows, no cleaning needed. The point of section 0 is that the notebook runs, not that the data is interesting.
 
 ## What has to exist
 

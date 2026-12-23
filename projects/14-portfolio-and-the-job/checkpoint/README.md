@@ -1,6 +1,6 @@
 # Stage 13 piece: Three projects and their links
 
-**Stage 13 · Portfolio and the job** · 6 h · gathers the 5 block projects below into one portfolio piece
+**Stage 13 · Portfolio and the job** · gathers the 5 block projects below into one portfolio piece
 
 ## The dataset
 

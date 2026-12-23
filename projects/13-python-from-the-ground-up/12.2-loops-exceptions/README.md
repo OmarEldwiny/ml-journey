@@ -1,6 +1,6 @@
 # 12.2 Loops and exceptions
 
-**Stage 12 · Python from the ground up** · 9.9 h · block 12.2 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 12 · Python from the ground up** · 11.7 h · block 12.2 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

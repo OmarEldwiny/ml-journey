@@ -1,6 +1,6 @@
 # 2.5 Intermediate Importing Data in Python
 
-**Stage 2 · Data preparation, first pass** · 3 h · block 2.5 of 9 · [in the roadmap](../../../ROADMAP.md)
+**Stage 2 · Data preparation, first pass** · 3.6 h · block 2.5 of 9 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

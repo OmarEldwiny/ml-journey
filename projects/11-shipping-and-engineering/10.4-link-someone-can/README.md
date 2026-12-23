@@ -1,6 +1,6 @@
 # 10.4 A link someone can open
 
-**Stage 10 · Shipping and engineering** · 8.5 h · block 10.4 of 5 · [in the roadmap](../../../ROADMAP.md)
+**Stage 10 · Shipping and engineering** · 10 h · block 10.4 of 5 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

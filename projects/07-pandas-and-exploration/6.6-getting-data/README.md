@@ -1,6 +1,6 @@
 # 6.6 Getting data in
 
-**Stage 6 · pandas and exploratory analysis** · 6.4 h · block 6.6 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 6 · pandas and exploratory analysis** · 7.5 h · block 6.6 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

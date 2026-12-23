@@ -1,6 +1,6 @@
 # 6.1 NumPy arrays instead of loops
 
-**Stage 6 · pandas and exploratory analysis** · 6.4 h · block 6.1 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 6 · pandas and exploratory analysis** · 7.5 h · block 6.1 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

@@ -1,6 +1,6 @@
 # 8.5 The model card
 
-**Stage 8 · Evaluation and experiments** · 6 h · block 8.5 of 5 · [in the roadmap](../../../ROADMAP.md)
+**Stage 8 · Evaluation and experiments** · 7 h · block 8.5 of 5 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

@@ -1,6 +1,6 @@
 # Stage 7 piece: A Kaggle Playground competition
 
-**Stage 7 · Classical machine learning** · 20.2 h · gathers the 9 block projects below into one portfolio piece
+**Stage 7 · Classical machine learning** · gathers the 9 block projects below into one portfolio piece
 
 ## The dataset
 

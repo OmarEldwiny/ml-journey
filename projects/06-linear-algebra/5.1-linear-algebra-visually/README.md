@@ -1,6 +1,6 @@
 # 5.1 Linear algebra, visually first
 
-**Stage 5 · Linear algebra** · 9.8 h · block 5.1 of 2 · [in the roadmap](../../../ROADMAP.md)
+**Stage 5 · Linear algebra** · 11.5 h · block 5.1 of 2 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

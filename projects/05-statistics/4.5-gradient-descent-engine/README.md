@@ -1,6 +1,6 @@
 # 4.5 Gradient descent, the engine of everything after
 
-**Stage 4 · Statistics** · 10.9 h · block 4.5 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 4 · Statistics** · 12.8 h · block 4.5 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

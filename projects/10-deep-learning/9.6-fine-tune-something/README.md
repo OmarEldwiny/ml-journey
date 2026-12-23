@@ -1,6 +1,6 @@
 # 9.6 Fine-tune something real
 
-**Stage 9 · Deep learning** · 15.6 h · block 9.6 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 9 · Deep learning** · 18.3 h · block 9.6 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

@@ -1,6 +1,6 @@
 # 6.2 pandas: five questions, five chains
 
-**Stage 6 · pandas and exploratory analysis** · 6.4 h · block 6.2 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 6 · pandas and exploratory analysis** · 7.5 h · block 6.2 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

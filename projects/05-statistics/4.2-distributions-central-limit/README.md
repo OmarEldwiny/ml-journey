@@ -1,6 +1,6 @@
 # 4.2 Distributions and the central limit theorem
 
-**Stage 4 · Statistics** · 10.9 h · block 4.2 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 4 · Statistics** · 12.9 h · block 4.2 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

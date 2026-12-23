@@ -1,10 +1,18 @@
 # 0.3 Git as a habit, not a ceremony
 
-**Stage 0 · Setup and tools** · 2.8 h · block 0.3 of 3 · [in the roadmap](../../../ROADMAP.md)
+**Stage 0 · Setup and tools** · 3.3 h · block 0.3 of 3 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 
 Push mean.py: 5 commits with real messages, one branch, one merge, and one git revert you can explain.
+
+## The dataset
+
+**Palmer Archipelago penguins** · 3 small CSVs · CC0
+
+Download: https://www.kaggle.com/datasets/parulpandey/palmer-archipelago-antarctica-penguin-data
+
+Three files, a few hundred rows, no cleaning needed. The point of section 0 is that the notebook runs, not that the data is interesting.
 
 ## Acceptance criteria
 

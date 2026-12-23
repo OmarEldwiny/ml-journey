@@ -1,6 +1,6 @@
 # 12.5 Classes, and code that stays readable
 
-**Stage 12 · Python from the ground up** · 9.9 h · block 12.5 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 12 · Python from the ground up** · 11.6 h · block 12.5 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

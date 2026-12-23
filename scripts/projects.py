@@ -115,7 +115,7 @@ def checkpoint_brief(stage, st):
     lines = []
     lines.append(f"# Stage {stage['num']} piece: {checkpoint['title']}")
     lines.append("")
-    lines.append(f"**Stage {stage['num']} · {stage['title']}** · {common.hours(stage['checkpoint_hours'])} h · "
+    lines.append(f"**Stage {stage['num']} · {stage['title']}** · "
                  f"gathers the {len(stage['blocks'])} block projects below into one portfolio piece")
     lines.append("")
     lines.extend(dataset_lines(stage))

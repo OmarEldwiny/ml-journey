@@ -1,6 +1,6 @@
 # Stage 3 piece: A database and 15 questions
 
-**Stage 3 · SQL** · 8.2 h · gathers the 7 block projects below into one portfolio piece
+**Stage 3 · SQL** · gathers the 7 block projects below into one portfolio piece
 
 ## The dataset
 

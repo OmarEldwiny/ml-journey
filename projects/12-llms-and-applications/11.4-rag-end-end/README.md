@@ -1,6 +1,6 @@
 # 11.4 RAG, end to end
 
-**Stage 11 · LLMs and applications** · 9.9 h · block 11.4 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 11 · LLMs and applications** · 11.7 h · block 11.4 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

@@ -1,6 +1,6 @@
 # 4.1 Describing data
 
-**Stage 4 · Statistics** · 10.9 h · block 4.1 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 4 · Statistics** · 12.9 h · block 4.1 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

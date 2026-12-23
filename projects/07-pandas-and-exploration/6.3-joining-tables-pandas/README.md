@@ -1,6 +1,6 @@
 # 6.3 Joining tables in pandas
 
-**Stage 6 · pandas and exploratory analysis** · 6.4 h · block 6.3 of 6 · [in the roadmap](../../../ROADMAP.md)
+**Stage 6 · pandas and exploratory analysis** · 7.5 h · block 6.3 of 6 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 

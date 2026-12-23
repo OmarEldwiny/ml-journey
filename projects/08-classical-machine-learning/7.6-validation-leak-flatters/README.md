@@ -1,6 +1,6 @@
 # 7.6 Validation, and the leak that flatters you
 
-**Stage 7 · Classical machine learning** · 12.8 h · block 7.6 of 9 · [in the roadmap](../../../ROADMAP.md)
+**Stage 7 · Classical machine learning** · 15 h · block 7.6 of 9 · [in the roadmap](../../../ROADMAP.md)
 
 ## What to build
 
