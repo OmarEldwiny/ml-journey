@@ -16,13 +16,13 @@
     "code": 7
    },
    "objective": "Python, an editor, a notebook and a repo, with something of yours running on the internet.",
-   "block_hours": 2.83,
-   "checkpoint_hours": 1.5,
+   "block_hours": 3.33,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "0.1",
      "title": "Python and an editor that runs your file",
-     "hours": 2.83,
+     "hours": 3.4,
      "read": "No reading. Install Python from python.org, then VS Code and its Python extension.",
      "datacamp": "Introduction to Python, ch. 1 Python Basics (2 videos, 8 exercises)",
      "apply": "Write mean.py: read a CSV with the csv module, print the mean of one numeric column, no pandas.",
@@ -31,7 +31,7 @@
     {
      "id": "0.2",
      "title": "A notebook that opens someone else's data",
-     "hours": 2.83,
+     "hours": 3.3,
      "read": "Colab's own Welcome to Colab notebook, cells 1 to 10.",
      "datacamp": "Nothing yet. DataCamp starts in 0.3.",
      "apply": "New Colab notebook, load a Kaggle CSV straight from its URL, draw 3 charts with matplotlib.",
@@ -40,7 +40,7 @@
     {
      "id": "0.3",
      "title": "Git as a habit, not a ceremony",
-     "hours": 2.83,
+     "hours": 3.3,
      "read": "Pro Git ch. 2 Git Basics and ch. 3 Git Branching: the parts on committing, undoing and merging.",
      "datacamp": "Introduction to Git, both chapters (Introduction to Git, Version history)",
      "apply": "Push mean.py: 5 commits with real messages, one branch, one merge, and one git revert you can explain.",
@@ -82,13 +82,13 @@
     "code": 2
    },
    "objective": "A tested package you can import from anywhere, and git used as a habit before the repo grows.",
-   "block_hours": 2.69,
-   "checkpoint_hours": 2.85,
+   "block_hours": 3.17,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "1.1",
      "title": "Functions in Python",
-     "hours": 2.69,
+     "hours": 3.2,
      "read": "Nothing separate. The course is the reading.",
      "datacamp": "Introduction to Functions in Python, every chapter and every exercise (3 hours).",
      "apply": "Turn your mean.py from section 0 into functions: one per job, a docstring each, no printing inside them.",
@@ -97,7 +97,7 @@
     {
      "id": "1.2",
      "title": "Python Toolbox",
-     "hours": 2.69,
+     "hours": 3.2,
      "read": "Nothing. Bring the messy file from section 0.",
      "datacamp": "Python Toolbox, every chapter and every exercise (4 hours).",
      "apply": "Rewrite one loop in your cleaning code as a comprehension, and stream a large CSV with a generator instead of list().",
@@ -106,7 +106,7 @@
     {
      "id": "1.3",
      "title": "Writing Functions in Python",
-     "hours": 2.69,
+     "hours": 3.2,
      "read": "pytest's getting-started page, the first page only.",
      "datacamp": "Writing Functions in Python, every chapter and every exercise (4 hours).",
      "apply": "A clean/ folder with six functions you will reuse in section 2, and ten pytest tests. One test must assert a specific error.",
@@ -115,7 +115,7 @@
     {
      "id": "1.4",
      "title": "Developing Python Packages",
-     "hours": 2.69,
+     "hours": 3.2,
      "read": "Nothing separate.",
      "datacamp": "Developing Python Packages, every chapter and every exercise (4 hours).",
      "apply": "Turn clean/ into a package with an __init__.py and a README, importable from any folder with one pip install -e .",
@@ -124,7 +124,7 @@
     {
      "id": "1.5",
      "title": "Introduction to Git",
-     "hours": 2.69,
+     "hours": 3.1,
      "read": "Pro Git chapters 2 and 3, as a reference beside the course.",
      "datacamp": "Introduction to Git, every chapter and every exercise (2 hours).",
      "apply": "Five commits on the package with real messages, one branch, one merge.",
@@ -133,7 +133,7 @@
     {
      "id": "1.6",
      "title": "Intermediate Git",
-     "hours": 2.69,
+     "hours": 3.1,
      "read": "Pro Git chapter 3, the remote and branching parts.",
      "datacamp": "Intermediate Git, every chapter and every exercise (2 hours).",
      "apply": "Push the package to GitHub, work on a branch, open a pull request against your own main, merge it, then revert a commit you regret.",
@@ -175,13 +175,13 @@
     "code": 8
    },
    "objective": "A messy dataset becomes a table you trust, and the preparation a model needs is done inside a pipeline.",
-   "block_hours": 3.02,
-   "checkpoint_hours": 4.8,
+   "block_hours": 3.56,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "2.1",
      "title": "Introduction to Importing Data in Python",
-     "hours": 3.02,
+     "hours": 3.6,
      "read": "Nothing separate. The course is the reading.",
      "datacamp": "Introduction to Importing Data in Python, every chapter and every exercise (3 hours).",
      "apply": "Load the same dataset three ways: a local CSV, an Excel sheet, and a URL. Compare the three frames.",
@@ -190,7 +190,7 @@
     {
      "id": "2.2",
      "title": "Cleaning Data in Python",
-     "hours": 3.02,
+     "hours": 3.6,
      "read": "pandas user guide, the pages on missing data and duplicates.",
      "datacamp": "Cleaning Data in Python, every chapter and every exercise (4 hours).",
      "apply": "On a dataset with real problems: diagnose before fixing, and log every fix as a line with its reason.",
@@ -199,7 +199,7 @@
     {
      "id": "2.3",
      "title": "Working with Dates and Times in Python",
-     "hours": 3.02,
+     "hours": 3.6,
      "read": "pandas user guide, the time series pages on parsing and resampling.",
      "datacamp": "Working with Dates and Times in Python, every chapter and every exercise (4 hours).",
      "apply": "Parse a column with two date formats and a time zone, then resample one metric by week and by month.",
@@ -208,7 +208,7 @@
     {
      "id": "2.4",
      "title": "Working with Categorical Data in Python",
-     "hours": 3.02,
+     "hours": 3.6,
      "read": "pandas user guide, the categorical data page.",
      "datacamp": "Working with Categorical Data in Python, every chapter and every exercise (4 hours).",
      "apply": "Turn a free-text column into categories: normalise the spellings, merge the rare ones, set an order that exists in the world.",
@@ -217,7 +217,7 @@
     {
      "id": "2.5",
      "title": "Intermediate Importing Data in Python",
-     "hours": 3.02,
+     "hours": 3.6,
      "read": "Nothing separate.",
      "datacamp": "Intermediate Importing Data in Python, every chapter and every exercise (2 hours).",
      "apply": "Pull a dataset from an API and from a web page, and save both to a file so the next run does not need the network.",
@@ -226,7 +226,7 @@
     {
      "id": "2.6",
      "title": "Preprocessing for Machine Learning in Python",
-     "hours": 3.02,
+     "hours": 3.5,
      "read": "scikit-learn user guide, the preprocessing pages.",
      "datacamp": "Preprocessing for Machine Learning in Python, every chapter and every exercise (4 hours).",
      "apply": "Take the cleaned table and prepare it for a model: missing values, encoding, scaling, and a train/test split done before any of it.",
@@ -235,7 +235,7 @@
     {
      "id": "2.7",
      "title": "Introduction to Data Visualization with Matplotlib",
-     "hours": 3.02,
+     "hours": 3.5,
      "read": "Nothing separate.",
      "datacamp": "Introduction to Data Visualization with Matplotlib, every chapter and every exercise (4 hours).",
      "apply": "Five charts from your cleaned data, each with a title that is a claim and an axis that starts where it should.",
@@ -244,7 +244,7 @@
     {
      "id": "2.8",
      "title": "Data Communication Concepts",
-     "hours": 3.02,
+     "hours": 3.5,
      "read": "Nothing separate.",
      "datacamp": "Data Communication Concepts, every chapter and every exercise (3 hours).",
      "apply": "Write the five findings of your dataset as five sentences, each with the number and the action it implies.",
@@ -253,7 +253,7 @@
     {
      "id": "2.9",
      "title": "The two preparation projects",
-     "hours": 3.02,
+     "hours": 3.5,
      "read": "Nothing. This block is work.",
      "datacamp": "Customer Analytics: Preparing Data for Modeling (2 hours) and Exploring Airbnb Market Trends (2 hours), both in the track.",
      "apply": "Both projects, then your own messy dataset: the cleaning notebook and the cleaning log.",
@@ -296,13 +296,13 @@
     "code": 37
    },
    "objective": "A business question answered with one query you can defend, and the three DataCamp SQL courses behind it.",
-   "block_hours": 6.68,
-   "checkpoint_hours": 8.25,
+   "block_hours": 7.86,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "3.1",
      "title": "Selecting and filtering",
-     "hours": 6.68,
+     "hours": 7.9,
      "read": "SQLBolt, every lesson up to and including the joins, in the browser.",
      "datacamp": "Introduction to SQL, both chapters (Relational Databases, Querying)",
      "apply": "Load any CSV into SQLite, then write 10 SELECT and WHERE queries that answer questions you actually have about it.",
@@ -311,7 +311,7 @@
     {
      "id": "3.2",
      "title": "Aggregates and grouping",
-     "hours": 6.68,
+     "hours": 7.9,
      "read": "Kaggle Intro to SQL, the first two lessons: getting started with SQL and BigQuery, then SELECT, FROM and WHERE.",
      "datacamp": "Intermediate SQL, ch. 3 Aggregate Functions and ch. 4 Sorting and Grouping",
      "apply": "Five GROUP BY queries with HAVING: monthly counts, an average per category, the top 3 groups.",
@@ -320,7 +320,7 @@
     {
      "id": "3.3",
      "title": "Joins",
-     "hours": 6.68,
+     "hours": 7.9,
      "read": "pgexercises, the Basic section and the Joins and Subqueries section.",
      "datacamp": "Joining Data in SQL, ch. 1 Introducing Inner Joins and ch. 2 Outer, Cross and Self Joins",
      "apply": "Build a two table schema, then write six joins: inner, left, one that drops rows, one that duplicates them on purpose.",
@@ -329,7 +329,7 @@
     {
      "id": "3.4",
      "title": "Subqueries and CTEs",
-     "hours": 6.68,
+     "hours": 7.9,
      "read": "pgexercises, the second half of Joins and Subqueries.",
      "datacamp": "Joining Data in SQL, ch. 4 Subqueries",
      "apply": "Rewrite the three ugliest queries from 2.3 as CTEs, each CTE doing exactly one thing.",
@@ -338,7 +338,7 @@
     {
      "id": "3.5",
      "title": "Windows",
-     "hours": 6.68,
+     "hours": 7.8,
      "read": "Kaggle Advanced SQL, the analytic functions lessons.",
      "datacamp": "Nothing new: Kaggle Advanced SQL is the material for this block",
      "apply": "On one table: a running total, a rank per group, and a 7 day moving average.",
@@ -347,7 +347,7 @@
     {
      "id": "3.6",
      "title": "The game",
-     "hours": 6.68,
+     "hours": 7.8,
      "read": "SQL Murder Mystery, the whole thing.",
      "datacamp": "Nothing new. This is the test.",
      "apply": "Solve it and commit the query trail, dead ends included.",
@@ -356,7 +356,7 @@
     {
      "id": "3.7",
      "title": "The three DataCamp SQL courses",
-     "hours": 6.68,
+     "hours": 7.8,
      "read": "Nothing separate.",
      "datacamp": "Introduction to SQL (1 hour), Intermediate SQL (6 hours), Joining Data in SQL (3 hours), plus the track's SQL project.",
      "apply": "Redo three of your ten queries in the DataCamp style: CTEs instead of nesting, explicit join types, a window instead of a self join.",
@@ -398,13 +398,13 @@
     "code": 45
    },
    "objective": "You can run an experiment analysis end to end and defend the decision in one paragraph.",
-   "block_hours": 10.91,
-   "checkpoint_hours": 11.55,
+   "block_hours": 12.83,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "4.1",
      "title": "Describing data",
-     "hours": 10.91,
+     "hours": 12.9,
      "read": "PSDS ch. 1 Exploratory Data Analysis; DSFS ch. 5 Statistics.",
      "datacamp": "Introduction to Statistics in Python, ch. 1 Summary Statistics",
      "apply": "Compute mean, median, trimmed mean, variance and the five number summary by hand, then the same in pandas, then explain each gap.",
@@ -413,7 +413,7 @@
     {
      "id": "4.2",
      "title": "Distributions and the central limit theorem",
-     "hours": 10.91,
+     "hours": 12.9,
      "read": "PSDS ch. 2 Data and Sampling Distributions.",
      "datacamp": "Introduction to Statistics in Python, ch. 3 More Distributions and the Central Limit Theorem; Sampling in Python, ch. 3 Sampling Distributions",
      "apply": "Draw 10,000 samples of size 30 from an exponential distribution and plot the distribution of their means.",
@@ -422,7 +422,7 @@
     {
      "id": "4.3",
      "title": "Probability you can simulate",
-     "hours": 10.91,
+     "hours": 12.8,
      "read": "DSFS ch. 6 Probability.",
      "datacamp": "Introduction to Statistics in Python, ch. 2 Random Numbers and Probability",
      "apply": "Monte Carlo Monty Hall and the birthday problem in 20 lines each, then compare with the formula.",
@@ -431,7 +431,7 @@
     {
      "id": "4.4",
      "title": "Hypothesis tests, by hand then by library",
-     "hours": 10.91,
+     "hours": 12.8,
      "read": "PSDS ch. 3 Statistical Experiments and Significance Testing; DSFS ch. 7 Hypothesis and Inference.",
      "datacamp": "Hypothesis Testing in Python, ch. 1 Hypothesis Testing Fundamentals and ch. 2 Two-Sample and ANOVA Tests",
      "apply": "Two sample t-test on a real dataset: compute t and p with the formulas, then check with scipy, then write the conclusion in one sentence.",
@@ -440,7 +440,7 @@
     {
      "id": "4.5",
      "title": "Gradient descent, the engine of everything after",
-     "hours": 10.91,
+     "hours": 12.8,
      "read": "DSFS ch. 8 Gradient Descent.",
      "datacamp": "Introduction to Regression with statsmodels in Python, ch. 1 Simple Linear Regression Modeling",
      "apply": "Fit a line to noisy data by gradient descent from scratch, plot the loss per epoch, compare the coefficients with statsmodels.",
@@ -449,7 +449,7 @@
     {
      "id": "4.6",
      "title": "The DataCamp statistics pathway",
-     "hours": 10.91,
+     "hours": 12.8,
      "read": "Practical Statistics for Data Scientists, the chapters that match each course.",
      "datacamp": "Introduction to Regression with statsmodels (4 h), Sampling (4 h), Hypothesis Testing (4 h), Experimental Design (4 h), Intermediate Regression with statsmodels (4 h).",
      "apply": "One model with an interaction and one categorical predictor, interpreted in a sentence a manager would understand.",
@@ -491,13 +491,13 @@
     "code": 1
    },
    "objective": "A matrix is a transformation you can see, and a PCA you can compute by hand and explain.",
-   "block_hours": 9.78,
-   "checkpoint_hours": 3.45,
+   "block_hours": 11.5,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "5.1",
      "title": "Linear algebra, visually first",
-     "hours": 9.78,
+     "hours": 11.5,
      "read": "3Blue1Brown, the Essence of Linear Algebra series, all 16 short videos.",
      "datacamp": "Nothing yet: this section is visual, and DataCamp starts at 3.3",
      "apply": "Write dot, matmul, transpose and a 2x2 inverse in pure Python, then check all four against numpy on random matrices.",
@@ -506,7 +506,7 @@
     {
      "id": "5.2",
      "title": "Linear algebra, properly",
-     "hours": 9.78,
+     "hours": 11.5,
      "read": "MIT 18.06 lectures 1 to 15, with Gilbert Strang. DSFS ch. 4 Linear Algebra alongside for the code.",
      "datacamp": "Nothing new",
      "apply": "Do problem sets 1 and 2 from 18.06 and check against the published solutions after you finish, not before.",
@@ -548,13 +548,13 @@
     "code": 41
    },
    "objective": "Five questions, five chains, five charts, each with a conclusion under it.",
-   "block_hours": 6.38,
-   "checkpoint_hours": 6.75,
+   "block_hours": 7.5,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "6.1",
      "title": "NumPy arrays instead of loops",
-     "hours": 6.38,
+     "hours": 7.5,
      "read": "Python for Data Analysis ch. 4 NumPy Basics is the spine. If a section reads too abstract, the Python Data Science Handbook ch. 2 notebooks are the same ideas as cells you can run.",
      "datacamp": "Introduction to Python, ch. 4 NumPy",
      "apply": "Ten drills: broadcasting, boolean masks, fancy indexing, np.where. Each answer is one line with no loop.",
@@ -563,7 +563,7 @@
     {
      "id": "6.2",
      "title": "pandas: five questions, five chains",
-     "hours": 6.38,
+     "hours": 7.5,
      "read": "Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3 notebooks cover the same ground as runnable cells.",
      "datacamp": "Data Manipulation with pandas, all four chapters",
      "apply": "Load titanic and answer five questions with five chained operations. No loops, no intermediate variables.",
@@ -572,7 +572,7 @@
     {
      "id": "6.3",
      "title": "Joining tables in pandas",
-     "hours": 6.38,
+     "hours": 7.5,
      "read": "Python for Data Analysis ch. 8 Data Wrangling: Join, Combine and Reshape, for the merge semantics.",
      "datacamp": "Joining Data with pandas, all four chapters",
      "apply": "Merge three tables into one summary: one inner join, one left join with a fill, one concat.",
@@ -581,7 +581,7 @@
     {
      "id": "6.4",
      "title": "Cleaning, with a log",
-     "hours": 6.38,
+     "hours": 7.5,
      "read": "Nothing to read: this section is the work.",
      "datacamp": "Cleaning Data in Python, all four chapters; Exploratory Data Analysis in Python, ch. 2 Data Cleaning and Imputation",
      "apply": "Clean a messy file of 2000 rows or more and write data_quality.md: one line per decision and the reason.",
@@ -590,7 +590,7 @@
     {
      "id": "6.5",
      "title": "Charts that say something",
-     "hours": 6.38,
+     "hours": 7.5,
      "read": "Python for Data Analysis ch. 9 Plotting and Visualization; From Data to Viz, the decision tree. The Python Data Science Handbook ch. 4 notebooks are the same plots as cells.",
      "datacamp": "Introduction to Data Visualization with Matplotlib and Introduction to Data Visualization with Seaborn",
      "apply": "Five charts from the cleaned table, each with a one line conclusion written under it.",
@@ -599,7 +599,7 @@
     {
      "id": "6.6",
      "title": "Getting data in",
-     "hours": 6.38,
+     "hours": 7.5,
      "read": "Nothing to read: the DataCamp chapters cover the formats.",
      "datacamp": "Introduction to Importing Data in Python, all three chapters",
      "apply": "One script that reads the same data from CSV, JSON, Excel and a SQLite table into one DataFrame.",
@@ -641,13 +641,13 @@
     "code": 100
    },
    "objective": "A model chosen for a reason, validated honestly, and the DataCamp machine learning courses behind it.",
-   "block_hours": 12.75,
-   "checkpoint_hours": 20.25,
+   "block_hours": 15.0,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "7.1",
      "title": "What a model actually is",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "DSFS ch. 11 Machine Learning; HOML3 ch. 1 and ch. 2, notebook 01_the_machine_learning_landscape and the framing part of 02.",
      "datacamp": "Understanding Machine Learning, all three chapters",
      "apply": "Iris in 12 lines: split, fit, predict, score. Then fit on the test set on purpose and watch the score lie.",
@@ -656,7 +656,7 @@
     {
      "id": "7.2",
      "title": "Nearest neighbours and naive Bayes, by hand",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "DSFS ch. 12 k-Nearest Neighbors and ch. 13 Naive Bayes; HOML3 ch. 3 Classification, notebook 03.",
      "datacamp": "Supervised Learning with scikit-learn, ch. 1 Classification",
      "apply": "Write kNN and naive Bayes in numpy, about 60 lines each, then compare accuracy with sklearn on the same split.",
@@ -665,7 +665,7 @@
     {
      "id": "7.3",
      "title": "Regression",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "DSFS ch. 14 Simple Linear Regression and ch. 15 Multiple Regression; HOML3 ch. 4 Training Models, notebook 04.",
      "datacamp": "Supervised Learning with scikit-learn, ch. 2 Regression; Introduction to Regression with statsmodels, ch. 2 and ch. 3",
      "apply": "Fit the same regression four ways: by hand, sklearn, statsmodels, and a regularised version. Compare coefficients and standard errors.",
@@ -674,7 +674,7 @@
     {
      "id": "7.4",
      "title": "Logistic regression",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "DSFS ch. 16 Logistic Regression.",
      "datacamp": "Introduction to Regression with statsmodels in Python, ch. 4 Simple Logistic Regression Modeling",
      "apply": "Implement sigmoid plus gradient descent for a binary target, then compare coefficients and AUC with sklearn.",
@@ -683,7 +683,7 @@
     {
      "id": "7.5",
      "title": "Trees and ensembles",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "DSFS ch. 17 Decision Trees; HOML3 ch. 6 Decision Trees and ch. 7 Ensemble Learning, notebooks 06 and 07.",
      "datacamp": "Machine Learning with Tree-Based Models in Python, ch. 1, ch. 2 and ch. 3",
      "apply": "Fit a depth 3 tree, draw it, then a random forest and a boosted model on the same split. Table the three scores.",
@@ -692,7 +692,7 @@
     {
      "id": "7.6",
      "title": "Validation, and the leak that flatters you",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "HOML3 ch. 2 End-to-End Project, notebook 02, and the cross-validation part of ch. 4; Kaggle Intermediate Machine Learning.",
      "datacamp": "Model Validation in Python, ch. 1, ch. 2 and ch. 3",
      "apply": "Build a pipeline with a deliberate leak, scale or impute before the split, show the inflated score, fix it, show the honest one.",
@@ -701,7 +701,7 @@
     {
      "id": "7.7",
      "title": "Features and pipelines",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "HOML3 ch. 2, the feature engineering section, for the reasoning.",
      "datacamp": "Feature Engineering for Machine Learning in Python, ch. 1, ch. 2 and ch. 3; Supervised Learning with scikit-learn, ch. 4 Preprocessing and Pipelines",
      "apply": "One ColumnTransformer pipeline: numeric impute and scale, categorical impute and one-hot, then a model. Fit and predict in one call.",
@@ -710,7 +710,7 @@
     {
      "id": "7.8",
      "title": "Clustering and dimensionality",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "HOML3 ch. 8 Dimensionality Reduction and ch. 9 Unsupervised Learning, notebooks 08 and 09.",
      "datacamp": "Unsupervised Learning in Python, all four chapters; Cluster Analysis in Python, ch. 1 to ch. 3",
      "apply": "k-means on a real table: pick k with the elbow and the silhouette, then colour the points by cluster and by the truth.",
@@ -719,7 +719,7 @@
     {
      "id": "7.9",
      "title": "The DataCamp machine learning courses",
-     "hours": 12.75,
+     "hours": 15.0,
      "read": "scikit-learn user guide, the model selection and ensemble sections.",
      "datacamp": "Supervised Learning with scikit-learn (4 h), Unsupervised Learning in Python (4 h), Machine Learning with Tree-Based Models (5 h), Machine Learning for Business (2 h).",
      "apply": "Run the same split through three of your own models and the four from the courses, and table the scores against the baseline.",
@@ -761,13 +761,13 @@
     "code": 29
    },
    "objective": "You can say how good a model is, for whom, on what, and where it breaks.",
-   "block_hours": 5.95,
-   "checkpoint_hours": 5.25,
+   "block_hours": 7.0,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "8.1",
      "title": "What makes a model good",
-     "hours": 5.95,
+     "hours": 7.0,
      "read": "DSfB ch. 5 Overfitting and Its Avoidance and ch. 7 What Is a Good Model; Google's Rules of ML, once, end to end.",
      "datacamp": "Nothing new. This section is argument, not syntax",
      "apply": "Take your stage 5 model and write the 10 rules of ML that apply to it, one sentence each on how you meet or break it.",
@@ -776,7 +776,7 @@
     {
      "id": "8.2",
      "title": "Metrics you can compute by hand",
-     "hours": 5.95,
+     "hours": 7.0,
      "read": "PSDS ch. 5 Classification; DSfB ch. 8 Visualizing Model Performance.",
      "datacamp": "Supervised Learning with scikit-learn, ch. 3 Fine-Tuning Your Model",
      "apply": "From a confusion matrix, compute precision, recall, F1 and the ROC points for three thresholds by hand, then check with sklearn.",
@@ -785,7 +785,7 @@
     {
      "id": "8.3",
      "title": "Calibration and subgroups",
-     "hours": 5.95,
+     "hours": 7.0,
      "read": "HOML3 ch. 3, the precision and recall tradeoff section; the permutation importance chapter of Interpretable Machine Learning.",
      "datacamp": "Model Validation in Python, ch. 2 Validation Basics",
      "apply": "A reliability curve, plus a table of recall per subgroup (city, age band), plus one sentence on which group the model fails.",
@@ -794,7 +794,7 @@
     {
      "id": "8.4",
      "title": "A/B tests, from design to decision",
-     "hours": 5.95,
+     "hours": 7.0,
      "read": "PSDS ch. 3, read again now for the design; Experiment Guide, the sections on power and peeking.",
      "datacamp": "Hypothesis Testing in Python, ch. 3 Proportion Tests",
      "apply": "Analyse a public A/B dataset end to end: power first, then the test, then the decision with the cost of each error.",
@@ -803,7 +803,7 @@
     {
      "id": "8.5",
      "title": "The model card",
-     "hours": 5.95,
+     "hours": 7.0,
      "read": "DSfB ch. 7 again, for the language of a good model.",
      "datacamp": "Nothing new",
      "apply": "One page: intended use, training data, metrics overall and per subgroup, failure modes, who gets hurt.",
@@ -845,13 +845,13 @@
     "code": 90
    },
    "objective": "Backprop by hand, then a small model trained on your own data.",
-   "block_hours": 15.58,
-   "checkpoint_hours": 16.5,
+   "block_hours": 18.33,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "9.1",
      "title": "The whole picture in a week",
-     "hours": 15.58,
+     "hours": 18.4,
      "read": "MIT 6.S191, the lectures, then the labs on GitHub.",
      "datacamp": "Understanding Machine Learning, ch. 3 Deep Learning",
      "apply": "Run every lab. In one of them change the architecture and record what the accuracy did.",
@@ -860,7 +860,7 @@
     {
      "id": "9.2",
      "title": "Backprop, by hand",
-     "hours": 15.58,
+     "hours": 18.4,
      "read": "DSFS ch. 18 Neural Networks; Karpathy's spelled-out intro to backpropagation, building micrograd, 2h25m.",
      "datacamp": "Nothing new: this is the section no course can do for you",
      "apply": "Write a two layer net in numpy with manual gradients, train it on 5,000 MNIST rows, print the loss every epoch.",
@@ -869,7 +869,7 @@
     {
      "id": "9.3",
      "title": "The same net in a framework",
-     "hours": 15.58,
+     "hours": 18.3,
      "read": "DSFS ch. 19 Deep Learning; HOML3 ch. 10 and ch. 11, notebooks 10 and 11.",
      "datacamp": "Introduction to Deep Learning with Keras, ch. 1, ch. 2 and ch. 3",
      "apply": "Rebuild the 7.2 net in Keras and reach the same accuracy in fewer lines.",
@@ -878,7 +878,7 @@
     {
      "id": "9.4",
      "title": "Vision",
-     "hours": 15.58,
+     "hours": 18.3,
      "read": "HOML3 ch. 14 Deep Computer Vision, notebook 14.",
      "datacamp": "Introduction to Deep Learning with Keras, ch. 4 Advanced Model Architectures",
      "apply": "Fine-tune a pretrained CNN on a small image set, under 5,000 images: freeze, then unfreeze the last block.",
@@ -887,7 +887,7 @@
     {
      "id": "9.5",
      "title": "Sequences and attention",
-     "hours": 15.58,
+     "hours": 18.3,
      "read": "HOML3 ch. 15 Processing Sequences and ch. 16 NLP with RNNs and Attention, notebooks 15 and 16; Karpathy's Let's build GPT.",
      "datacamp": "Feature Engineering for NLP in Python, ch. 2 Text preprocessing, POS and NER, and ch. 4 TF-IDF and similarity",
      "apply": "Train a character level model on Arabic text, sample from it, then implement one attention head yourself.",
@@ -896,7 +896,7 @@
     {
      "id": "9.6",
      "title": "Fine-tune something real",
-     "hours": 15.58,
+     "hours": 18.3,
      "read": "Hugging Face Transformers course, ch. 1 to ch. 3.",
      "datacamp": "Feature Engineering for NLP in Python, ch. 3 N-Gram models",
      "apply": "Fine-tune a small pretrained model for Arabic sentiment, holding out a test set you never touch until the end.",
@@ -938,13 +938,13 @@
     "code": 42
    },
    "objective": "A model that answers at a URL, with tests, and deploys in one command.",
-   "block_hours": 8.5,
-   "checkpoint_hours": 7.5,
+   "block_hours": 10.0,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "10.1",
      "title": "An API around the model",
-     "hours": 8.5,
+     "hours": 10.0,
      "read": "FastAPI tutorial, the first ten sections, in order.",
      "datacamp": "Software Engineering Principles in Python, ch. 2 Writing a Python Module",
      "apply": "POST /predict with a pydantic input model, a 422 on bad input, and a /health endpoint.",
@@ -953,7 +953,7 @@
     {
      "id": "10.2",
      "title": "Tests that catch the next bug",
-     "hours": 8.5,
+     "hours": 10.0,
      "read": "Nothing to read: the DataCamp chapters are the material.",
      "datacamp": "Introduction to Testing in Python, all four chapters",
      "apply": "Five pytest tests: happy path, bad input, missing field, a known answer case, and the output shape. Then run them in GitHub Actions.",
@@ -962,7 +962,7 @@
     {
      "id": "10.3",
      "title": "Docker",
-     "hours": 8.5,
+     "hours": 10.0,
      "read": "Docker's Get Started, parts 1 to 3.",
      "datacamp": "Introduction to Docker, ch. 1 Using Docker Containers and ch. 2 Writing Your Own Docker Images",
      "apply": "A Dockerfile for the API. docker run -p 8000:8000 and the same curl works.",
@@ -971,7 +971,7 @@
     {
      "id": "10.4",
      "title": "A link someone can open",
-     "hours": 8.5,
+     "hours": 10.0,
      "read": "Hugging Face Spaces docs, or Streamlit Community Cloud, whichever you use.",
      "datacamp": "Nothing new",
      "apply": "Deploy it, put the URL in the README, and record a 30 second GIF of it working.",
@@ -980,7 +980,7 @@
     {
      "id": "10.5",
      "title": "Tracking and monitoring",
-     "hours": 8.5,
+     "hours": 10.0,
      "read": "Made With ML, the monitoring chapter.",
      "datacamp": "Introduction to MLflow, all four chapters",
      "apply": "Log three training runs in MLflow, compare them in the UI, then log one row per prediction request.",
@@ -1022,13 +1022,13 @@
     "code": 58
    },
    "objective": "Retrieval on your own documents, measured instead of admired.",
-   "block_hours": 9.92,
-   "checkpoint_hours": 10.5,
+   "block_hours": 11.67,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "11.1",
      "title": "How these models work, and how they are trained",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "Hugging Face LLM course, ch. 1 to ch. 3.",
      "datacamp": "Introduction to LLMs in Python, ch. 1 Getting Started and ch. 2 Fine-tuning LLMs",
      "apply": "Tokenise 20 of your own sentences with two tokenizers and compare the token counts and the split points.",
@@ -1037,7 +1037,7 @@
     {
      "id": "11.2",
      "title": "Calling a model in code",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "Hugging Face LLM Course, ch. 2 and ch. 3: using a model from the Hub, and fine-tuning one.",
      "datacamp": "Working with the OpenAI API, all three chapters",
      "apply": "A script with retries, a timeout, a token counter, and a cost line per call.",
@@ -1046,7 +1046,7 @@
     {
      "id": "11.3",
      "title": "Embeddings and a vector store",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "LLM Zoomcamp, Module 2: Vector Search. Build an index by hand before you touch a vector database.",
      "datacamp": "Introduction to Embeddings with the OpenAI API, all three chapters",
      "apply": "Embed 100 of your documents, store them, and retrieve the top 3 for 10 questions you know the answers to.",
@@ -1055,7 +1055,7 @@
     {
      "id": "11.4",
      "title": "RAG, end to end",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "LLM Zoomcamp, Module 1: Agentic RAG.",
      "datacamp": "Nothing new: the Zoomcamp is the material",
      "apply": "RAG on your own notes: retrieve, answer, and cite the source chunk for every claim.",
@@ -1064,7 +1064,7 @@
     {
      "id": "11.5",
      "title": "Measuring it",
-     "hours": 9.92,
+     "hours": 11.6,
      "read": "LLM Zoomcamp, Module 4: Evaluation, offline and online.",
      "datacamp": "Introduction to LLMs in Python, ch. 3 Evaluating LLM performance",
      "apply": "A 30 question eval set with expected answers. Score retrieval hit rate and answer correctness separately.",
@@ -1073,7 +1073,7 @@
     {
      "id": "11.6",
      "title": "On a schedule",
-     "hours": 9.92,
+     "hours": 11.6,
      "read": "Data Engineering Zoomcamp, the Airflow module.",
      "datacamp": "Introduction to Apache Airflow in Python, all four chapters",
      "apply": "A DAG that rebuilds the index nightly and logs the document count.",
@@ -1115,13 +1115,13 @@
     "code": 60
    },
    "objective": "The language itself, at the depth you can only appreciate after writing real cleaning code.",
-   "block_hours": 9.92,
-   "checkpoint_hours": 10.5,
+   "block_hours": 11.67,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "12.1",
      "title": "Functions and conditionals",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "CS50P week 0 Functions, Variables and week 1 Conditionals: lecture plus the problem set.",
      "datacamp": "Introduction to Python, ch. 1 Python Basics and ch. 2 Python Lists",
      "apply": "grades.py: read a CSV of names and scores, print each name with a letter grade, one function per grade band.",
@@ -1130,7 +1130,7 @@
     {
      "id": "12.2",
      "title": "Loops and exceptions",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "CS50P week 2 Loops and week 3 Exceptions.",
      "datacamp": "Intermediate Python, ch. 4 Loops",
      "apply": "Add a --min flag to grades.py with argparse. A bad flag prints one message and exits 2, not a traceback.",
@@ -1139,7 +1139,7 @@
     {
      "id": "12.3",
      "title": "Libraries, and the first test",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "CS50P week 4 Libraries and week 5 Unit Tests.",
      "datacamp": "Introduction to Python, ch. 3 Functions and Packages; Writing Functions in Python, ch. 1 Best Practices",
      "apply": "Move the parsing into grades/io.py and write 3 pytest tests: empty file, missing column, a normal file.",
@@ -1148,7 +1148,7 @@
     {
      "id": "12.4",
      "title": "Files and regular expressions",
-     "hours": 9.92,
+     "hours": 11.7,
      "read": "CS50P week 6 File I/O and week 7 Regular Expressions.",
      "datacamp": "Introduction to Importing Data in Python, ch. 1 Introduction and flat files",
      "apply": "Read a log where dates appear as 2026-01-05, 05/01/2026 and Jan 5 2026, and print one ISO date per line.",
@@ -1157,7 +1157,7 @@
     {
      "id": "12.5",
      "title": "Classes, and code that stays readable",
-     "hours": 9.92,
+     "hours": 11.6,
      "read": "CS50P week 8 Object-Oriented Programming and week 9 Et Cetera.",
      "datacamp": "Software Engineering Principles in Python, ch. 2 Writing a Python Module and ch. 3 Utilizing Classes",
      "apply": "Wrap the report in a class Report with load(), summary() and write(). main() becomes 5 lines.",
@@ -1166,7 +1166,7 @@
     {
      "id": "12.6",
      "title": "The reps that make it stick",
-     "hours": 9.92,
+     "hours": 11.6,
      "read": "freeCodeCamp Scientific Computing with Python: the five certification projects, in order.",
      "datacamp": "Intermediate Python, ch. 1 Matplotlib, ch. 2 Dictionaries & Pandas, ch. 3 Logic, Control Flow and Filtering, ch. 5 Case Study: Hacker Statistics",
      "apply": "Do all five freeCodeCamp projects: Arithmetic Formatter, Time Calculator, Budget App, Polygon Area Calculator, Probability Calculator.",
@@ -1208,13 +1208,13 @@
     "code": 38
    },
    "objective": "Three projects with working links, each explained in a minute.",
-   "block_hours": 6.8,
-   "checkpoint_hours": 6.0,
+   "block_hours": 8.0,
+   "checkpoint_hours": 0.0,
    "blocks": [
     {
      "id": "13.1",
      "title": "Pick the three",
-     "hours": 6.8,
+     "hours": 8.0,
      "read": "DSfB ch. 2 Business Problems and Data Science Solutions.",
      "datacamp": "Nothing new",
      "apply": "For each candidate project, write the problem in one line and the result in one line with a number in it.",
@@ -1223,7 +1223,7 @@
     {
      "id": "13.2",
      "title": "The README that gets read",
-     "hours": 6.8,
+     "hours": 8.0,
      "read": "DSfB ch. 13 Data Science and Business Strategy.",
      "datacamp": "Nothing new",
      "apply": "Rewrite three READMEs: problem, result with a number, one image, how to run it, limitations.",
@@ -1232,7 +1232,7 @@
     {
      "id": "13.3",
      "title": "Links that work",
-     "hours": 6.8,
+     "hours": 8.0,
      "read": "Nothing to read.",
      "datacamp": "Nothing new",
      "apply": "Open all three demo links from your phone, on mobile data, signed out of everything.",
@@ -1241,7 +1241,7 @@
     {
      "id": "13.4",
      "title": "Interview reps",
-     "hours": 6.8,
+     "hours": 8.0,
      "read": "ML Interviews Book, ch. 1 to ch. 3.",
      "datacamp": "Nothing new",
      "apply": "Answer 30 questions out loud, recorded, then listen back to five of them.",
@@ -1250,7 +1250,7 @@
     {
      "id": "13.5",
      "title": "CV and LinkedIn",
-     "hours": 6.8,
+     "hours": 8.0,
      "read": "Nothing to read.",
      "datacamp": "Nothing new",
      "apply": "Rewrite the CV around the three projects. Each line starts with a verb and ends with a number.",
