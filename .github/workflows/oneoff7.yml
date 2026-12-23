@@ -1,0 +1,51 @@
+name: one-off 7
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          p = pathlib.Path("scripts/dashboard.py")
+          s = p.read_text()
+          gates_row = '''out.append(f"| **Gates** | {len(st['curriculum']['stages'])} stage gates · [what each one asks](CHECKPOINTS.md) |")'''
+          total_row = '''out.append(f"| **With the gates** | {common.hours(st['hours_total'] + 42)} h in total — about {int(round((st['hours_left'] + 42) / 3.5))} days at 3.5 hours a day |")'''
+          pointer = '''out.append("Every stage ends at a gate: [the gates](CHECKPOINTS.md).")'''
+          lines = s.split("\n")
+          out = []
+          added = {"gates": 0, "total": 0, "pointer": 0}
+          for ln in lines:
+              out.append(ln)
+              stripped = ln.strip()
+              indent = ln[:len(ln) - len(ln.lstrip())]
+              if stripped.startswith("out.append(f\"| **Stages** |"):
+                  out.append(indent + gates_row)
+                  added["gates"] += 1
+              elif stripped.startswith("out.append(f\"| **Hours left** |"):
+                  out.append(indent + total_row)
+                  added["total"] += 1
+              elif "# The path, block by block" in ln:
+                  out.append(indent + pointer)
+                  added["pointer"] += 1
+          if not all(added.values()):
+              print("ANCHORS NOT FOUND:", added)
+              sys.exit(1)
+          p.write_text("\n".join(out))
+          import ast; ast.parse(p.read_text())
+          print("patched", added)
+          PY
+          python3 scripts/docs.py
+          python3 scripts/dashboard.py
+          grep -q "CHECKPOINTS.md" README.md && echo "readme linked"
+          grep -q "CHECKPOINTS.md" ROADMAP.md && echo "roadmap linked"
+          git rm -q .github/workflows/oneoff7.yml
+          git config user.name OmarEldwiny
+          git config user.email 199091604+OmarEldwiny@users.noreply.github.com
+          git add -A
+          git commit -m "gates: 14 stage checkpoints, linked from the dashboard and roadmap"
+          git push
