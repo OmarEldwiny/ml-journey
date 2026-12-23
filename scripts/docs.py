@@ -74,8 +74,7 @@ def plan(cur, prior):
         "",
         f"**{cur['block_count']} blocks · {len(cur['stages'])} stages · {h(total)} hours.** "
         f"{h(read)} h of reading, {h(datacamp)} h of DataCamp and {h(code)} h of code, with "
-        f"{len(cur['stages'])} checkpoints worth {h(sum(s['checkpoint_hours'] for s in cur['stages']))} h "
-        "inside those stages.",
+        f"{len(cur['stages'])} stage checkpoints that close a stage without hours of their own.",
         "",
         "## How the plan works",
         "",
@@ -106,7 +105,7 @@ def plan(cur, prior):
             f"**{stage['objective']}**",
             "",
             f"read {h(split['read'])} h · DataCamp {h(split['datacamp'])} h · code {h(split['code'])} h · "
-            f"checkpoint {h(stage['checkpoint_hours'])} h · {len(stage['blocks'])} blocks",
+            f"checkpoint closes the stage · {len(stage['blocks'])} blocks",
             "",
             "| Block | Title | Hours | What you build |",
             "|---|---|---|---|",
@@ -129,7 +128,7 @@ def plan(cur, prior):
 
         checkpoint = stage["checkpoint"]
         lines += [
-            f"### Checkpoint {stage['num']} — {checkpoint['title']} · {h(stage['checkpoint_hours'])} h",
+            f"### Checkpoint {stage['num']} — {checkpoint['title']}",
             "",
             "Done when:",
             "",

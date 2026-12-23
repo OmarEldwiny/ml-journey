@@ -188,7 +188,7 @@ def render_checkpoint(st, day):
     lines.append(
         f"`{common.bar(st['percent'] / 100)}` **{st['percent']:.1f}%** · "
         f"{common.hours(st['hours_done'])} of {common.hours(st['hours_total'])} hours · "
-        f"the checkpoint is worth {common.hours(stage['checkpoint_hours'])} h"
+        "the checkpoint closes the stage, with no hours of its own"
     )
     lines.append("")
     lines.append(f"## Build: {checkpoint['title']}")

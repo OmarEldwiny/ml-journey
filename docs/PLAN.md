@@ -3,7 +3,7 @@
 Mirror of the plan File: <https://files.instinct.com/trzn85qcc2k8-your-data-science-path-rebuilt>. Generated from `data/curriculum.json` by `scripts/docs.py`.
 Do not edit this page by hand.
 
-**81 blocks · 14 stages · 771 hours.** 126 h of reading, 87 h of DataCamp and 558 h of code, with 14 checkpoints worth 115.7 h inside those stages.
+**81 blocks · 14 stages · 771 hours.** 126 h of reading, 87 h of DataCamp and 558 h of code, with 14 stage checkpoints that close a stage without hours of their own.
 
 ## How the plan works
 
@@ -36,15 +36,15 @@ piece that belongs in the portfolio.
 
 **Python, an editor, a notebook and a repo, with something of yours running on the internet.**
 
-read 2 h · DataCamp 1 h · code 7 h · checkpoint 1.5 h · 3 blocks
+read 2 h · DataCamp 1 h · code 7 h · checkpoint closes the stage · 3 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 0.1 | Python and an editor that runs your file | 2.8 | Write mean.py: read a CSV with the csv module, print the mean of one numeric column, no pandas. |
-| 0.2 | A notebook that opens someone else's data | 2.8 | New Colab notebook, load a Kaggle CSV straight from its URL, draw 3 charts with matplotlib. |
-| 0.3 | Git as a habit, not a ceremony | 2.8 | Push mean.py: 5 commits with real messages, one branch, one merge, and one git revert you can explain. |
+| 0.1 | Python and an editor that runs your file | 3.4 | Write mean.py: read a CSV with the csv module, print the mean of one numeric column, no pandas. |
+| 0.2 | A notebook that opens someone else's data | 3.3 | New Colab notebook, load a Kaggle CSV straight from its URL, draw 3 charts with matplotlib. |
+| 0.3 | Git as a habit, not a ceremony | 3.3 | Push mean.py: 5 commits with real messages, one branch, one merge, and one git revert you can explain. |
 
-### 0.1 Python and an editor that runs your file · 2.8 h
+### 0.1 Python and an editor that runs your file · 3.4 h
 
 - **Read or watch:** No reading. Install Python from python.org, then VS Code and its Python extension.
 - **DataCamp:** Introduction to Python, ch. 1 Python Basics (2 videos, 8 exercises)
@@ -52,7 +52,7 @@ read 2 h · DataCamp 1 h · code 7 h · checkpoint 1.5 h · 3 blocks
 - **You got it when:** It runs on a file you did not write, and the number matches what Excel gives you.
 - **Project:** [`projects/01-setup-and-tools/0.1-python-editor-runs`](../projects/01-setup-and-tools/0.1-python-editor-runs/)
 
-### 0.2 A notebook that opens someone else's data · 2.8 h
+### 0.2 A notebook that opens someone else's data · 3.3 h
 
 - **Read or watch:** Colab's own Welcome to Colab notebook, cells 1 to 10.
 - **DataCamp:** Nothing yet. DataCamp starts in 0.3.
@@ -60,7 +60,7 @@ read 2 h · DataCamp 1 h · code 7 h · checkpoint 1.5 h · 3 blocks
 - **You got it when:** Close the tab, reopen tomorrow, Runtime then Run all: all 3 charts come back with no error.
 - **Project:** [`projects/01-setup-and-tools/0.2-notebook-opens-someone`](../projects/01-setup-and-tools/0.2-notebook-opens-someone/)
 
-### 0.3 Git as a habit, not a ceremony · 2.8 h
+### 0.3 Git as a habit, not a ceremony · 3.3 h
 
 - **Read or watch:** Pro Git ch. 2 Git Basics and ch. 3 Git Branching: the parts on committing, undoing and merging.
 - **DataCamp:** Introduction to Git, both chapters (Introduction to Git, Version history)
@@ -68,7 +68,7 @@ read 2 h · DataCamp 1 h · code 7 h · checkpoint 1.5 h · 3 blocks
 - **You got it when:** git log --oneline reads like a list of decisions, and you can undo your last commit without looking it up.
 - **Project:** [`projects/01-setup-and-tools/0.3-git-as-habit`](../projects/01-setup-and-tools/0.3-git-as-habit/)
 
-### Checkpoint 0 — A notebook that runs, on GitHub · 1.5 h
+### Checkpoint 0 — A notebook that runs, on GitHub
 
 Done when:
 
@@ -94,18 +94,18 @@ Done when:
 
 **A tested package you can import from anywhere, and git used as a habit before the repo grows.**
 
-read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
+read 0 h · DataCamp 17 h · code 2 h · checkpoint closes the stage · 6 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 1.1 | Functions in Python | 2.7 | Turn your mean.py from section 0 into functions: one per job, a docstring each, no printing inside them. |
-| 1.2 | Python Toolbox | 2.7 | Rewrite one loop in your cleaning code as a comprehension, and stream a large CSV with a generator instead of list(). |
-| 1.3 | Writing Functions in Python | 2.7 | A clean/ folder with six functions you will reuse in section 2, and ten pytest tests. One test must assert a specific error. |
-| 1.4 | Developing Python Packages | 2.7 | Turn clean/ into a package with an __init__.py and a README, importable from any folder with one pip install -e . |
-| 1.5 | Introduction to Git | 2.7 | Five commits on the package with real messages, one branch, one merge. |
-| 1.6 | Intermediate Git | 2.7 | Push the package to GitHub, work on a branch, open a pull request against your own main, merge it, then revert a commit you regret. |
+| 1.1 | Functions in Python | 3.2 | Turn your mean.py from section 0 into functions: one per job, a docstring each, no printing inside them. |
+| 1.2 | Python Toolbox | 3.2 | Rewrite one loop in your cleaning code as a comprehension, and stream a large CSV with a generator instead of list(). |
+| 1.3 | Writing Functions in Python | 3.2 | A clean/ folder with six functions you will reuse in section 2, and ten pytest tests. One test must assert a specific error. |
+| 1.4 | Developing Python Packages | 3.2 | Turn clean/ into a package with an __init__.py and a README, importable from any folder with one pip install -e . |
+| 1.5 | Introduction to Git | 3.1 | Five commits on the package with real messages, one branch, one merge. |
+| 1.6 | Intermediate Git | 3.1 | Push the package to GitHub, work on a branch, open a pull request against your own main, merge it, then revert a commit you regret. |
 
-### 1.1 Functions in Python · 2.7 h
+### 1.1 Functions in Python · 3.2 h
 
 - **Read or watch:** Nothing separate. The course is the reading.
 - **DataCamp:** Introduction to Functions in Python, every chapter and every exercise (3 hours).
@@ -113,7 +113,7 @@ read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
 - **You got it when:** You can call the same function on two different files without editing it.
 - **Project:** [`projects/02-python/1.1-functions-python`](../projects/02-python/1.1-functions-python/)
 
-### 1.2 Python Toolbox · 2.7 h
+### 1.2 Python Toolbox · 3.2 h
 
 - **Read or watch:** Nothing. Bring the messy file from section 0.
 - **DataCamp:** Python Toolbox, every chapter and every exercise (4 hours).
@@ -121,7 +121,7 @@ read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
 - **You got it when:** The script handles a file bigger than your memory without dying.
 - **Project:** [`projects/02-python/1.2-python-toolbox`](../projects/02-python/1.2-python-toolbox/)
 
-### 1.3 Writing Functions in Python · 2.7 h
+### 1.3 Writing Functions in Python · 3.2 h
 
 - **Read or watch:** pytest's getting-started page, the first page only.
 - **DataCamp:** Writing Functions in Python, every chapter and every exercise (4 hours).
@@ -129,7 +129,7 @@ read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
 - **You got it when:** pytest runs green from a fresh clone, and the section 2 notebook imports the module instead of copying code.
 - **Project:** [`projects/02-python/1.3-writing-functions-python`](../projects/02-python/1.3-writing-functions-python/)
 
-### 1.4 Developing Python Packages · 2.7 h
+### 1.4 Developing Python Packages · 3.2 h
 
 - **Read or watch:** Nothing separate.
 - **DataCamp:** Developing Python Packages, every chapter and every exercise (4 hours).
@@ -137,7 +137,7 @@ read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
 - **You got it when:** A fresh terminal can import it from anywhere without you touching sys.path.
 - **Project:** [`projects/02-python/1.4-developing-python-packages`](../projects/02-python/1.4-developing-python-packages/)
 
-### 1.5 Introduction to Git · 2.7 h
+### 1.5 Introduction to Git · 3.1 h
 
 - **Read or watch:** Pro Git chapters 2 and 3, as a reference beside the course.
 - **DataCamp:** Introduction to Git, every chapter and every exercise (2 hours).
@@ -145,7 +145,7 @@ read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
 - **You got it when:** git log --oneline reads like a list of decisions, not a list of saves.
 - **Project:** [`projects/02-python/1.5-introduction-git`](../projects/02-python/1.5-introduction-git/)
 
-### 1.6 Intermediate Git · 2.7 h
+### 1.6 Intermediate Git · 3.1 h
 
 - **Read or watch:** Pro Git chapter 3, the remote and branching parts.
 - **DataCamp:** Intermediate Git, every chapter and every exercise (2 hours).
@@ -153,7 +153,7 @@ read 0 h · DataCamp 17 h · code 2 h · checkpoint 2.9 h · 6 blocks
 - **You got it when:** You can undo a pushed commit and say what happened to the history.
 - **Project:** [`projects/02-python/1.6-intermediate-git`](../projects/02-python/1.6-intermediate-git/)
 
-### Checkpoint 1 — A package with tests, on a branch · 2.9 h
+### Checkpoint 1 — A package with tests, on a branch
 
 Done when:
 
@@ -179,21 +179,21 @@ Done when:
 
 **A messy dataset becomes a table you trust, and the preparation a model needs is done inside a pipeline.**
 
-read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
+read 0 h · DataCamp 24 h · code 8 h · checkpoint closes the stage · 9 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 2.1 | Introduction to Importing Data in Python | 3 | Load the same dataset three ways: a local CSV, an Excel sheet, and a URL. Compare the three frames. |
-| 2.2 | Cleaning Data in Python | 3 | On a dataset with real problems: diagnose before fixing, and log every fix as a line with its reason. |
-| 2.3 | Working with Dates and Times in Python | 3 | Parse a column with two date formats and a time zone, then resample one metric by week and by month. |
-| 2.4 | Working with Categorical Data in Python | 3 | Turn a free-text column into categories: normalise the spellings, merge the rare ones, set an order that exists in the world. |
-| 2.5 | Intermediate Importing Data in Python | 3 | Pull a dataset from an API and from a web page, and save both to a file so the next run does not need the network. |
-| 2.6 | Preprocessing for Machine Learning in Python | 3 | Take the cleaned table and prepare it for a model: missing values, encoding, scaling, and a train/test split done before any of it. |
-| 2.7 | Introduction to Data Visualization with Matplotlib | 3 | Five charts from your cleaned data, each with a title that is a claim and an axis that starts where it should. |
-| 2.8 | Data Communication Concepts | 3 | Write the five findings of your dataset as five sentences, each with the number and the action it implies. |
-| 2.9 | The two preparation projects | 3 | Both projects, then your own messy dataset: the cleaning notebook and the cleaning log. |
+| 2.1 | Introduction to Importing Data in Python | 3.6 | Load the same dataset three ways: a local CSV, an Excel sheet, and a URL. Compare the three frames. |
+| 2.2 | Cleaning Data in Python | 3.6 | On a dataset with real problems: diagnose before fixing, and log every fix as a line with its reason. |
+| 2.3 | Working with Dates and Times in Python | 3.6 | Parse a column with two date formats and a time zone, then resample one metric by week and by month. |
+| 2.4 | Working with Categorical Data in Python | 3.6 | Turn a free-text column into categories: normalise the spellings, merge the rare ones, set an order that exists in the world. |
+| 2.5 | Intermediate Importing Data in Python | 3.6 | Pull a dataset from an API and from a web page, and save both to a file so the next run does not need the network. |
+| 2.6 | Preprocessing for Machine Learning in Python | 3.5 | Take the cleaned table and prepare it for a model: missing values, encoding, scaling, and a train/test split done before any of it. |
+| 2.7 | Introduction to Data Visualization with Matplotlib | 3.5 | Five charts from your cleaned data, each with a title that is a claim and an axis that starts where it should. |
+| 2.8 | Data Communication Concepts | 3.5 | Write the five findings of your dataset as five sentences, each with the number and the action it implies. |
+| 2.9 | The two preparation projects | 3.5 | Both projects, then your own messy dataset: the cleaning notebook and the cleaning log. |
 
-### 2.1 Introduction to Importing Data in Python · 3 h
+### 2.1 Introduction to Importing Data in Python · 3.6 h
 
 - **Read or watch:** Nothing separate. The course is the reading.
 - **DataCamp:** Introduction to Importing Data in Python, every chapter and every exercise (3 hours).
@@ -201,7 +201,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** You can say which import lost a column, and why.
 - **Project:** [`projects/03-data-preparation/2.1-introduction-importing-data`](../projects/03-data-preparation/2.1-introduction-importing-data/)
 
-### 2.2 Cleaning Data in Python · 3 h
+### 2.2 Cleaning Data in Python · 3.6 h
 
 - **Read or watch:** pandas user guide, the pages on missing data and duplicates.
 - **DataCamp:** Cleaning Data in Python, every chapter and every exercise (4 hours).
@@ -209,7 +209,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** Every dropped row has a written reason, and the count matches the log.
 - **Project:** [`projects/03-data-preparation/2.2-cleaning-data-python`](../projects/03-data-preparation/2.2-cleaning-data-python/)
 
-### 2.3 Working with Dates and Times in Python · 3 h
+### 2.3 Working with Dates and Times in Python · 3.6 h
 
 - **Read or watch:** pandas user guide, the time series pages on parsing and resampling.
 - **DataCamp:** Working with Dates and Times in Python, every chapter and every exercise (4 hours).
@@ -217,7 +217,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** You can say what happens to the weekly numbers when the clocks change.
 - **Project:** [`projects/03-data-preparation/2.3-working-dates-times`](../projects/03-data-preparation/2.3-working-dates-times/)
 
-### 2.4 Working with Categorical Data in Python · 3 h
+### 2.4 Working with Categorical Data in Python · 3.6 h
 
 - **Read or watch:** pandas user guide, the categorical data page.
 - **DataCamp:** Working with Categorical Data in Python, every chapter and every exercise (4 hours).
@@ -225,7 +225,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** No category was invented, and every merge is listed with its reason.
 - **Project:** [`projects/03-data-preparation/2.4-working-categorical-data`](../projects/03-data-preparation/2.4-working-categorical-data/)
 
-### 2.5 Intermediate Importing Data in Python · 3 h
+### 2.5 Intermediate Importing Data in Python · 3.6 h
 
 - **Read or watch:** Nothing separate.
 - **DataCamp:** Intermediate Importing Data in Python, every chapter and every exercise (2 hours).
@@ -233,7 +233,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** The notebook runs with the wifi off.
 - **Project:** [`projects/03-data-preparation/2.5-intermediate-importing-data`](../projects/03-data-preparation/2.5-intermediate-importing-data/)
 
-### 2.6 Preprocessing for Machine Learning in Python · 3 h
+### 2.6 Preprocessing for Machine Learning in Python · 3.5 h
 
 - **Read or watch:** scikit-learn user guide, the preprocessing pages.
 - **DataCamp:** Preprocessing for Machine Learning in Python, every chapter and every exercise (4 hours).
@@ -241,7 +241,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** Every transformation happens inside a pipeline that can be fitted on the training rows alone.
 - **Project:** [`projects/03-data-preparation/2.6-preprocessing-machine-learning`](../projects/03-data-preparation/2.6-preprocessing-machine-learning/)
 
-### 2.7 Introduction to Data Visualization with Matplotlib · 3 h
+### 2.7 Introduction to Data Visualization with Matplotlib · 3.5 h
 
 - **Read or watch:** Nothing separate.
 - **DataCamp:** Introduction to Data Visualization with Matplotlib, every chapter and every exercise (4 hours).
@@ -249,7 +249,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** You can say why each chart is a bar, a line, a histogram or a scatter.
 - **Project:** [`projects/03-data-preparation/2.7-introduction-data-visualization`](../projects/03-data-preparation/2.7-introduction-data-visualization/)
 
-### 2.8 Data Communication Concepts · 3 h
+### 2.8 Data Communication Concepts · 3.5 h
 
 - **Read or watch:** Nothing separate.
 - **DataCamp:** Data Communication Concepts, every chapter and every exercise (3 hours).
@@ -257,7 +257,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** Any sentence with a percentage and no comparison gets deleted.
 - **Project:** [`projects/03-data-preparation/2.8-data-communication-concepts`](../projects/03-data-preparation/2.8-data-communication-concepts/)
 
-### 2.9 The two preparation projects · 3 h
+### 2.9 The two preparation projects · 3.5 h
 
 - **Read or watch:** Nothing. This block is work.
 - **DataCamp:** Customer Analytics: Preparing Data for Modeling (2 hours) and Exploring Airbnb Market Trends (2 hours), both in the track.
@@ -265,7 +265,7 @@ read 0 h · DataCamp 24 h · code 8 h · checkpoint 4.8 h · 9 blocks
 - **You got it when:** Someone else can read the log and reproduce the final table without asking you a question.
 - **Project:** [`projects/03-data-preparation/2.9-two-preparation-projects`](../projects/03-data-preparation/2.9-two-preparation-projects/)
 
-### Checkpoint 2 — A dataset you can trust · 4.8 h
+### Checkpoint 2 — A dataset you can trust
 
 Done when:
 
@@ -292,19 +292,19 @@ Done when:
 
 **A business question answered with one query you can defend, and the three DataCamp SQL courses behind it.**
 
-read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
+read 8 h · DataCamp 10 h · code 37 h · checkpoint closes the stage · 7 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 3.1 | Selecting and filtering | 6.7 | Load any CSV into SQLite, then write 10 SELECT and WHERE queries that answer questions you actually have about it. |
-| 3.2 | Aggregates and grouping | 6.7 | Five GROUP BY queries with HAVING: monthly counts, an average per category, the top 3 groups. |
-| 3.3 | Joins | 6.7 | Build a two table schema, then write six joins: inner, left, one that drops rows, one that duplicates them on purpose. |
-| 3.4 | Subqueries and CTEs | 6.7 | Rewrite the three ugliest queries from 2.3 as CTEs, each CTE doing exactly one thing. |
-| 3.5 | Windows | 6.7 | On one table: a running total, a rank per group, and a 7 day moving average. |
-| 3.6 | The game | 6.7 | Solve it and commit the query trail, dead ends included. |
-| 3.7 | The three DataCamp SQL courses | 6.7 | Redo three of your ten queries in the DataCamp style: CTEs instead of nesting, explicit join types, a window instead of a self join. |
+| 3.1 | Selecting and filtering | 7.9 | Load any CSV into SQLite, then write 10 SELECT and WHERE queries that answer questions you actually have about it. |
+| 3.2 | Aggregates and grouping | 7.9 | Five GROUP BY queries with HAVING: monthly counts, an average per category, the top 3 groups. |
+| 3.3 | Joins | 7.9 | Build a two table schema, then write six joins: inner, left, one that drops rows, one that duplicates them on purpose. |
+| 3.4 | Subqueries and CTEs | 7.9 | Rewrite the three ugliest queries from 2.3 as CTEs, each CTE doing exactly one thing. |
+| 3.5 | Windows | 7.8 | On one table: a running total, a rank per group, and a 7 day moving average. |
+| 3.6 | The game | 7.8 | Solve it and commit the query trail, dead ends included. |
+| 3.7 | The three DataCamp SQL courses | 7.8 | Redo three of your ten queries in the DataCamp style: CTEs instead of nesting, explicit join types, a window instead of a self join. |
 
-### 3.1 Selecting and filtering · 6.7 h
+### 3.1 Selecting and filtering · 7.9 h
 
 - **Read or watch:** SQLBolt, every lesson up to and including the joins, in the browser.
 - **DataCamp:** Introduction to SQL, both chapters (Relational Databases, Querying)
@@ -312,7 +312,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** You can write a WHERE with three conditions and predict the row count before running it.
 - **Project:** [`projects/04-sql/3.1-selecting-filtering`](../projects/04-sql/3.1-selecting-filtering/)
 
-### 3.2 Aggregates and grouping · 6.7 h
+### 3.2 Aggregates and grouping · 7.9 h
 
 - **Read or watch:** Kaggle Intro to SQL, the first two lessons: getting started with SQL and BigQuery, then SELECT, FROM and WHERE.
 - **DataCamp:** Intermediate SQL, ch. 3 Aggregate Functions and ch. 4 Sorting and Grouping
@@ -320,7 +320,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** You can say why WHERE cannot filter a SUM() and HAVING can.
 - **Project:** [`projects/04-sql/3.2-aggregates-grouping`](../projects/04-sql/3.2-aggregates-grouping/)
 
-### 3.3 Joins · 6.7 h
+### 3.3 Joins · 7.9 h
 
 - **Read or watch:** pgexercises, the Basic section and the Joins and Subqueries section.
 - **DataCamp:** Joining Data in SQL, ch. 1 Introducing Inner Joins and ch. 2 Outer, Cross and Self Joins
@@ -328,7 +328,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** You can say why the row count went up after a join, without guessing.
 - **Project:** [`projects/04-sql/3.3-joins`](../projects/04-sql/3.3-joins/)
 
-### 3.4 Subqueries and CTEs · 6.7 h
+### 3.4 Subqueries and CTEs · 7.9 h
 
 - **Read or watch:** pgexercises, the second half of Joins and Subqueries.
 - **DataCamp:** Joining Data in SQL, ch. 4 Subqueries
@@ -336,7 +336,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** Each query now reads top to bottom like a sentence.
 - **Project:** [`projects/04-sql/3.4-subqueries-ctes`](../projects/04-sql/3.4-subqueries-ctes/)
 
-### 3.5 Windows · 6.7 h
+### 3.5 Windows · 7.8 h
 
 - **Read or watch:** Kaggle Advanced SQL, the analytic functions lessons.
 - **DataCamp:** Nothing new: Kaggle Advanced SQL is the material for this block
@@ -344,7 +344,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** You can explain ROW_NUMBER, RANK and DENSE_RANK on a tie you built yourself.
 - **Project:** [`projects/04-sql/3.5-windows`](../projects/04-sql/3.5-windows/)
 
-### 3.6 The game · 6.7 h
+### 3.6 The game · 7.8 h
 
 - **Read or watch:** SQL Murder Mystery, the whole thing.
 - **DataCamp:** Nothing new. This is the test.
@@ -352,7 +352,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** You got the murderer with queries only, never by eyeballing a table.
 - **Project:** [`projects/04-sql/3.6-game`](../projects/04-sql/3.6-game/)
 
-### 3.7 The three DataCamp SQL courses · 6.7 h
+### 3.7 The three DataCamp SQL courses · 7.8 h
 
 - **Read or watch:** Nothing separate.
 - **DataCamp:** Introduction to SQL (1 hour), Intermediate SQL (6 hours), Joining Data in SQL (3 hours), plus the track's SQL project.
@@ -360,7 +360,7 @@ read 8 h · DataCamp 10 h · code 37 h · checkpoint 8.2 h · 7 blocks
 - **You got it when:** The rewritten queries give the same numbers, and read better.
 - **Project:** [`projects/04-sql/3.7-three-datacamp-sql`](../projects/04-sql/3.7-three-datacamp-sql/)
 
-### Checkpoint 3 — A database and 15 questions · 8.2 h
+### Checkpoint 3 — A database and 15 questions
 
 Done when:
 
@@ -386,18 +386,18 @@ Done when:
 
 **You can run an experiment analysis end to end and defend the decision in one paragraph.**
 
-read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
+read 12 h · DataCamp 20 h · code 45 h · checkpoint closes the stage · 6 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 4.1 | Describing data | 10.9 | Compute mean, median, trimmed mean, variance and the five number summary by hand, then the same in pandas, then explain each gap. |
-| 4.2 | Distributions and the central limit theorem | 10.9 | Draw 10,000 samples of size 30 from an exponential distribution and plot the distribution of their means. |
-| 4.3 | Probability you can simulate | 10.9 | Monte Carlo Monty Hall and the birthday problem in 20 lines each, then compare with the formula. |
-| 4.4 | Hypothesis tests, by hand then by library | 10.9 | Two sample t-test on a real dataset: compute t and p with the formulas, then check with scipy, then write the conclusion in one sentence. |
-| 4.5 | Gradient descent, the engine of everything after | 10.9 | Fit a line to noisy data by gradient descent from scratch, plot the loss per epoch, compare the coefficients with statsmodels. |
-| 4.6 | The DataCamp statistics pathway | 10.9 | One model with an interaction and one categorical predictor, interpreted in a sentence a manager would understand. |
+| 4.1 | Describing data | 12.9 | Compute mean, median, trimmed mean, variance and the five number summary by hand, then the same in pandas, then explain each gap. |
+| 4.2 | Distributions and the central limit theorem | 12.9 | Draw 10,000 samples of size 30 from an exponential distribution and plot the distribution of their means. |
+| 4.3 | Probability you can simulate | 12.8 | Monte Carlo Monty Hall and the birthday problem in 20 lines each, then compare with the formula. |
+| 4.4 | Hypothesis tests, by hand then by library | 12.8 | Two sample t-test on a real dataset: compute t and p with the formulas, then check with scipy, then write the conclusion in one sentence. |
+| 4.5 | Gradient descent, the engine of everything after | 12.8 | Fit a line to noisy data by gradient descent from scratch, plot the loss per epoch, compare the coefficients with statsmodels. |
+| 4.6 | The DataCamp statistics pathway | 12.8 | One model with an interaction and one categorical predictor, interpreted in a sentence a manager would understand. |
 
-### 4.1 Describing data · 10.9 h
+### 4.1 Describing data · 12.9 h
 
 - **Read or watch:** PSDS ch. 1 Exploratory Data Analysis; DSFS ch. 5 Statistics.
 - **DataCamp:** Introduction to Statistics in Python, ch. 1 Summary Statistics
@@ -405,7 +405,7 @@ read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
 - **You got it when:** You can say why the mean of a skewed column misleads, using your own numbers.
 - **Project:** [`projects/05-statistics/4.1-describing-data`](../projects/05-statistics/4.1-describing-data/)
 
-### 4.2 Distributions and the central limit theorem · 10.9 h
+### 4.2 Distributions and the central limit theorem · 12.9 h
 
 - **Read or watch:** PSDS ch. 2 Data and Sampling Distributions.
 - **DataCamp:** Introduction to Statistics in Python, ch. 3 More Distributions and the Central Limit Theorem; Sampling in Python, ch. 3 Sampling Distributions
@@ -413,7 +413,7 @@ read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
 - **You got it when:** The plot is normal even though the data is not, and you can say what that buys you for a confidence interval.
 - **Project:** [`projects/05-statistics/4.2-distributions-central-limit`](../projects/05-statistics/4.2-distributions-central-limit/)
 
-### 4.3 Probability you can simulate · 10.9 h
+### 4.3 Probability you can simulate · 12.8 h
 
 - **Read or watch:** DSFS ch. 6 Probability.
 - **DataCamp:** Introduction to Statistics in Python, ch. 2 Random Numbers and Probability
@@ -421,7 +421,7 @@ read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
 - **You got it when:** Your simulation lands within a percent of the theory, and you can win the Monty Hall argument.
 - **Project:** [`projects/05-statistics/4.3-probability-you-can`](../projects/05-statistics/4.3-probability-you-can/)
 
-### 4.4 Hypothesis tests, by hand then by library · 10.9 h
+### 4.4 Hypothesis tests, by hand then by library · 12.8 h
 
 - **Read or watch:** PSDS ch. 3 Statistical Experiments and Significance Testing; DSFS ch. 7 Hypothesis and Inference.
 - **DataCamp:** Hypothesis Testing in Python, ch. 1 Hypothesis Testing Fundamentals and ch. 2 Two-Sample and ANOVA Tests
@@ -429,7 +429,7 @@ read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
 - **You got it when:** Your hand p-value matches scipy to 3 decimals, and your sentence says what the p-value is not.
 - **Project:** [`projects/05-statistics/4.4-hypothesis-tests-by`](../projects/05-statistics/4.4-hypothesis-tests-by/)
 
-### 4.5 Gradient descent, the engine of everything after · 10.9 h
+### 4.5 Gradient descent, the engine of everything after · 12.8 h
 
 - **Read or watch:** DSFS ch. 8 Gradient Descent.
 - **DataCamp:** Introduction to Regression with statsmodels in Python, ch. 1 Simple Linear Regression Modeling
@@ -437,7 +437,7 @@ read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
 - **You got it when:** Coefficients within 1% of statsmodels, and the loss curve falls and then flattens.
 - **Project:** [`projects/05-statistics/4.5-gradient-descent-engine`](../projects/05-statistics/4.5-gradient-descent-engine/)
 
-### 4.6 The DataCamp statistics pathway · 10.9 h
+### 4.6 The DataCamp statistics pathway · 12.8 h
 
 - **Read or watch:** Practical Statistics for Data Scientists, the chapters that match each course.
 - **DataCamp:** Introduction to Regression with statsmodels (4 h), Sampling (4 h), Hypothesis Testing (4 h), Experimental Design (4 h), Intermediate Regression with statsmodels (4 h).
@@ -445,7 +445,7 @@ read 12 h · DataCamp 20 h · code 45 h · checkpoint 11.6 h · 6 blocks
 - **You got it when:** You can say what the interaction means without pointing at a coefficient table.
 - **Project:** [`projects/05-statistics/4.6-datacamp-statistics-pathway`](../projects/05-statistics/4.6-datacamp-statistics-pathway/)
 
-### Checkpoint 4 — A full A/B test analysis · 11.6 h
+### Checkpoint 4 — A full A/B test analysis
 
 Done when:
 
@@ -471,14 +471,14 @@ Done when:
 
 **A matrix is a transformation you can see, and a PCA you can compute by hand and explain.**
 
-read 22 h · DataCamp 0 h · code 1 h · checkpoint 3.5 h · 2 blocks
+read 22 h · DataCamp 0 h · code 1 h · checkpoint closes the stage · 2 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 5.1 | Linear algebra, visually first | 9.8 | Write dot, matmul, transpose and a 2x2 inverse in pure Python, then check all four against numpy on random matrices. |
-| 5.2 | Linear algebra, properly | 9.8 | Do problem sets 1 and 2 from 18.06 and check against the published solutions after you finish, not before. |
+| 5.1 | Linear algebra, visually first | 11.5 | Write dot, matmul, transpose and a 2x2 inverse in pure Python, then check all four against numpy on random matrices. |
+| 5.2 | Linear algebra, properly | 11.5 | Do problem sets 1 and 2 from 18.06 and check against the published solutions after you finish, not before. |
 
-### 5.1 Linear algebra, visually first · 9.8 h
+### 5.1 Linear algebra, visually first · 11.5 h
 
 - **Read or watch:** 3Blue1Brown, the Essence of Linear Algebra series, all 16 short videos.
 - **DataCamp:** Nothing yet: this section is visual, and DataCamp starts at 3.3
@@ -486,7 +486,7 @@ read 22 h · DataCamp 0 h · code 1 h · checkpoint 3.5 h · 2 blocks
 - **You got it when:** Your matmul matches numpy on a 3x4 times 4x2, and you can draw what a projection does.
 - **Project:** [`projects/06-linear-algebra/5.1-linear-algebra-visually`](../projects/06-linear-algebra/5.1-linear-algebra-visually/)
 
-### 5.2 Linear algebra, properly · 9.8 h
+### 5.2 Linear algebra, properly · 11.5 h
 
 - **Read or watch:** MIT 18.06 lectures 1 to 15, with Gilbert Strang. DSFS ch. 4 Linear Algebra alongside for the code.
 - **DataCamp:** Nothing new
@@ -494,7 +494,7 @@ read 22 h · DataCamp 0 h · code 1 h · checkpoint 3.5 h · 2 blocks
 - **You got it when:** You can explain what a basis is using a matrix you built, not the definition from the book.
 - **Project:** [`projects/06-linear-algebra/5.2-linear-algebra-properly`](../projects/06-linear-algebra/5.2-linear-algebra-properly/)
 
-### Checkpoint 5 — PCA twice, same answer · 3.5 h
+### Checkpoint 5 — PCA twice, same answer
 
 Done when:
 
@@ -520,18 +520,18 @@ Done when:
 
 **Five questions, five chains, five charts, each with a conclusion under it.**
 
-read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
+read 4 h · DataCamp 0 h · code 41 h · checkpoint closes the stage · 6 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 6.1 | NumPy arrays instead of loops | 6.4 | Ten drills: broadcasting, boolean masks, fancy indexing, np.where. Each answer is one line with no loop. |
-| 6.2 | pandas: five questions, five chains | 6.4 | Load titanic and answer five questions with five chained operations. No loops, no intermediate variables. |
-| 6.3 | Joining tables in pandas | 6.4 | Merge three tables into one summary: one inner join, one left join with a fill, one concat. |
-| 6.4 | Cleaning, with a log | 6.4 | Clean a messy file of 2000 rows or more and write data_quality.md: one line per decision and the reason. |
-| 6.5 | Charts that say something | 6.4 | Five charts from the cleaned table, each with a one line conclusion written under it. |
-| 6.6 | Getting data in | 6.4 | One script that reads the same data from CSV, JSON, Excel and a SQLite table into one DataFrame. |
+| 6.1 | NumPy arrays instead of loops | 7.5 | Ten drills: broadcasting, boolean masks, fancy indexing, np.where. Each answer is one line with no loop. |
+| 6.2 | pandas: five questions, five chains | 7.5 | Load titanic and answer five questions with five chained operations. No loops, no intermediate variables. |
+| 6.3 | Joining tables in pandas | 7.5 | Merge three tables into one summary: one inner join, one left join with a fill, one concat. |
+| 6.4 | Cleaning, with a log | 7.5 | Clean a messy file of 2000 rows or more and write data_quality.md: one line per decision and the reason. |
+| 6.5 | Charts that say something | 7.5 | Five charts from the cleaned table, each with a one line conclusion written under it. |
+| 6.6 | Getting data in | 7.5 | One script that reads the same data from CSV, JSON, Excel and a SQLite table into one DataFrame. |
 
-### 6.1 NumPy arrays instead of loops · 6.4 h
+### 6.1 NumPy arrays instead of loops · 7.5 h
 
 - **Read or watch:** Python for Data Analysis ch. 4 NumPy Basics is the spine. If a section reads too abstract, the Python Data Science Handbook ch. 2 notebooks are the same ideas as cells you can run.
 - **DataCamp:** Introduction to Python, ch. 4 NumPy
@@ -539,7 +539,7 @@ read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
 - **You got it when:** You rewrote a loop over a million rows as one vectorised line and timed the difference.
 - **Project:** [`projects/07-pandas-and-exploration/6.1-numpy-arrays-instead`](../projects/07-pandas-and-exploration/6.1-numpy-arrays-instead/)
 
-### 6.2 pandas: five questions, five chains · 6.4 h
+### 6.2 pandas: five questions, five chains · 7.5 h
 
 - **Read or watch:** Python for Data Analysis ch. 5 Getting Started with pandas and ch. 10 Data Aggregation and Group Operations. The Python Data Science Handbook ch. 3 notebooks cover the same ground as runnable cells.
 - **DataCamp:** Data Manipulation with pandas, all four chapters
@@ -547,7 +547,7 @@ read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
 - **You got it when:** Each answer is one expression you can read out loud from left to right.
 - **Project:** [`projects/07-pandas-and-exploration/6.2-pandas-five-questions`](../projects/07-pandas-and-exploration/6.2-pandas-five-questions/)
 
-### 6.3 Joining tables in pandas · 6.4 h
+### 6.3 Joining tables in pandas · 7.5 h
 
 - **Read or watch:** Python for Data Analysis ch. 8 Data Wrangling: Join, Combine and Reshape, for the merge semantics.
 - **DataCamp:** Joining Data with pandas, all four chapters
@@ -555,7 +555,7 @@ read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
 - **You got it when:** You predict the row count before every merge, and you are right.
 - **Project:** [`projects/07-pandas-and-exploration/6.3-joining-tables-pandas`](../projects/07-pandas-and-exploration/6.3-joining-tables-pandas/)
 
-### 6.4 Cleaning, with a log · 6.4 h
+### 6.4 Cleaning, with a log · 7.5 h
 
 - **Read or watch:** Nothing to read: this section is the work.
 - **DataCamp:** Cleaning Data in Python, all four chapters; Exploratory Data Analysis in Python, ch. 2 Data Cleaning and Imputation
@@ -563,7 +563,7 @@ read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
 - **You got it when:** Someone else can rerun your cleaning script on next month's file and get a clean table.
 - **Project:** [`projects/07-pandas-and-exploration/6.4-cleaning-log`](../projects/07-pandas-and-exploration/6.4-cleaning-log/)
 
-### 6.5 Charts that say something · 6.4 h
+### 6.5 Charts that say something · 7.5 h
 
 - **Read or watch:** Python for Data Analysis ch. 9 Plotting and Visualization; From Data to Viz, the decision tree. The Python Data Science Handbook ch. 4 notebooks are the same plots as cells.
 - **DataCamp:** Introduction to Data Visualization with Matplotlib and Introduction to Data Visualization with Seaborn
@@ -571,7 +571,7 @@ read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
 - **You got it when:** Every chart's title is a claim, and the caption says what to do about it.
 - **Project:** [`projects/07-pandas-and-exploration/6.5-charts-say-something`](../projects/07-pandas-and-exploration/6.5-charts-say-something/)
 
-### 6.6 Getting data in · 6.4 h
+### 6.6 Getting data in · 7.5 h
 
 - **Read or watch:** Nothing to read: the DataCamp chapters cover the formats.
 - **DataCamp:** Introduction to Importing Data in Python, all three chapters
@@ -579,7 +579,7 @@ read 4 h · DataCamp 0 h · code 41 h · checkpoint 6.8 h · 6 blocks
 - **You got it when:** It runs on a machine that has none of your files cached.
 - **Project:** [`projects/07-pandas-and-exploration/6.6-getting-data`](../projects/07-pandas-and-exploration/6.6-getting-data/)
 
-### Checkpoint 6 — A data quality report · 6.8 h
+### Checkpoint 6 — A data quality report
 
 Done when:
 
@@ -605,21 +605,21 @@ Done when:
 
 **A model chosen for a reason, validated honestly, and the DataCamp machine learning courses behind it.**
 
-read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
+read 20 h · DataCamp 15 h · code 100 h · checkpoint closes the stage · 9 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 7.1 | What a model actually is | 12.8 | Iris in 12 lines: split, fit, predict, score. Then fit on the test set on purpose and watch the score lie. |
-| 7.2 | Nearest neighbours and naive Bayes, by hand | 12.8 | Write kNN and naive Bayes in numpy, about 60 lines each, then compare accuracy with sklearn on the same split. |
-| 7.3 | Regression | 12.8 | Fit the same regression four ways: by hand, sklearn, statsmodels, and a regularised version. Compare coefficients and standard errors. |
-| 7.4 | Logistic regression | 12.8 | Implement sigmoid plus gradient descent for a binary target, then compare coefficients and AUC with sklearn. |
-| 7.5 | Trees and ensembles | 12.8 | Fit a depth 3 tree, draw it, then a random forest and a boosted model on the same split. Table the three scores. |
-| 7.6 | Validation, and the leak that flatters you | 12.8 | Build a pipeline with a deliberate leak, scale or impute before the split, show the inflated score, fix it, show the honest one. |
-| 7.7 | Features and pipelines | 12.8 | One ColumnTransformer pipeline: numeric impute and scale, categorical impute and one-hot, then a model. Fit and predict in one call. |
-| 7.8 | Clustering and dimensionality | 12.8 | k-means on a real table: pick k with the elbow and the silhouette, then colour the points by cluster and by the truth. |
-| 7.9 | The DataCamp machine learning courses | 12.8 | Run the same split through three of your own models and the four from the courses, and table the scores against the baseline. |
+| 7.1 | What a model actually is | 15 | Iris in 12 lines: split, fit, predict, score. Then fit on the test set on purpose and watch the score lie. |
+| 7.2 | Nearest neighbours and naive Bayes, by hand | 15 | Write kNN and naive Bayes in numpy, about 60 lines each, then compare accuracy with sklearn on the same split. |
+| 7.3 | Regression | 15 | Fit the same regression four ways: by hand, sklearn, statsmodels, and a regularised version. Compare coefficients and standard errors. |
+| 7.4 | Logistic regression | 15 | Implement sigmoid plus gradient descent for a binary target, then compare coefficients and AUC with sklearn. |
+| 7.5 | Trees and ensembles | 15 | Fit a depth 3 tree, draw it, then a random forest and a boosted model on the same split. Table the three scores. |
+| 7.6 | Validation, and the leak that flatters you | 15 | Build a pipeline with a deliberate leak, scale or impute before the split, show the inflated score, fix it, show the honest one. |
+| 7.7 | Features and pipelines | 15 | One ColumnTransformer pipeline: numeric impute and scale, categorical impute and one-hot, then a model. Fit and predict in one call. |
+| 7.8 | Clustering and dimensionality | 15 | k-means on a real table: pick k with the elbow and the silhouette, then colour the points by cluster and by the truth. |
+| 7.9 | The DataCamp machine learning courses | 15 | Run the same split through three of your own models and the four from the courses, and table the scores against the baseline. |
 
-### 7.1 What a model actually is · 12.8 h
+### 7.1 What a model actually is · 15 h
 
 - **Read or watch:** DSFS ch. 11 Machine Learning; HOML3 ch. 1 and ch. 2, notebook 01_the_machine_learning_landscape and the framing part of 02.
 - **DataCamp:** Understanding Machine Learning, all three chapters
@@ -627,7 +627,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** You can say what the model learned in one sentence, without using the word algorithm.
 - **Project:** [`projects/08-classical-machine-learning/7.1-what-model-actually`](../projects/08-classical-machine-learning/7.1-what-model-actually/)
 
-### 7.2 Nearest neighbours and naive Bayes, by hand · 12.8 h
+### 7.2 Nearest neighbours and naive Bayes, by hand · 15 h
 
 - **Read or watch:** DSFS ch. 12 k-Nearest Neighbors and ch. 13 Naive Bayes; HOML3 ch. 3 Classification, notebook 03.
 - **DataCamp:** Supervised Learning with scikit-learn, ch. 1 Classification
@@ -635,7 +635,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** Your accuracy is within a point of sklearn's, and you know why the gap is not zero.
 - **Project:** [`projects/08-classical-machine-learning/7.2-nearest-neighbours-naive`](../projects/08-classical-machine-learning/7.2-nearest-neighbours-naive/)
 
-### 7.3 Regression · 12.8 h
+### 7.3 Regression · 15 h
 
 - **Read or watch:** DSFS ch. 14 Simple Linear Regression and ch. 15 Multiple Regression; HOML3 ch. 4 Training Models, notebook 04.
 - **DataCamp:** Supervised Learning with scikit-learn, ch. 2 Regression; Introduction to Regression with statsmodels, ch. 2 and ch. 3
@@ -643,7 +643,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** You can explain why the four differ, not just that they do.
 - **Project:** [`projects/08-classical-machine-learning/7.3-regression`](../projects/08-classical-machine-learning/7.3-regression/)
 
-### 7.4 Logistic regression · 12.8 h
+### 7.4 Logistic regression · 15 h
 
 - **Read or watch:** DSFS ch. 16 Logistic Regression.
 - **DataCamp:** Introduction to Regression with statsmodels in Python, ch. 4 Simple Logistic Regression Modeling
@@ -651,7 +651,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** Your loss falls at every step and your AUC is within 0.02 of sklearn's.
 - **Project:** [`projects/08-classical-machine-learning/7.4-logistic-regression`](../projects/08-classical-machine-learning/7.4-logistic-regression/)
 
-### 7.5 Trees and ensembles · 12.8 h
+### 7.5 Trees and ensembles · 15 h
 
 - **Read or watch:** DSFS ch. 17 Decision Trees; HOML3 ch. 6 Decision Trees and ch. 7 Ensemble Learning, notebooks 06 and 07.
 - **DataCamp:** Machine Learning with Tree-Based Models in Python, ch. 1, ch. 2 and ch. 3
@@ -659,7 +659,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** You can point at the tree's first split and say why the model chose that feature.
 - **Project:** [`projects/08-classical-machine-learning/7.5-trees-ensembles`](../projects/08-classical-machine-learning/7.5-trees-ensembles/)
 
-### 7.6 Validation, and the leak that flatters you · 12.8 h
+### 7.6 Validation, and the leak that flatters you · 15 h
 
 - **Read or watch:** HOML3 ch. 2 End-to-End Project, notebook 02, and the cross-validation part of ch. 4; Kaggle Intermediate Machine Learning.
 - **DataCamp:** Model Validation in Python, ch. 1, ch. 2 and ch. 3
@@ -667,7 +667,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** Both numbers are in the notebook, labelled, and you can say which one an interviewer would catch.
 - **Project:** [`projects/08-classical-machine-learning/7.6-validation-leak-flatters`](../projects/08-classical-machine-learning/7.6-validation-leak-flatters/)
 
-### 7.7 Features and pipelines · 12.8 h
+### 7.7 Features and pipelines · 15 h
 
 - **Read or watch:** HOML3 ch. 2, the feature engineering section, for the reasoning.
 - **DataCamp:** Feature Engineering for Machine Learning in Python, ch. 1, ch. 2 and ch. 3; Supervised Learning with scikit-learn, ch. 4 Preprocessing and Pipelines
@@ -675,7 +675,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** The pipeline runs on a raw CSV with strings and NaNs, untouched.
 - **Project:** [`projects/08-classical-machine-learning/7.7-features-pipelines`](../projects/08-classical-machine-learning/7.7-features-pipelines/)
 
-### 7.8 Clustering and dimensionality · 12.8 h
+### 7.8 Clustering and dimensionality · 15 h
 
 - **Read or watch:** HOML3 ch. 8 Dimensionality Reduction and ch. 9 Unsupervised Learning, notebooks 08 and 09.
 - **DataCamp:** Unsupervised Learning in Python, all four chapters; Cluster Analysis in Python, ch. 1 to ch. 3
@@ -683,7 +683,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** You can say what the clusters mean in business words, or say plainly that they mean nothing.
 - **Project:** [`projects/08-classical-machine-learning/7.8-clustering-dimensionality`](../projects/08-classical-machine-learning/7.8-clustering-dimensionality/)
 
-### 7.9 The DataCamp machine learning courses · 12.8 h
+### 7.9 The DataCamp machine learning courses · 15 h
 
 - **Read or watch:** scikit-learn user guide, the model selection and ensemble sections.
 - **DataCamp:** Supervised Learning with scikit-learn (4 h), Unsupervised Learning in Python (4 h), Machine Learning with Tree-Based Models (5 h), Machine Learning for Business (2 h).
@@ -691,7 +691,7 @@ read 20 h · DataCamp 15 h · code 100 h · checkpoint 20.2 h · 9 blocks
 - **You got it when:** The best score is explained by the model, not by a lucky split.
 - **Project:** [`projects/08-classical-machine-learning/7.9-datacamp-machine-learning`](../projects/08-classical-machine-learning/7.9-datacamp-machine-learning/)
 
-### Checkpoint 7 — A Kaggle Playground competition · 20.2 h
+### Checkpoint 7 — A Kaggle Playground competition
 
 Done when:
 
@@ -717,17 +717,17 @@ Done when:
 
 **You can say how good a model is, for whom, on what, and where it breaks.**
 
-read 6 h · DataCamp 0 h · code 29 h · checkpoint 5.2 h · 5 blocks
+read 6 h · DataCamp 0 h · code 29 h · checkpoint closes the stage · 5 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 8.1 | What makes a model good | 6 | Take your stage 5 model and write the 10 rules of ML that apply to it, one sentence each on how you meet or break it. |
-| 8.2 | Metrics you can compute by hand | 6 | From a confusion matrix, compute precision, recall, F1 and the ROC points for three thresholds by hand, then check with sklearn. |
-| 8.3 | Calibration and subgroups | 6 | A reliability curve, plus a table of recall per subgroup (city, age band), plus one sentence on which group the model fails. |
-| 8.4 | A/B tests, from design to decision | 6 | Analyse a public A/B dataset end to end: power first, then the test, then the decision with the cost of each error. |
-| 8.5 | The model card | 6 | One page: intended use, training data, metrics overall and per subgroup, failure modes, who gets hurt. |
+| 8.1 | What makes a model good | 7 | Take your stage 5 model and write the 10 rules of ML that apply to it, one sentence each on how you meet or break it. |
+| 8.2 | Metrics you can compute by hand | 7 | From a confusion matrix, compute precision, recall, F1 and the ROC points for three thresholds by hand, then check with sklearn. |
+| 8.3 | Calibration and subgroups | 7 | A reliability curve, plus a table of recall per subgroup (city, age band), plus one sentence on which group the model fails. |
+| 8.4 | A/B tests, from design to decision | 7 | Analyse a public A/B dataset end to end: power first, then the test, then the decision with the cost of each error. |
+| 8.5 | The model card | 7 | One page: intended use, training data, metrics overall and per subgroup, failure modes, who gets hurt. |
 
-### 8.1 What makes a model good · 6 h
+### 8.1 What makes a model good · 7 h
 
 - **Read or watch:** DSfB ch. 5 Overfitting and Its Avoidance and ch. 7 What Is a Good Model; Google's Rules of ML, once, end to end.
 - **DataCamp:** Nothing new. This section is argument, not syntax
@@ -735,7 +735,7 @@ read 6 h · DataCamp 0 h · code 29 h · checkpoint 5.2 h · 5 blocks
 - **You got it when:** Each of your ten lines names something in your own code.
 - **Project:** [`projects/09-evaluation-and-experiments/8.1-what-makes-model`](../projects/09-evaluation-and-experiments/8.1-what-makes-model/)
 
-### 8.2 Metrics you can compute by hand · 6 h
+### 8.2 Metrics you can compute by hand · 7 h
 
 - **Read or watch:** PSDS ch. 5 Classification; DSfB ch. 8 Visualizing Model Performance.
 - **DataCamp:** Supervised Learning with scikit-learn, ch. 3 Fine-Tuning Your Model
@@ -743,7 +743,7 @@ read 6 h · DataCamp 0 h · code 29 h · checkpoint 5.2 h · 5 blocks
 - **You got it when:** Your numbers match sklearn's, and you can say which threshold you would ship and why.
 - **Project:** [`projects/09-evaluation-and-experiments/8.2-metrics-you-can`](../projects/09-evaluation-and-experiments/8.2-metrics-you-can/)
 
-### 8.3 Calibration and subgroups · 6 h
+### 8.3 Calibration and subgroups · 7 h
 
 - **Read or watch:** HOML3 ch. 3, the precision and recall tradeoff section; the permutation importance chapter of Interpretable Machine Learning.
 - **DataCamp:** Model Validation in Python, ch. 2 Validation Basics
@@ -751,7 +751,7 @@ read 6 h · DataCamp 0 h · code 29 h · checkpoint 5.2 h · 5 blocks
 - **You got it when:** You found a subgroup where the model is materially worse, or you can show it is not.
 - **Project:** [`projects/09-evaluation-and-experiments/8.3-calibration-subgroups`](../projects/09-evaluation-and-experiments/8.3-calibration-subgroups/)
 
-### 8.4 A/B tests, from design to decision · 6 h
+### 8.4 A/B tests, from design to decision · 7 h
 
 - **Read or watch:** PSDS ch. 3, read again now for the design; Experiment Guide, the sections on power and peeking.
 - **DataCamp:** Hypothesis Testing in Python, ch. 3 Proportion Tests
@@ -759,7 +759,7 @@ read 6 h · DataCamp 0 h · code 29 h · checkpoint 5.2 h · 5 blocks
 - **You got it when:** Your write-up says what you would have done if the result had gone the other way.
 - **Project:** [`projects/09-evaluation-and-experiments/8.4-b-tests-from`](../projects/09-evaluation-and-experiments/8.4-b-tests-from/)
 
-### 8.5 The model card · 6 h
+### 8.5 The model card · 7 h
 
 - **Read or watch:** DSfB ch. 7 again, for the language of a good model.
 - **DataCamp:** Nothing new
@@ -767,7 +767,7 @@ read 6 h · DataCamp 0 h · code 29 h · checkpoint 5.2 h · 5 blocks
 - **You got it when:** A colleague who did not build it reads the card and can name a case where it should not be used.
 - **Project:** [`projects/09-evaluation-and-experiments/8.5-model-card`](../projects/09-evaluation-and-experiments/8.5-model-card/)
 
-### Checkpoint 8 — A model card and a second look · 5.2 h
+### Checkpoint 8 — A model card and a second look
 
 Done when:
 
@@ -793,18 +793,18 @@ Done when:
 
 **Backprop by hand, then a small model trained on your own data.**
 
-read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
+read 20 h · DataCamp 0 h · code 90 h · checkpoint closes the stage · 6 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 9.1 | The whole picture in a week | 15.6 | Run every lab. In one of them change the architecture and record what the accuracy did. |
-| 9.2 | Backprop, by hand | 15.6 | Write a two layer net in numpy with manual gradients, train it on 5,000 MNIST rows, print the loss every epoch. |
-| 9.3 | The same net in a framework | 15.6 | Rebuild the 7.2 net in Keras and reach the same accuracy in fewer lines. |
-| 9.4 | Vision | 15.6 | Fine-tune a pretrained CNN on a small image set, under 5,000 images: freeze, then unfreeze the last block. |
-| 9.5 | Sequences and attention | 15.6 | Train a character level model on Arabic text, sample from it, then implement one attention head yourself. |
-| 9.6 | Fine-tune something real | 15.6 | Fine-tune a small pretrained model for Arabic sentiment, holding out a test set you never touch until the end. |
+| 9.1 | The whole picture in a week | 18.4 | Run every lab. In one of them change the architecture and record what the accuracy did. |
+| 9.2 | Backprop, by hand | 18.4 | Write a two layer net in numpy with manual gradients, train it on 5,000 MNIST rows, print the loss every epoch. |
+| 9.3 | The same net in a framework | 18.3 | Rebuild the 7.2 net in Keras and reach the same accuracy in fewer lines. |
+| 9.4 | Vision | 18.3 | Fine-tune a pretrained CNN on a small image set, under 5,000 images: freeze, then unfreeze the last block. |
+| 9.5 | Sequences and attention | 18.3 | Train a character level model on Arabic text, sample from it, then implement one attention head yourself. |
+| 9.6 | Fine-tune something real | 18.3 | Fine-tune a small pretrained model for Arabic sentiment, holding out a test set you never touch until the end. |
 
-### 9.1 The whole picture in a week · 15.6 h
+### 9.1 The whole picture in a week · 18.4 h
 
 - **Read or watch:** MIT 6.S191, the lectures, then the labs on GitHub.
 - **DataCamp:** Understanding Machine Learning, ch. 3 Deep Learning
@@ -812,7 +812,7 @@ read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
 - **You got it when:** You can explain what a convolution does using the numbers from your own lab.
 - **Project:** [`projects/10-deep-learning/9.1-whole-picture-week`](../projects/10-deep-learning/9.1-whole-picture-week/)
 
-### 9.2 Backprop, by hand · 15.6 h
+### 9.2 Backprop, by hand · 18.4 h
 
 - **Read or watch:** DSFS ch. 18 Neural Networks; Karpathy's spelled-out intro to backpropagation, building micrograd, 2h25m.
 - **DataCamp:** Nothing new: this is the section no course can do for you
@@ -820,7 +820,7 @@ read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
 - **You got it when:** Your gradients match a numerical check to 1e-6, and the loss falls.
 - **Project:** [`projects/10-deep-learning/9.2-backprop-by-hand`](../projects/10-deep-learning/9.2-backprop-by-hand/)
 
-### 9.3 The same net in a framework · 15.6 h
+### 9.3 The same net in a framework · 18.3 h
 
 - **Read or watch:** DSFS ch. 19 Deep Learning; HOML3 ch. 10 and ch. 11, notebooks 10 and 11.
 - **DataCamp:** Introduction to Deep Learning with Keras, ch. 1, ch. 2 and ch. 3
@@ -828,7 +828,7 @@ read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
 - **You got it when:** Same accuracy, and you can name the three lines that replaced your entire backward pass.
 - **Project:** [`projects/10-deep-learning/9.3-same-net-framework`](../projects/10-deep-learning/9.3-same-net-framework/)
 
-### 9.4 Vision · 15.6 h
+### 9.4 Vision · 18.3 h
 
 - **Read or watch:** HOML3 ch. 14 Deep Computer Vision, notebook 14.
 - **DataCamp:** Introduction to Deep Learning with Keras, ch. 4 Advanced Model Architectures
@@ -836,7 +836,7 @@ read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
 - **You got it when:** You beat the frozen baseline, and you can say how many images you would need for more.
 - **Project:** [`projects/10-deep-learning/9.4-vision`](../projects/10-deep-learning/9.4-vision/)
 
-### 9.5 Sequences and attention · 15.6 h
+### 9.5 Sequences and attention · 18.3 h
 
 - **Read or watch:** HOML3 ch. 15 Processing Sequences and ch. 16 NLP with RNNs and Attention, notebooks 15 and 16; Karpathy's Let's build GPT.
 - **DataCamp:** Feature Engineering for NLP in Python, ch. 2 Text preprocessing, POS and NER, and ch. 4 TF-IDF and similarity
@@ -844,7 +844,7 @@ read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
 - **You got it when:** The samples look like the language, and you can draw the shape of every tensor in attention.
 - **Project:** [`projects/10-deep-learning/9.5-sequences-attention`](../projects/10-deep-learning/9.5-sequences-attention/)
 
-### 9.6 Fine-tune something real · 15.6 h
+### 9.6 Fine-tune something real · 18.3 h
 
 - **Read or watch:** Hugging Face Transformers course, ch. 1 to ch. 3.
 - **DataCamp:** Feature Engineering for NLP in Python, ch. 3 N-Gram models
@@ -852,7 +852,7 @@ read 20 h · DataCamp 0 h · code 90 h · checkpoint 16.5 h · 6 blocks
 - **You got it when:** You report a test number, a confusion matrix, and the ten rows it got most wrong.
 - **Project:** [`projects/10-deep-learning/9.6-fine-tune-something`](../projects/10-deep-learning/9.6-fine-tune-something/)
 
-### Checkpoint 9 — A small GPT and an Arabic model · 16.5 h
+### Checkpoint 9 — A small GPT and an Arabic model
 
 Done when:
 
@@ -878,17 +878,17 @@ Done when:
 
 **A model that answers at a URL, with tests, and deploys in one command.**
 
-read 8 h · DataCamp 0 h · code 42 h · checkpoint 7.5 h · 5 blocks
+read 8 h · DataCamp 0 h · code 42 h · checkpoint closes the stage · 5 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 10.1 | An API around the model | 8.5 | POST /predict with a pydantic input model, a 422 on bad input, and a /health endpoint. |
-| 10.2 | Tests that catch the next bug | 8.5 | Five pytest tests: happy path, bad input, missing field, a known answer case, and the output shape. Then run them in GitHub Actions. |
-| 10.3 | Docker | 8.5 | A Dockerfile for the API. docker run -p 8000:8000 and the same curl works. |
-| 10.4 | A link someone can open | 8.5 | Deploy it, put the URL in the README, and record a 30 second GIF of it working. |
-| 10.5 | Tracking and monitoring | 8.5 | Log three training runs in MLflow, compare them in the UI, then log one row per prediction request. |
+| 10.1 | An API around the model | 10 | POST /predict with a pydantic input model, a 422 on bad input, and a /health endpoint. |
+| 10.2 | Tests that catch the next bug | 10 | Five pytest tests: happy path, bad input, missing field, a known answer case, and the output shape. Then run them in GitHub Actions. |
+| 10.3 | Docker | 10 | A Dockerfile for the API. docker run -p 8000:8000 and the same curl works. |
+| 10.4 | A link someone can open | 10 | Deploy it, put the URL in the README, and record a 30 second GIF of it working. |
+| 10.5 | Tracking and monitoring | 10 | Log three training runs in MLflow, compare them in the UI, then log one row per prediction request. |
 
-### 10.1 An API around the model · 8.5 h
+### 10.1 An API around the model · 10 h
 
 - **Read or watch:** FastAPI tutorial, the first ten sections, in order.
 - **DataCamp:** Software Engineering Principles in Python, ch. 2 Writing a Python Module
@@ -896,7 +896,7 @@ read 8 h · DataCamp 0 h · code 42 h · checkpoint 7.5 h · 5 blocks
 - **You got it when:** A curl with a wrong field returns a readable 422, not a 500.
 - **Project:** [`projects/11-shipping-and-engineering/10.1-api-around-model`](../projects/11-shipping-and-engineering/10.1-api-around-model/)
 
-### 10.2 Tests that catch the next bug · 8.5 h
+### 10.2 Tests that catch the next bug · 10 h
 
 - **Read or watch:** Nothing to read: the DataCamp chapters are the material.
 - **DataCamp:** Introduction to Testing in Python, all four chapters
@@ -904,7 +904,7 @@ read 8 h · DataCamp 0 h · code 42 h · checkpoint 7.5 h · 5 blocks
 - **You got it when:** pytest finishes in under 5 seconds and CI runs it on every push.
 - **Project:** [`projects/11-shipping-and-engineering/10.2-tests-catch-next`](../projects/11-shipping-and-engineering/10.2-tests-catch-next/)
 
-### 10.3 Docker · 8.5 h
+### 10.3 Docker · 10 h
 
 - **Read or watch:** Docker's Get Started, parts 1 to 3.
 - **DataCamp:** Introduction to Docker, ch. 1 Using Docker Containers and ch. 2 Writing Your Own Docker Images
@@ -912,7 +912,7 @@ read 8 h · DataCamp 0 h · code 42 h · checkpoint 7.5 h · 5 blocks
 - **You got it when:** The image builds on a machine that has never seen your virtualenv.
 - **Project:** [`projects/11-shipping-and-engineering/10.3-docker`](../projects/11-shipping-and-engineering/10.3-docker/)
 
-### 10.4 A link someone can open · 8.5 h
+### 10.4 A link someone can open · 10 h
 
 - **Read or watch:** Hugging Face Spaces docs, or Streamlit Community Cloud, whichever you use.
 - **DataCamp:** Nothing new
@@ -920,7 +920,7 @@ read 8 h · DataCamp 0 h · code 42 h · checkpoint 7.5 h · 5 blocks
 - **You got it when:** You opened the link from your phone on mobile data, signed out of everything, and it worked.
 - **Project:** [`projects/11-shipping-and-engineering/10.4-link-someone-can`](../projects/11-shipping-and-engineering/10.4-link-someone-can/)
 
-### 10.5 Tracking and monitoring · 8.5 h
+### 10.5 Tracking and monitoring · 10 h
 
 - **Read or watch:** Made With ML, the monitoring chapter.
 - **DataCamp:** Introduction to MLflow, all four chapters
@@ -928,7 +928,7 @@ read 8 h · DataCamp 0 h · code 42 h · checkpoint 7.5 h · 5 blocks
 - **You got it when:** You can answer which run produced the deployed model from the registry, not from memory.
 - **Project:** [`projects/11-shipping-and-engineering/10.5-tracking-monitoring`](../projects/11-shipping-and-engineering/10.5-tracking-monitoring/)
 
-### Checkpoint 10 — A model with a link · 7.5 h
+### Checkpoint 10 — A model with a link
 
 Done when:
 
@@ -954,18 +954,18 @@ Done when:
 
 **Retrieval on your own documents, measured instead of admired.**
 
-read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
+read 12 h · DataCamp 0 h · code 58 h · checkpoint closes the stage · 6 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 11.1 | How these models work, and how they are trained | 9.9 | Tokenise 20 of your own sentences with two tokenizers and compare the token counts and the split points. |
-| 11.2 | Calling a model in code | 9.9 | A script with retries, a timeout, a token counter, and a cost line per call. |
-| 11.3 | Embeddings and a vector store | 9.9 | Embed 100 of your documents, store them, and retrieve the top 3 for 10 questions you know the answers to. |
-| 11.4 | RAG, end to end | 9.9 | RAG on your own notes: retrieve, answer, and cite the source chunk for every claim. |
-| 11.5 | Measuring it | 9.9 | A 30 question eval set with expected answers. Score retrieval hit rate and answer correctness separately. |
-| 11.6 | On a schedule | 9.9 | A DAG that rebuilds the index nightly and logs the document count. |
+| 11.1 | How these models work, and how they are trained | 11.7 | Tokenise 20 of your own sentences with two tokenizers and compare the token counts and the split points. |
+| 11.2 | Calling a model in code | 11.7 | A script with retries, a timeout, a token counter, and a cost line per call. |
+| 11.3 | Embeddings and a vector store | 11.7 | Embed 100 of your documents, store them, and retrieve the top 3 for 10 questions you know the answers to. |
+| 11.4 | RAG, end to end | 11.7 | RAG on your own notes: retrieve, answer, and cite the source chunk for every claim. |
+| 11.5 | Measuring it | 11.6 | A 30 question eval set with expected answers. Score retrieval hit rate and answer correctness separately. |
+| 11.6 | On a schedule | 11.6 | A DAG that rebuilds the index nightly and logs the document count. |
 
-### 11.1 How these models work, and how they are trained · 9.9 h
+### 11.1 How these models work, and how they are trained · 11.7 h
 
 - **Read or watch:** Hugging Face LLM course, ch. 1 to ch. 3.
 - **DataCamp:** Introduction to LLMs in Python, ch. 1 Getting Started and ch. 2 Fine-tuning LLMs
@@ -973,7 +973,7 @@ read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** You can say why Arabic costs more tokens than English on the same sentence, with the numbers in front of you.
 - **Project:** [`projects/12-llms-and-applications/11.1-how-these-models`](../projects/12-llms-and-applications/11.1-how-these-models/)
 
-### 11.2 Calling a model in code · 9.9 h
+### 11.2 Calling a model in code · 11.7 h
 
 - **Read or watch:** Hugging Face LLM Course, ch. 2 and ch. 3: using a model from the Hub, and fine-tuning one.
 - **DataCamp:** Working with the OpenAI API, all three chapters
@@ -981,7 +981,7 @@ read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** Kill the network mid-run: it retries twice, fails with a readable message, and the cost log is still right.
 - **Project:** [`projects/12-llms-and-applications/11.2-calling-model-code`](../projects/12-llms-and-applications/11.2-calling-model-code/)
 
-### 11.3 Embeddings and a vector store · 9.9 h
+### 11.3 Embeddings and a vector store · 11.7 h
 
 - **Read or watch:** LLM Zoomcamp, Module 2: Vector Search. Build an index by hand before you touch a vector database.
 - **DataCamp:** Introduction to Embeddings with the OpenAI API, all three chapters
@@ -989,7 +989,7 @@ read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** For 7 of the 10, the right document is in the top 3.
 - **Project:** [`projects/12-llms-and-applications/11.3-embeddings-vector-store`](../projects/12-llms-and-applications/11.3-embeddings-vector-store/)
 
-### 11.4 RAG, end to end · 9.9 h
+### 11.4 RAG, end to end · 11.7 h
 
 - **Read or watch:** LLM Zoomcamp, Module 1: Agentic RAG.
 - **DataCamp:** Nothing new: the Zoomcamp is the material
@@ -997,7 +997,7 @@ read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** Every answer shows its sources, and you can point at a wrong answer and see which chunk caused it.
 - **Project:** [`projects/12-llms-and-applications/11.4-rag-end-end`](../projects/12-llms-and-applications/11.4-rag-end-end/)
 
-### 11.5 Measuring it · 9.9 h
+### 11.5 Measuring it · 11.6 h
 
 - **Read or watch:** LLM Zoomcamp, Module 4: Evaluation, offline and online.
 - **DataCamp:** Introduction to LLMs in Python, ch. 3 Evaluating LLM performance
@@ -1005,7 +1005,7 @@ read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** You have a number you can improve, and one change that improved it.
 - **Project:** [`projects/12-llms-and-applications/11.5-measuring`](../projects/12-llms-and-applications/11.5-measuring/)
 
-### 11.6 On a schedule · 9.9 h
+### 11.6 On a schedule · 11.6 h
 
 - **Read or watch:** Data Engineering Zoomcamp, the Airflow module.
 - **DataCamp:** Introduction to Apache Airflow in Python, all four chapters
@@ -1013,7 +1013,7 @@ read 12 h · DataCamp 0 h · code 58 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** You broke it on purpose with a bad path, and the DAG failed loudly instead of silently.
 - **Project:** [`projects/12-llms-and-applications/11.6-schedule`](../projects/12-llms-and-applications/11.6-schedule/)
 
-### Checkpoint 11 — RAG on your own notes · 10.5 h
+### Checkpoint 11 — RAG on your own notes
 
 Done when:
 
@@ -1039,18 +1039,18 @@ Done when:
 
 **The language itself, at the depth you can only appreciate after writing real cleaning code.**
 
-read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
+read 10 h · DataCamp 0 h · code 60 h · checkpoint closes the stage · 6 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 12.1 | Functions and conditionals | 9.9 | grades.py: read a CSV of names and scores, print each name with a letter grade, one function per grade band. |
-| 12.2 | Loops and exceptions | 9.9 | Add a --min flag to grades.py with argparse. A bad flag prints one message and exits 2, not a traceback. |
-| 12.3 | Libraries, and the first test | 9.9 | Move the parsing into grades/io.py and write 3 pytest tests: empty file, missing column, a normal file. |
-| 12.4 | Files and regular expressions | 9.9 | Read a log where dates appear as 2026-01-05, 05/01/2026 and Jan 5 2026, and print one ISO date per line. |
-| 12.5 | Classes, and code that stays readable | 9.9 | Wrap the report in a class Report with load(), summary() and write(). main() becomes 5 lines. |
-| 12.6 | The reps that make it stick | 9.9 | Do all five freeCodeCamp projects: Arithmetic Formatter, Time Calculator, Budget App, Polygon Area Calculator, Probability Calculator. |
+| 12.1 | Functions and conditionals | 11.7 | grades.py: read a CSV of names and scores, print each name with a letter grade, one function per grade band. |
+| 12.2 | Loops and exceptions | 11.7 | Add a --min flag to grades.py with argparse. A bad flag prints one message and exits 2, not a traceback. |
+| 12.3 | Libraries, and the first test | 11.7 | Move the parsing into grades/io.py and write 3 pytest tests: empty file, missing column, a normal file. |
+| 12.4 | Files and regular expressions | 11.7 | Read a log where dates appear as 2026-01-05, 05/01/2026 and Jan 5 2026, and print one ISO date per line. |
+| 12.5 | Classes, and code that stays readable | 11.6 | Wrap the report in a class Report with load(), summary() and write(). main() becomes 5 lines. |
+| 12.6 | The reps that make it stick | 11.6 | Do all five freeCodeCamp projects: Arithmetic Formatter, Time Calculator, Budget App, Polygon Area Calculator, Probability Calculator. |
 
-### 12.1 Functions and conditionals · 9.9 h
+### 12.1 Functions and conditionals · 11.7 h
 
 - **Read or watch:** CS50P week 0 Functions, Variables and week 1 Conditionals: lecture plus the problem set.
 - **DataCamp:** Introduction to Python, ch. 1 Python Basics and ch. 2 Python Lists
@@ -1058,7 +1058,7 @@ read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** You change the grade bands in one place and every row follows.
 - **Project:** [`projects/13-python-from-the-ground-up/12.1-functions-conditionals`](../projects/13-python-from-the-ground-up/12.1-functions-conditionals/)
 
-### 12.2 Loops and exceptions · 9.9 h
+### 12.2 Loops and exceptions · 11.7 h
 
 - **Read or watch:** CS50P week 2 Loops and week 3 Exceptions.
 - **DataCamp:** Intermediate Python, ch. 4 Loops
@@ -1066,7 +1066,7 @@ read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** You can make it crash on purpose and it does not print a traceback.
 - **Project:** [`projects/13-python-from-the-ground-up/12.2-loops-exceptions`](../projects/13-python-from-the-ground-up/12.2-loops-exceptions/)
 
-### 12.3 Libraries, and the first test · 9.9 h
+### 12.3 Libraries, and the first test · 11.7 h
 
 - **Read or watch:** CS50P week 4 Libraries and week 5 Unit Tests.
 - **DataCamp:** Introduction to Python, ch. 3 Functions and Packages; Writing Functions in Python, ch. 1 Best Practices
@@ -1074,7 +1074,7 @@ read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** pytest -q passes, and it fails when you break the parser on purpose.
 - **Project:** [`projects/13-python-from-the-ground-up/12.3-libraries-first-test`](../projects/13-python-from-the-ground-up/12.3-libraries-first-test/)
 
-### 12.4 Files and regular expressions · 9.9 h
+### 12.4 Files and regular expressions · 11.7 h
 
 - **Read or watch:** CS50P week 6 File I/O and week 7 Regular Expressions.
 - **DataCamp:** Introduction to Importing Data in Python, ch. 1 Introduction and flat files
@@ -1082,7 +1082,7 @@ read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** It handles all three formats over 50 lines, and a line it cannot parse goes to skipped.txt instead of crashing.
 - **Project:** [`projects/13-python-from-the-ground-up/12.4-files-regular-expressions`](../projects/13-python-from-the-ground-up/12.4-files-regular-expressions/)
 
-### 12.5 Classes, and code that stays readable · 9.9 h
+### 12.5 Classes, and code that stays readable · 11.6 h
 
 - **Read or watch:** CS50P week 8 Object-Oriented Programming and week 9 Et Cetera.
 - **DataCamp:** Software Engineering Principles in Python, ch. 2 Writing a Python Module and ch. 3 Utilizing Classes
@@ -1090,7 +1090,7 @@ read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** You can add a second report type as a subclass without editing an existing line.
 - **Project:** [`projects/13-python-from-the-ground-up/12.5-classes-code-stays`](../projects/13-python-from-the-ground-up/12.5-classes-code-stays/)
 
-### 12.6 The reps that make it stick · 9.9 h
+### 12.6 The reps that make it stick · 11.6 h
 
 - **Read or watch:** freeCodeCamp Scientific Computing with Python: the five certification projects, in order.
 - **DataCamp:** Intermediate Python, ch. 1 Matplotlib, ch. 2 Dictionaries & Pandas, ch. 3 Logic, Control Flow and Filtering, ch. 5 Case Study: Hacker Statistics
@@ -1098,7 +1098,7 @@ read 10 h · DataCamp 0 h · code 60 h · checkpoint 10.5 h · 6 blocks
 - **You got it when:** All five pass freeCodeCamp's own test suite, and you did not open the solutions.
 - **Project:** [`projects/13-python-from-the-ground-up/12.6-reps-make-stick`](../projects/13-python-from-the-ground-up/12.6-reps-make-stick/)
 
-### Checkpoint 12 — A command line tool that reads a CSV · 10.5 h
+### Checkpoint 12 — A command line tool that reads a CSV
 
 Done when:
 
@@ -1124,17 +1124,17 @@ Done when:
 
 **Three projects with working links, each explained in a minute.**
 
-read 2 h · DataCamp 0 h · code 38 h · checkpoint 6 h · 5 blocks
+read 2 h · DataCamp 0 h · code 38 h · checkpoint closes the stage · 5 blocks
 
 | Block | Title | Hours | What you build |
 |---|---|---|---|
-| 13.1 | Pick the three | 6.8 | For each candidate project, write the problem in one line and the result in one line with a number in it. |
-| 13.2 | The README that gets read | 6.8 | Rewrite three READMEs: problem, result with a number, one image, how to run it, limitations. |
-| 13.3 | Links that work | 6.8 | Open all three demo links from your phone, on mobile data, signed out of everything. |
-| 13.4 | Interview reps | 6.8 | Answer 30 questions out loud, recorded, then listen back to five of them. |
-| 13.5 | CV and LinkedIn | 6.8 | Rewrite the CV around the three projects. Each line starts with a verb and ends with a number. |
+| 13.1 | Pick the three | 8 | For each candidate project, write the problem in one line and the result in one line with a number in it. |
+| 13.2 | The README that gets read | 8 | Rewrite three READMEs: problem, result with a number, one image, how to run it, limitations. |
+| 13.3 | Links that work | 8 | Open all three demo links from your phone, on mobile data, signed out of everything. |
+| 13.4 | Interview reps | 8 | Answer 30 questions out loud, recorded, then listen back to five of them. |
+| 13.5 | CV and LinkedIn | 8 | Rewrite the CV around the three projects. Each line starts with a verb and ends with a number. |
 
-### 13.1 Pick the three · 6.8 h
+### 13.1 Pick the three · 8 h
 
 - **Read or watch:** DSfB ch. 2 Business Problems and Data Science Solutions.
 - **DataCamp:** Nothing new
@@ -1142,7 +1142,7 @@ read 2 h · DataCamp 0 h · code 38 h · checkpoint 6 h · 5 blocks
 - **You got it when:** If you cannot write the result with a number, the project is not done.
 - **Project:** [`projects/14-portfolio-and-the-job/13.1-pick-three`](../projects/14-portfolio-and-the-job/13.1-pick-three/)
 
-### 13.2 The README that gets read · 6.8 h
+### 13.2 The README that gets read · 8 h
 
 - **Read or watch:** DSfB ch. 13 Data Science and Business Strategy.
 - **DataCamp:** Nothing new
@@ -1150,7 +1150,7 @@ read 2 h · DataCamp 0 h · code 38 h · checkpoint 6 h · 5 blocks
 - **You got it when:** A stranger reads for 40 seconds and can say what it does and whether it worked.
 - **Project:** [`projects/14-portfolio-and-the-job/13.2-readme-gets-read`](../projects/14-portfolio-and-the-job/13.2-readme-gets-read/)
 
-### 13.3 Links that work · 6.8 h
+### 13.3 Links that work · 8 h
 
 - **Read or watch:** Nothing to read.
 - **DataCamp:** Nothing new
@@ -1158,7 +1158,7 @@ read 2 h · DataCamp 0 h · code 38 h · checkpoint 6 h · 5 blocks
 - **You got it when:** All three load in under 10 seconds and do something without a login.
 - **Project:** [`projects/14-portfolio-and-the-job/13.3-links-work`](../projects/14-portfolio-and-the-job/13.3-links-work/)
 
-### 13.4 Interview reps · 6.8 h
+### 13.4 Interview reps · 8 h
 
 - **Read or watch:** ML Interviews Book, ch. 1 to ch. 3.
 - **DataCamp:** Nothing new
@@ -1166,7 +1166,7 @@ read 2 h · DataCamp 0 h · code 38 h · checkpoint 6 h · 5 blocks
 - **You got it when:** You can explain your own project's biggest weakness without flinching.
 - **Project:** [`projects/14-portfolio-and-the-job/13.4-interview-reps`](../projects/14-portfolio-and-the-job/13.4-interview-reps/)
 
-### 13.5 CV and LinkedIn · 6.8 h
+### 13.5 CV and LinkedIn · 8 h
 
 - **Read or watch:** Nothing to read.
 - **DataCamp:** Nothing new
@@ -1174,7 +1174,7 @@ read 2 h · DataCamp 0 h · code 38 h · checkpoint 6 h · 5 blocks
 - **You got it when:** Someone who knows you reads it and does not ask what you actually did.
 - **Project:** [`projects/14-portfolio-and-the-job/13.5-cv-linkedin`](../projects/14-portfolio-and-the-job/13.5-cv-linkedin/)
 
-### Checkpoint 13 — Three projects and their links · 6 h
+### Checkpoint 13 — Three projects and their links
 
 Done when:
 
@@ -1198,7 +1198,7 @@ Done when:
 
 ## Prior credit
 
-7 DataCamp courses were finished before day 1. They cover the DataCamp line of 13 blocks, 8.8 h in all.
+7 DataCamp courses were finished before day 1. They cover the DataCamp line of 13 blocks, 10.4 h in all.
 
 | Course, finished before day 1 | Covers the DataCamp line of |
 |---|---|

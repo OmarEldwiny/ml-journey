@@ -161,7 +161,7 @@ def write_roadmap(st):
         out.append(f"## {stage['num']}. {stage['title']} — {common.hours(stage['hours'])} h")
         out.append("")
         out.append(f"read {split['read']} h · DataCamp {split['datacamp']} h · code {split['code']} h · "
-                   f"checkpoint {common.hours(stage['checkpoint_hours'])} h · "
+                   f"checkpoint closes the stage · "
                    f"{row['blocks_done']} of {row['blocks_total']} blocks ticked")
         out.append("")
         out.append(f"**{stage['objective']}**")
@@ -182,7 +182,7 @@ def write_roadmap(st):
             out.append("")
         checkpoint = stage["checkpoint"]
         ck_mark = "☑" if row["checkpoint_done"] else "☐"
-        out.append(f"### {ck_mark} Checkpoint · {checkpoint['title']} · {common.hours(stage['checkpoint_hours'])} h")
+        out.append(f"### {ck_mark} Checkpoint · {checkpoint['title']}")
         out.append("")
         for item in checkpoint["done"]:
             out.append(f"- {item}")
@@ -262,8 +262,7 @@ def write_projects(st):
         checkpoint = common.project_dir(stage, None)
         rel = os.path.relpath(checkpoint, os.path.join(common.ROOT, "projects"))
         mark = "☑" if row["checkpoint_done"] else "☐"
-        out.append(f"- {mark} [the stage piece: {stage['checkpoint']['title']}]({rel}/) · "
-                   f"{common.hours(stage['checkpoint_hours'])} h")
+        out.append(f"- {mark} [the stage piece: {stage['checkpoint']['title']}]({rel}/)")
         out.append("")
     with open(PROJECTS_INDEX, "w", encoding="utf-8") as handle:
         handle.write("\n".join(out))

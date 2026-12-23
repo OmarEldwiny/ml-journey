@@ -8,137 +8,137 @@ A project is built when its block is ticked in `daily/`. The briefs are generate
 
 ## 0. Setup and tools — 0 of 3 built
 
-- ☐ [0.1 Python and an editor that runs your file](01-setup-and-tools/0.1-python-editor-runs/) · 2.8 h
-- ☐ [0.2 A notebook that opens someone else's data](01-setup-and-tools/0.2-notebook-opens-someone/) · 2.8 h
-- ☐ [0.3 Git as a habit, not a ceremony](01-setup-and-tools/0.3-git-as-habit/) · 2.8 h
-- ☐ [the stage piece: A notebook that runs, on GitHub](01-setup-and-tools/checkpoint/) · 1.5 h
+- ☐ [0.1 Python and an editor that runs your file](01-setup-and-tools/0.1-python-editor-runs/) · 3.4 h
+- ☐ [0.2 A notebook that opens someone else's data](01-setup-and-tools/0.2-notebook-opens-someone/) · 3.3 h
+- ☐ [0.3 Git as a habit, not a ceremony](01-setup-and-tools/0.3-git-as-habit/) · 3.3 h
+- ☐ [the stage piece: A notebook that runs, on GitHub](01-setup-and-tools/checkpoint/)
 
 ## 1. Python and the tools around it — 0 of 6 built
 
-- ☐ [1.1 Functions in Python](02-python/1.1-functions-python/) · 2.7 h
-- ☐ [1.2 Python Toolbox](02-python/1.2-python-toolbox/) · 2.7 h
-- ☐ [1.3 Writing Functions in Python](02-python/1.3-writing-functions-python/) · 2.7 h
-- ☐ [1.4 Developing Python Packages](02-python/1.4-developing-python-packages/) · 2.7 h
-- ☐ [1.5 Introduction to Git](02-python/1.5-introduction-git/) · 2.7 h
-- ☐ [1.6 Intermediate Git](02-python/1.6-intermediate-git/) · 2.7 h
-- ☐ [the stage piece: A package with tests, on a branch](02-python/checkpoint/) · 2.9 h
+- ☐ [1.1 Functions in Python](02-python/1.1-functions-python/) · 3.2 h
+- ☐ [1.2 Python Toolbox](02-python/1.2-python-toolbox/) · 3.2 h
+- ☐ [1.3 Writing Functions in Python](02-python/1.3-writing-functions-python/) · 3.2 h
+- ☐ [1.4 Developing Python Packages](02-python/1.4-developing-python-packages/) · 3.2 h
+- ☐ [1.5 Introduction to Git](02-python/1.5-introduction-git/) · 3.1 h
+- ☐ [1.6 Intermediate Git](02-python/1.6-intermediate-git/) · 3.1 h
+- ☐ [the stage piece: A package with tests, on a branch](02-python/checkpoint/)
 
 ## 2. Data preparation, first pass — 0 of 9 built
 
-- ☐ [2.1 Introduction to Importing Data in Python](03-data-preparation/2.1-introduction-importing-data/) · 3 h
-- ☐ [2.2 Cleaning Data in Python](03-data-preparation/2.2-cleaning-data-python/) · 3 h
-- ☐ [2.3 Working with Dates and Times in Python](03-data-preparation/2.3-working-dates-times/) · 3 h
-- ☐ [2.4 Working with Categorical Data in Python](03-data-preparation/2.4-working-categorical-data/) · 3 h
-- ☐ [2.5 Intermediate Importing Data in Python](03-data-preparation/2.5-intermediate-importing-data/) · 3 h
-- ☐ [2.6 Preprocessing for Machine Learning in Python](03-data-preparation/2.6-preprocessing-machine-learning/) · 3 h
-- ☐ [2.7 Introduction to Data Visualization with Matplotlib](03-data-preparation/2.7-introduction-data-visualization/) · 3 h
-- ☐ [2.8 Data Communication Concepts](03-data-preparation/2.8-data-communication-concepts/) · 3 h
-- ☐ [2.9 The two preparation projects](03-data-preparation/2.9-two-preparation-projects/) · 3 h
-- ☐ [the stage piece: A dataset you can trust](03-data-preparation/checkpoint/) · 4.8 h
+- ☐ [2.1 Introduction to Importing Data in Python](03-data-preparation/2.1-introduction-importing-data/) · 3.6 h
+- ☐ [2.2 Cleaning Data in Python](03-data-preparation/2.2-cleaning-data-python/) · 3.6 h
+- ☐ [2.3 Working with Dates and Times in Python](03-data-preparation/2.3-working-dates-times/) · 3.6 h
+- ☐ [2.4 Working with Categorical Data in Python](03-data-preparation/2.4-working-categorical-data/) · 3.6 h
+- ☐ [2.5 Intermediate Importing Data in Python](03-data-preparation/2.5-intermediate-importing-data/) · 3.6 h
+- ☐ [2.6 Preprocessing for Machine Learning in Python](03-data-preparation/2.6-preprocessing-machine-learning/) · 3.5 h
+- ☐ [2.7 Introduction to Data Visualization with Matplotlib](03-data-preparation/2.7-introduction-data-visualization/) · 3.5 h
+- ☐ [2.8 Data Communication Concepts](03-data-preparation/2.8-data-communication-concepts/) · 3.5 h
+- ☐ [2.9 The two preparation projects](03-data-preparation/2.9-two-preparation-projects/) · 3.5 h
+- ☐ [the stage piece: A dataset you can trust](03-data-preparation/checkpoint/)
 
 ## 3. SQL — 0 of 7 built
 
-- ☐ [3.1 Selecting and filtering](04-sql/3.1-selecting-filtering/) · 6.7 h
-- ☐ [3.2 Aggregates and grouping](04-sql/3.2-aggregates-grouping/) · 6.7 h
-- ☐ [3.3 Joins](04-sql/3.3-joins/) · 6.7 h
-- ☐ [3.4 Subqueries and CTEs](04-sql/3.4-subqueries-ctes/) · 6.7 h
-- ☐ [3.5 Windows](04-sql/3.5-windows/) · 6.7 h
-- ☐ [3.6 The game](04-sql/3.6-game/) · 6.7 h
-- ☐ [3.7 The three DataCamp SQL courses](04-sql/3.7-three-datacamp-sql/) · 6.7 h
-- ☐ [the stage piece: A database and 15 questions](04-sql/checkpoint/) · 8.2 h
+- ☐ [3.1 Selecting and filtering](04-sql/3.1-selecting-filtering/) · 7.9 h
+- ☐ [3.2 Aggregates and grouping](04-sql/3.2-aggregates-grouping/) · 7.9 h
+- ☐ [3.3 Joins](04-sql/3.3-joins/) · 7.9 h
+- ☐ [3.4 Subqueries and CTEs](04-sql/3.4-subqueries-ctes/) · 7.9 h
+- ☐ [3.5 Windows](04-sql/3.5-windows/) · 7.8 h
+- ☐ [3.6 The game](04-sql/3.6-game/) · 7.8 h
+- ☐ [3.7 The three DataCamp SQL courses](04-sql/3.7-three-datacamp-sql/) · 7.8 h
+- ☐ [the stage piece: A database and 15 questions](04-sql/checkpoint/)
 
 ## 4. Statistics — 0 of 6 built
 
-- ☐ [4.1 Describing data](05-statistics/4.1-describing-data/) · 10.9 h
-- ☐ [4.2 Distributions and the central limit theorem](05-statistics/4.2-distributions-central-limit/) · 10.9 h
-- ☐ [4.3 Probability you can simulate](05-statistics/4.3-probability-you-can/) · 10.9 h
-- ☐ [4.4 Hypothesis tests, by hand then by library](05-statistics/4.4-hypothesis-tests-by/) · 10.9 h
-- ☐ [4.5 Gradient descent, the engine of everything after](05-statistics/4.5-gradient-descent-engine/) · 10.9 h
-- ☐ [4.6 The DataCamp statistics pathway](05-statistics/4.6-datacamp-statistics-pathway/) · 10.9 h
-- ☐ [the stage piece: A full A/B test analysis](05-statistics/checkpoint/) · 11.6 h
+- ☐ [4.1 Describing data](05-statistics/4.1-describing-data/) · 12.9 h
+- ☐ [4.2 Distributions and the central limit theorem](05-statistics/4.2-distributions-central-limit/) · 12.9 h
+- ☐ [4.3 Probability you can simulate](05-statistics/4.3-probability-you-can/) · 12.8 h
+- ☐ [4.4 Hypothesis tests, by hand then by library](05-statistics/4.4-hypothesis-tests-by/) · 12.8 h
+- ☐ [4.5 Gradient descent, the engine of everything after](05-statistics/4.5-gradient-descent-engine/) · 12.8 h
+- ☐ [4.6 The DataCamp statistics pathway](05-statistics/4.6-datacamp-statistics-pathway/) · 12.8 h
+- ☐ [the stage piece: A full A/B test analysis](05-statistics/checkpoint/)
 
 ## 5. Linear algebra — 0 of 2 built
 
-- ☐ [5.1 Linear algebra, visually first](06-linear-algebra/5.1-linear-algebra-visually/) · 9.8 h
-- ☐ [5.2 Linear algebra, properly](06-linear-algebra/5.2-linear-algebra-properly/) · 9.8 h
-- ☐ [the stage piece: PCA twice, same answer](06-linear-algebra/checkpoint/) · 3.5 h
+- ☐ [5.1 Linear algebra, visually first](06-linear-algebra/5.1-linear-algebra-visually/) · 11.5 h
+- ☐ [5.2 Linear algebra, properly](06-linear-algebra/5.2-linear-algebra-properly/) · 11.5 h
+- ☐ [the stage piece: PCA twice, same answer](06-linear-algebra/checkpoint/)
 
 ## 6. pandas and exploratory analysis — 0 of 6 built
 
-- ☐ [6.1 NumPy arrays instead of loops](07-pandas-and-exploration/6.1-numpy-arrays-instead/) · 6.4 h
-- ☐ [6.2 pandas: five questions, five chains](07-pandas-and-exploration/6.2-pandas-five-questions/) · 6.4 h
-- ☐ [6.3 Joining tables in pandas](07-pandas-and-exploration/6.3-joining-tables-pandas/) · 6.4 h
-- ☐ [6.4 Cleaning, with a log](07-pandas-and-exploration/6.4-cleaning-log/) · 6.4 h
-- ☐ [6.5 Charts that say something](07-pandas-and-exploration/6.5-charts-say-something/) · 6.4 h
-- ☐ [6.6 Getting data in](07-pandas-and-exploration/6.6-getting-data/) · 6.4 h
-- ☐ [the stage piece: A data quality report](07-pandas-and-exploration/checkpoint/) · 6.8 h
+- ☐ [6.1 NumPy arrays instead of loops](07-pandas-and-exploration/6.1-numpy-arrays-instead/) · 7.5 h
+- ☐ [6.2 pandas: five questions, five chains](07-pandas-and-exploration/6.2-pandas-five-questions/) · 7.5 h
+- ☐ [6.3 Joining tables in pandas](07-pandas-and-exploration/6.3-joining-tables-pandas/) · 7.5 h
+- ☐ [6.4 Cleaning, with a log](07-pandas-and-exploration/6.4-cleaning-log/) · 7.5 h
+- ☐ [6.5 Charts that say something](07-pandas-and-exploration/6.5-charts-say-something/) · 7.5 h
+- ☐ [6.6 Getting data in](07-pandas-and-exploration/6.6-getting-data/) · 7.5 h
+- ☐ [the stage piece: A data quality report](07-pandas-and-exploration/checkpoint/)
 
 ## 7. Classical machine learning — 0 of 9 built
 
-- ☐ [7.1 What a model actually is](08-classical-machine-learning/7.1-what-model-actually/) · 12.8 h
-- ☐ [7.2 Nearest neighbours and naive Bayes, by hand](08-classical-machine-learning/7.2-nearest-neighbours-naive/) · 12.8 h
-- ☐ [7.3 Regression](08-classical-machine-learning/7.3-regression/) · 12.8 h
-- ☐ [7.4 Logistic regression](08-classical-machine-learning/7.4-logistic-regression/) · 12.8 h
-- ☐ [7.5 Trees and ensembles](08-classical-machine-learning/7.5-trees-ensembles/) · 12.8 h
-- ☐ [7.6 Validation, and the leak that flatters you](08-classical-machine-learning/7.6-validation-leak-flatters/) · 12.8 h
-- ☐ [7.7 Features and pipelines](08-classical-machine-learning/7.7-features-pipelines/) · 12.8 h
-- ☐ [7.8 Clustering and dimensionality](08-classical-machine-learning/7.8-clustering-dimensionality/) · 12.8 h
-- ☐ [7.9 The DataCamp machine learning courses](08-classical-machine-learning/7.9-datacamp-machine-learning/) · 12.8 h
-- ☐ [the stage piece: A Kaggle Playground competition](08-classical-machine-learning/checkpoint/) · 20.2 h
+- ☐ [7.1 What a model actually is](08-classical-machine-learning/7.1-what-model-actually/) · 15 h
+- ☐ [7.2 Nearest neighbours and naive Bayes, by hand](08-classical-machine-learning/7.2-nearest-neighbours-naive/) · 15 h
+- ☐ [7.3 Regression](08-classical-machine-learning/7.3-regression/) · 15 h
+- ☐ [7.4 Logistic regression](08-classical-machine-learning/7.4-logistic-regression/) · 15 h
+- ☐ [7.5 Trees and ensembles](08-classical-machine-learning/7.5-trees-ensembles/) · 15 h
+- ☐ [7.6 Validation, and the leak that flatters you](08-classical-machine-learning/7.6-validation-leak-flatters/) · 15 h
+- ☐ [7.7 Features and pipelines](08-classical-machine-learning/7.7-features-pipelines/) · 15 h
+- ☐ [7.8 Clustering and dimensionality](08-classical-machine-learning/7.8-clustering-dimensionality/) · 15 h
+- ☐ [7.9 The DataCamp machine learning courses](08-classical-machine-learning/7.9-datacamp-machine-learning/) · 15 h
+- ☐ [the stage piece: A Kaggle Playground competition](08-classical-machine-learning/checkpoint/)
 
 ## 8. Evaluation and experiments — 0 of 5 built
 
-- ☐ [8.1 What makes a model good](09-evaluation-and-experiments/8.1-what-makes-model/) · 6 h
-- ☐ [8.2 Metrics you can compute by hand](09-evaluation-and-experiments/8.2-metrics-you-can/) · 6 h
-- ☐ [8.3 Calibration and subgroups](09-evaluation-and-experiments/8.3-calibration-subgroups/) · 6 h
-- ☐ [8.4 A/B tests, from design to decision](09-evaluation-and-experiments/8.4-b-tests-from/) · 6 h
-- ☐ [8.5 The model card](09-evaluation-and-experiments/8.5-model-card/) · 6 h
-- ☐ [the stage piece: A model card and a second look](09-evaluation-and-experiments/checkpoint/) · 5.2 h
+- ☐ [8.1 What makes a model good](09-evaluation-and-experiments/8.1-what-makes-model/) · 7 h
+- ☐ [8.2 Metrics you can compute by hand](09-evaluation-and-experiments/8.2-metrics-you-can/) · 7 h
+- ☐ [8.3 Calibration and subgroups](09-evaluation-and-experiments/8.3-calibration-subgroups/) · 7 h
+- ☐ [8.4 A/B tests, from design to decision](09-evaluation-and-experiments/8.4-b-tests-from/) · 7 h
+- ☐ [8.5 The model card](09-evaluation-and-experiments/8.5-model-card/) · 7 h
+- ☐ [the stage piece: A model card and a second look](09-evaluation-and-experiments/checkpoint/)
 
 ## 9. Deep learning — 0 of 6 built
 
-- ☐ [9.1 The whole picture in a week](10-deep-learning/9.1-whole-picture-week/) · 15.6 h
-- ☐ [9.2 Backprop, by hand](10-deep-learning/9.2-backprop-by-hand/) · 15.6 h
-- ☐ [9.3 The same net in a framework](10-deep-learning/9.3-same-net-framework/) · 15.6 h
-- ☐ [9.4 Vision](10-deep-learning/9.4-vision/) · 15.6 h
-- ☐ [9.5 Sequences and attention](10-deep-learning/9.5-sequences-attention/) · 15.6 h
-- ☐ [9.6 Fine-tune something real](10-deep-learning/9.6-fine-tune-something/) · 15.6 h
-- ☐ [the stage piece: A small GPT and an Arabic model](10-deep-learning/checkpoint/) · 16.5 h
+- ☐ [9.1 The whole picture in a week](10-deep-learning/9.1-whole-picture-week/) · 18.4 h
+- ☐ [9.2 Backprop, by hand](10-deep-learning/9.2-backprop-by-hand/) · 18.4 h
+- ☐ [9.3 The same net in a framework](10-deep-learning/9.3-same-net-framework/) · 18.3 h
+- ☐ [9.4 Vision](10-deep-learning/9.4-vision/) · 18.3 h
+- ☐ [9.5 Sequences and attention](10-deep-learning/9.5-sequences-attention/) · 18.3 h
+- ☐ [9.6 Fine-tune something real](10-deep-learning/9.6-fine-tune-something/) · 18.3 h
+- ☐ [the stage piece: A small GPT and an Arabic model](10-deep-learning/checkpoint/)
 
 ## 10. Shipping and engineering — 0 of 5 built
 
-- ☐ [10.1 An API around the model](11-shipping-and-engineering/10.1-api-around-model/) · 8.5 h
-- ☐ [10.2 Tests that catch the next bug](11-shipping-and-engineering/10.2-tests-catch-next/) · 8.5 h
-- ☐ [10.3 Docker](11-shipping-and-engineering/10.3-docker/) · 8.5 h
-- ☐ [10.4 A link someone can open](11-shipping-and-engineering/10.4-link-someone-can/) · 8.5 h
-- ☐ [10.5 Tracking and monitoring](11-shipping-and-engineering/10.5-tracking-monitoring/) · 8.5 h
-- ☐ [the stage piece: A model with a link](11-shipping-and-engineering/checkpoint/) · 7.5 h
+- ☐ [10.1 An API around the model](11-shipping-and-engineering/10.1-api-around-model/) · 10 h
+- ☐ [10.2 Tests that catch the next bug](11-shipping-and-engineering/10.2-tests-catch-next/) · 10 h
+- ☐ [10.3 Docker](11-shipping-and-engineering/10.3-docker/) · 10 h
+- ☐ [10.4 A link someone can open](11-shipping-and-engineering/10.4-link-someone-can/) · 10 h
+- ☐ [10.5 Tracking and monitoring](11-shipping-and-engineering/10.5-tracking-monitoring/) · 10 h
+- ☐ [the stage piece: A model with a link](11-shipping-and-engineering/checkpoint/)
 
 ## 11. LLMs and applications — 0 of 6 built
 
-- ☐ [11.1 How these models work, and how they are trained](12-llms-and-applications/11.1-how-these-models/) · 9.9 h
-- ☐ [11.2 Calling a model in code](12-llms-and-applications/11.2-calling-model-code/) · 9.9 h
-- ☐ [11.3 Embeddings and a vector store](12-llms-and-applications/11.3-embeddings-vector-store/) · 9.9 h
-- ☐ [11.4 RAG, end to end](12-llms-and-applications/11.4-rag-end-end/) · 9.9 h
-- ☐ [11.5 Measuring it](12-llms-and-applications/11.5-measuring/) · 9.9 h
-- ☐ [11.6 On a schedule](12-llms-and-applications/11.6-schedule/) · 9.9 h
-- ☐ [the stage piece: RAG on your own notes](12-llms-and-applications/checkpoint/) · 10.5 h
+- ☐ [11.1 How these models work, and how they are trained](12-llms-and-applications/11.1-how-these-models/) · 11.7 h
+- ☐ [11.2 Calling a model in code](12-llms-and-applications/11.2-calling-model-code/) · 11.7 h
+- ☐ [11.3 Embeddings and a vector store](12-llms-and-applications/11.3-embeddings-vector-store/) · 11.7 h
+- ☐ [11.4 RAG, end to end](12-llms-and-applications/11.4-rag-end-end/) · 11.7 h
+- ☐ [11.5 Measuring it](12-llms-and-applications/11.5-measuring/) · 11.6 h
+- ☐ [11.6 On a schedule](12-llms-and-applications/11.6-schedule/) · 11.6 h
+- ☐ [the stage piece: RAG on your own notes](12-llms-and-applications/checkpoint/)
 
 ## 12. Python from the ground up — 0 of 6 built
 
-- ☐ [12.1 Functions and conditionals](13-python-from-the-ground-up/12.1-functions-conditionals/) · 9.9 h
-- ☐ [12.2 Loops and exceptions](13-python-from-the-ground-up/12.2-loops-exceptions/) · 9.9 h
-- ☐ [12.3 Libraries, and the first test](13-python-from-the-ground-up/12.3-libraries-first-test/) · 9.9 h
-- ☐ [12.4 Files and regular expressions](13-python-from-the-ground-up/12.4-files-regular-expressions/) · 9.9 h
-- ☐ [12.5 Classes, and code that stays readable](13-python-from-the-ground-up/12.5-classes-code-stays/) · 9.9 h
-- ☐ [12.6 The reps that make it stick](13-python-from-the-ground-up/12.6-reps-make-stick/) · 9.9 h
-- ☐ [the stage piece: A command line tool that reads a CSV](13-python-from-the-ground-up/checkpoint/) · 10.5 h
+- ☐ [12.1 Functions and conditionals](13-python-from-the-ground-up/12.1-functions-conditionals/) · 11.7 h
+- ☐ [12.2 Loops and exceptions](13-python-from-the-ground-up/12.2-loops-exceptions/) · 11.7 h
+- ☐ [12.3 Libraries, and the first test](13-python-from-the-ground-up/12.3-libraries-first-test/) · 11.7 h
+- ☐ [12.4 Files and regular expressions](13-python-from-the-ground-up/12.4-files-regular-expressions/) · 11.7 h
+- ☐ [12.5 Classes, and code that stays readable](13-python-from-the-ground-up/12.5-classes-code-stays/) · 11.6 h
+- ☐ [12.6 The reps that make it stick](13-python-from-the-ground-up/12.6-reps-make-stick/) · 11.6 h
+- ☐ [the stage piece: A command line tool that reads a CSV](13-python-from-the-ground-up/checkpoint/)
 
 ## 13. Portfolio and the job — 0 of 5 built
 
-- ☐ [13.1 Pick the three](14-portfolio-and-the-job/13.1-pick-three/) · 6.8 h
-- ☐ [13.2 The README that gets read](14-portfolio-and-the-job/13.2-readme-gets-read/) · 6.8 h
-- ☐ [13.3 Links that work](14-portfolio-and-the-job/13.3-links-work/) · 6.8 h
-- ☐ [13.4 Interview reps](14-portfolio-and-the-job/13.4-interview-reps/) · 6.8 h
-- ☐ [13.5 CV and LinkedIn](14-portfolio-and-the-job/13.5-cv-linkedin/) · 6.8 h
-- ☐ [the stage piece: Three projects and their links](14-portfolio-and-the-job/checkpoint/) · 6 h
+- ☐ [13.1 Pick the three](14-portfolio-and-the-job/13.1-pick-three/) · 8 h
+- ☐ [13.2 The README that gets read](14-portfolio-and-the-job/13.2-readme-gets-read/) · 8 h
+- ☐ [13.3 Links that work](14-portfolio-and-the-job/13.3-links-work/) · 8 h
+- ☐ [13.4 Interview reps](14-portfolio-and-the-job/13.4-interview-reps/) · 8 h
+- ☐ [13.5 CV and LinkedIn](14-portfolio-and-the-job/13.5-cv-linkedin/) · 8 h
+- ☐ [the stage piece: Three projects and their links](14-portfolio-and-the-job/checkpoint/)
